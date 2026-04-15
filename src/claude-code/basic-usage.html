@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code — Basic Usage Guide | AI Odia</title>
+  <meta name="description" content="Claude Code କେମିତି ବ୍ୟବହାର କରିବେ? Beginners ପାଇଁ Basic usage guide ଓଡ଼ିଆରେ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Navigation -->
+{{NAV}}
+
+  <main class="container">
+
+    <!-- Breadcrumb + Header -->
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo;
+        <a href="/aiodia/claude-code/">Claude Code</a> &rsaquo;
+        Basic Usage
+      </div>
+      <h1>Claude Code &mdash; Basic Usage Guide</h1>
+      <p class="subtitle" style="color: var(--color-text-light); font-size: 1.05rem;">
+        Install ହୋଇଗଲା? ଏବେ ଶିଖନ୍ତୁ କେମିତି ବ୍ୟବହାର କରିବେ
+      </p>
+    </div>
+
+    <!-- Section 1: Starting Claude Code -->
+    <h2>1. Claude Code କେମିତି start କରିବେ</h2>
+
+    <p>Claude Code ହେଉଛି terminal (Command Prompt / PowerShell / Mac Terminal) ରେ ଚାଲେ। Start କରିବା ବହୁତ simple ଅଟେ:</p>
+
+    <div class="step">
+      <span class="step-number">1</span>
+      <h3>ଆପଣଙ୍କ project folder ରେ ଯାଆନ୍ତୁ</h3>
+      <p>Command Prompt ଖୋଲନ୍ତୁ ଏବଂ <code>cd</code> command ବ୍ୟବହାର କରି ଆପଣଙ୍କ project folder ରେ ଯାଆନ୍ତୁ:</p>
+      <div class="prompt-block">
+        <span class="label">Terminal</span>cd path\to\your\folder</div>
+      <p>Example: <code>cd Desktop\my-website</code></p>
+    </div>
+
+    <div class="step">
+      <span class="step-number">2</span>
+      <h3><code>claude</code> type କରନ୍ତୁ</h3>
+      <p>Terminal ରେ ବସ୍ <code>claude</code> type କରନ୍ତୁ ଏବଂ Enter ଦବାନ୍ତୁ &mdash; Claude start ହେବ!</p>
+      <div class="prompt-block">
+        <span class="label">Terminal</span>claude</div>
+    </div>
+
+    <div class="tip">
+      <strong>Tip:</strong> ଯେଉଁଠି ଆପଣଙ୍କ project ଅଛି ସେଠି <code>cd</code> କରନ୍ତୁ &mdash; Claude ଙ୍କୁ ଆପଣଙ୍କ files ର context ମିଳେ। ମାନେ Claude ଙ୍କୁ ଜଣାଯାଏ ଆପଣ କଣ ଉପରେ କାମ କରୁଛନ୍ତି।
+    </div>
+
+    <!-- Section 2: How to talk to Claude -->
+    <h2>2. Claude ସହ କେମିତି କଥା ହେବ</h2>
+
+    <p>Claude ଙ୍କୁ natural language ରେ କୁହନ୍ତୁ କଣ କରିବ &mdash; English କିମ୍ବା Odia ଦୁଇଟା ଚାଲେ। ଜଣେ ମଣିଷଙ୍କୁ କୁହନ୍ତି ସେପରି କୁହନ୍ତୁ।</p>
+
+    <p><strong>Specific ହୁଅନ୍ତୁ!</strong> "make a website" ଠାରୁ ତଳର prompt ଅଧିକ ଭଲ କାମ କରେ:</p>
+
+    <div class="prompt-block">
+      <span class="label">Example prompt</span>Make a portfolio website with dark theme and 3 sections: about, projects, contact</div>
+
+    <p>ଆହୁରି କିଛି examples:</p>
+
+    <div class="prompt-block">
+      <span class="label">Prompt</span>Create a new file called index.html with a basic webpage</div>
+
+    <div class="prompt-block">
+      <span class="label">Prompt</span>Read the file app.py and explain what it does</div>
+
+    <div class="prompt-block">
+      <span class="label">Prompt</span>Fix the error in server.js — it shows 'cannot read property of undefined'</div>
+
+    <div class="prompt-block">
+      <span class="label">Prompt</span>Add a contact form to my website</div>
+
+    <!-- Section 3: Understanding Claude's responses -->
+    <h2>3. Claude ର response କେମିତି ବୁଝିବେ</h2>
+
+    <p>Claude code ଲେଖୁଥିବା ସମୟରେ <strong>diff format</strong> ରେ ଦେଖାଏ:</p>
+
+    <ul>
+      <li><span style="color: var(--color-green); font-weight: 600;">ସବୁଜ (green)</span> = ନୂଆ code added</li>
+      <li><span style="color: var(--color-warning-border); font-weight: 600;">ଲାଲ (red)</span> = ପୁରୁଣା code removed</li>
+    </ul>
+
+    <p><strong>Permission system:</strong></p>
+    <ul>
+      <li>Claude file edit କରିବା <strong>ଆଗରୁ permission ମାଗେ</strong> &mdash; <code>Y</code> (yes) କିମ୍ବା <code>N</code> (no) press କରନ୍ତୁ</li>
+      <li>Claude terminal commands run କରିବା ଆଗରୁ ମଧ୍ୟ permission ମାଗେ &mdash; command ପଢ଼ନ୍ତୁ, ତା ପରେ approve କରନ୍ତୁ</li>
+    </ul>
+
+    <div class="tip">
+      <strong>Tip:</strong> Permission prompt ଉପରେ ଠିକ୍ ଭାବରେ ପଢ଼ନ୍ତୁ କଣ ହେଉଛି &mdash; ବିଶେଷ କରି ଯେତେବେଳେ Claude file delete କିମ୍ବା system command run କରିବାକୁ କୁହେ।
+    </div>
+
+    <!-- Section 4: Key commands -->
+    <h2>4. Key Commands</h2>
+
+    <p>Claude Code ରେ କିଛି important commands ଅଛି:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Command</th>
+          <th>କଣ କରେ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>/help</code></td>
+          <td>Help menu ଦେଖାଏ</td>
+        </tr>
+        <tr>
+          <td><code>/clear</code></td>
+          <td>Conversation reset କରନ୍ତୁ (ନୂଆ topic ପାଇଁ)</td>
+        </tr>
+        <tr>
+          <td><code>/compact</code></td>
+          <td>Conversation compress କରନ୍ତୁ (ଲମ୍ବା session ରେ useful)</td>
+        </tr>
+        <tr>
+          <td><code>Ctrl+C</code></td>
+          <td>Current generation ବନ୍ଦ କରନ୍ତୁ</td>
+        </tr>
+        <tr>
+          <td><code>exit</code> କିମ୍ବା <code>Ctrl+D</code></td>
+          <td>Claude Code ବନ୍ଦ କରନ୍ତୁ</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Section 5: Tips for beginners -->
+    <h2>5. Beginners ପାଇଁ Tips</h2>
+
+    <div class="tip">
+      <strong>Tip:</strong> ଏକଦମ perfect prompt ଲେଖିବା ଦରକାର ନାହିଁ &mdash; Claude ଙ୍କୁ follow-up କରିହୁଏ। ଆଗରୁ basic କୁହନ୍ତୁ, ତା ପରେ refine କରନ୍ତୁ।
+    </div>
+
+    <div class="tip">
+      <strong>Tip:</strong> ଭୁଲ ହୋଇଗଲେ ଡରନ୍ତୁ ନାହିଁ &mdash; Claude undo କରିପାରେ, ଏବଂ <code>git revert</code> ଅଛି backup ପରି।
+    </div>
+
+    <div class="tip">
+      <strong>Tip:</strong> ବଡ଼ କାମ ଥିଲେ ଛୋଟ steps ରେ କୁହନ୍ତୁ। ଏକାଥରେ "build me a full app" ଠାରୁ step by step approach ଭଲ।
+    </div>
+
+    <!-- Section 6: Exercise -->
+    <div class="exercise">
+      <h4>Try it yourself!</h4>
+      <p>ଗୋଟେ ନୂଆ folder ବନାନ୍ତୁ, ତାରେ Claude start କରନ୍ତୁ, ଏବଂ କୁହନ୍ତୁ:</p>
+      <div class="prompt-block">
+        <span class="label">Prompt</span>Create a simple HTML page that says Hello World with a nice design</div>
+      <p>ଦେଖନ୍ତୁ କଣ ବନେ! Claude ନେ ବନାଇଥିବା file browser ରେ ଖୋଲନ୍ତୁ ଏବଂ enjoy କରନ୍ତୁ।</p>
+    </div>
+
+    <!-- Page Navigation -->
+    <div class="page-nav">
+      <a href="/aiodia/claude-code/installation.html" class="prev">
+        <small>&#8592; Previous</small><br>
+        Installation Guide
+      </a>
+      <a href="/aiodia/claude-code/demos.html" class="next">
+        <small>Next &#8594;</small><br>
+        Demos
+      </a>
+    </div>
+
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

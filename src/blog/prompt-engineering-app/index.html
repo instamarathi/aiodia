@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App ତିଆରି କରନ୍ତୁ Claude Code ରେ — AI Odia</title>
+  <meta name="description" content="Claude Code ଲୁ Android app ତିଆରି କରିବାକୁ କହିବା ସମୟରେ prompt କିପରି ଲେଖିବେ? Todo app example ସହ step-by-step prompt engineering ଶିଖନ୍ତୁ ଓଡ଼ିଆରେ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/blog/">Blog</a> &rsaquo; Prompt Engineering: App ତିଆରି
+      </div>
+      <h1>Todo App ତିଆରି କରନ୍ତୁ Claude Code ରେ — AI ଲୁ ନିର୍ଦ୍ଦିଷ୍ଟ ଭାବେ କ'ଣ କହିବେ?</h1>
+    </div>
+
+    <section>
+      <p>Claude Code ଭଳି AI tools ରେ app ତିଆରି ଏବେ ସମ୍ଭବ — କିନ୍ତୁ ଆପଣ <strong>କ'ଣ କୁହନ୍ତି</strong> ସେଥିରେ ସବୁ ନିର୍ଭର କରେ। ଭୁଲ prompt ଦେଲେ AI random choices କରେ, ଏବଂ ଆପଣଙ୍କୁ ନ ଦରକାର ସେସବୁ ମିଳେ।</p>
+      <p>ଏହି tutorial ରେ ଆମେ ଗୋଟିଏ <strong>Todo app</strong> ତିଆରି ଶିଖିବା — କିନ୍ତୁ focus app ଉପରେ ନୁହେଁ, <strong>prompt କିପରି ଲେଖିବେ</strong> ସେଥିରେ। Same technique ଯେକୌଣସି app ପାଇଁ ବ୍ୟବହାର ହୋଇପାରିବ।</p>
+    </section>
+
+    <section>
+      <h2>Part 1: Prompt କିପରି improve ହୁଏ — step by step</h2>
+
+      <h3>1. Bad prompt — "ମୋତେ app ତିଆରି କରିଦିଅ"</h3>
+      <div class="warning">
+        <h4>Bad Prompt</h4>
+        <p><em>"Make me a todo app"</em></p>
+      </div>
+
+      <p>ଏହି prompt ପଢ଼ି AI ଲୁ କିଛି clarity ନାହିଁ:</p>
+      <ul>
+        <li><strong>Platform କେଉଁଟା?</strong> Web app? Android? iOS? AI randomly ବାଛିବ</li>
+        <li><strong>Tech stack?</strong> React Native? Flutter? Kotlin? AI ନିଜେ ଠିକ୍ କରିବ</li>
+        <li><strong>Features କ'ଣ?</strong> ଶୁଦ୍ଧ add/delete? Categories ଦରକାର? Due dates?</li>
+        <li><strong>Design କେମିତି?</strong> Light theme? Dark? Colors କେଉଁସବୁ?</li>
+      </ul>
+
+      <h3>2. Better prompt — details add କରନ୍ତୁ</h3>
+      <div class="tip">
+        <h4>Better Prompt</h4>
+        <p><em>"Make me an Android todo app using React Native. It should have: add tasks, mark complete, delete tasks. Use a dark theme."</em></p>
+      </div>
+
+      <h3>3. Great prompt — complete spec ଦିଅନ୍ତୁ</h3>
+      <div class="exercise">
+        <h4>Great Prompt — Ready to Use</h4>
+        <p>ଏହି prompt Claude Code ରେ directly paste କରନ୍ତୁ:</p>
+        <p><em>"ମୋତେ ଗୋଟିଏ Todo app ତିଆରି କରିବାକୁ ଅଛି Android ପାଇଁ। Details:</em></p>
+        <ul>
+          <li><em><strong>Tech:</strong> React Native with Expo (so I can test easily)</em></li>
+          <li><em><strong>Features:</strong> add task with title + optional due date, mark complete (strikethrough), delete with swipe, categories (କାମ, ପଢ଼ା, ଘର, ଅନ୍ୟ), filter by category</em></li>
+          <li><em><strong>Design:</strong> dark theme, orange accent color (#D4915E), Odia UI labels (ଯୋଡ଼ନ୍ତୁ, ସମ୍ପୂର୍ଣ୍ଣ, ବାହାର କରନ୍ତୁ), clean minimal design</em></li>
+          <li><em><strong>Data:</strong> store locally with AsyncStorage (no backend needed)</em></li>
+          <li><em><strong>Screen:</strong> single screen with floating add button, task list with checkboxes</em></li>
+        </ul>
+        <p><em>Give me the complete project. Start with expo init, then build each component."</em></p>
+      </div>
+
+      <h3>4. Iteration — app ତିଆରି ଗୋଟିଏ conversation</h3>
+
+      <div class="tip">
+        <h4>Follow-up Prompt 1: Feature add କରନ୍ତୁ</h4>
+        <p><em>"Add a 'ସବୁ ସମ୍ପୂର୍ଣ୍ଣ' button at the top to mark all tasks complete at once"</em></p>
+      </div>
+
+      <div class="tip">
+        <h4>Follow-up Prompt 2: Bug fix / polish</h4>
+        <p><em>"The delete animation is jerky — make it smooth with 300ms transition"</em></p>
+      </div>
+
+      <div class="tip">
+        <h4>Follow-up Prompt 3: ନୂଆ screen add କରନ୍ତୁ</h4>
+        <p><em>"Add a simple splash screen with the app name 'ମୋ ତାଲିକା' in white text on dark background, show for 2 seconds"</em></p>
+      </div>
+
+      <p><strong>Important:</strong> ପ୍ରତ୍ୟେକ step ପରେ app run କରନ୍ତୁ ଏବଂ test କରନ୍ତୁ। ଏକାଥରେ 10 features ମାଗନ୍ତୁ ନାହିଁ — ଗୋଟିଏ ଗୋଟିଏ କରନ୍ତୁ, test କରନ୍ତୁ, ତା'ପରେ ଆଗକୁ ଯାଆନ୍ତୁ।</p>
+
+      <h3>5. Key Takeaways</h3>
+      <ol>
+        <li><strong>Tech stack specify କରନ୍ତୁ</strong> — language, framework, ଏବଂ tools exact କୁହନ୍ତୁ</li>
+        <li><strong>Features explicitly list କରନ୍ତୁ</strong> — ପ୍ରତ୍ୟେକ feature ର details ଦିଅନ୍ତୁ</li>
+        <li><strong>Design tokens ଦିଅନ୍ତୁ</strong> — colors (hex codes), theme, font style</li>
+        <li><strong>Layout describe କରନ୍ତୁ</strong> — କେଉଁ screen ରେ କ'ଣ ଦିଶିବ ତାହା କୁହନ୍ତୁ</li>
+        <li><strong>Small steps ରେ iterate କରନ୍ତୁ</strong> — ଏକାଥରେ ସବୁ ମାଗନ୍ତୁ ନାହିଁ, step by step ତିଆରି କରନ୍ତୁ</li>
+      </ol>
+    </section>
+
+    <!-- ==================== PART 2: READY-TO-USE PROMPTS ==================== -->
+    <section>
+      <h2>Part 2: Ready-to-use prompts — Copy-paste କରନ୍ତୁ ଏବଂ ତିଆରି କରନ୍ତୁ</h2>
+
+      <div class="exercise">
+        <h4>Expense Tracker App — ଦୈନନ୍ଦିନ ଖର୍ଚ୍ଚ track କରନ୍ତୁ</h4>
+        <p><em>"Build me an expense tracker Android app. Details:</em></p>
+        <ul>
+          <li><em><strong>Tech:</strong> React Native with Expo</em></li>
+          <li><em><strong>Features:</strong> add expense with amount + description + date, categories (ଖାଇବା, ଯାତ୍ରା, ବିଲ୍, ଶପିଂ, ଅନ୍ୟ), monthly total at top, list of expenses sorted by date, delete expense with swipe, filter by category, simple bar chart showing category-wise spending</em></li>
+          <li><em><strong>Design:</strong> dark theme, green accent (#4CAF50) for income, red (#E57373) for expenses, Odia UI labels (ଯୋଡ଼ନ୍ତୁ, ମୋଟ, ମାସ), clean cards for each expense</em></li>
+          <li><em><strong>Data:</strong> AsyncStorage, no backend</em></li>
+          <li><em><strong>Screens:</strong> home screen with expense list + monthly total, add expense modal with category picker, simple stats screen with bar chart</em></li>
+        </ul>
+        <p><em>Start with expo init, then build the home screen first."</em></p>
+      </div>
+
+      <div class="exercise">
+        <h4>Recipe App — ଓଡ଼ିଆ ରେସିପି save କରନ୍ତୁ</h4>
+        <p><em>"Build me a recipe app for Android. Details:</em></p>
+        <ul>
+          <li><em><strong>Tech:</strong> React Native with Expo</em></li>
+          <li><em><strong>Features:</strong> add recipe with title + ingredients list + steps + cooking time + photo (from gallery), search recipes by name or ingredient, categories (ଜଳଖିଆ, ଭାତ, snacks, ମିଠା, ପାନୀୟ), favorite recipes, share recipe as text</em></li>
+          <li><em><strong>Design:</strong> light theme, warm orange accent (#FF8A65), Odia labels (ରେସିପି ଯୋଡ଼ନ୍ତୁ, ଖୋଜନ୍ତୁ, ପସନ୍ଦ), recipe cards with photo thumbnail, clean typography</em></li>
+          <li><em><strong>Data:</strong> AsyncStorage for recipes, expo-image-picker for photos, stored locally</em></li>
+          <li><em><strong>Screens:</strong> home with recipe grid, recipe detail with full ingredients and steps, add/edit recipe form, search screen with filters</em></li>
+        </ul>
+        <p><em>Start with expo init, build the recipe list screen first, then add form."</em></p>
+      </div>
+
+      <div class="exercise">
+        <h4>Habit Tracker — ରୋଜ check-in କରନ୍ତୁ, streak ବଢ଼ାନ୍ତୁ</h4>
+        <p><em>"Build me a habit tracker app for Android. Details:</em></p>
+        <ul>
+          <li><em><strong>Tech:</strong> React Native with Expo</em></li>
+          <li><em><strong>Features:</strong> add habits with name + icon emoji, daily check-in (tap to mark done), streak counter for each habit (consecutive days), weekly view showing 7 days with done/not-done indicators, reset streak if missed, simple stats (current streak, best streak, completion rate)</em></li>
+          <li><em><strong>Design:</strong> dark theme, purple accent (#B39DDB), Odia labels (ଅଭ୍ୟାସ ଯୋଡ଼ନ୍ତୁ, ଆଜିର, streak), habit cards with big tap area, satisfying checkmark animation on completion</em></li>
+          <li><em><strong>Data:</strong> AsyncStorage, store daily completion log per habit</em></li>
+          <li><em><strong>Screens:</strong> home with today's habits and streaks, add habit form, habit detail with weekly calendar view and stats</em></li>
+        </ul>
+        <p><em>Start with expo init, build the daily check-in screen first."</em></p>
+      </div>
+    </section>
+
+    <!-- ==================== PART 3: COMMON MISTAKES ==================== -->
+    <section>
+      <h2>Part 3: ସବୁଠୁ common ଭୁଲ</h2>
+
+      <div class="warning">
+        <h4>1. Tech stack specify ନ କରିବା</h4>
+        <p>"Make me an app" କହିଲେ AI ବୋଧହୁଏ Swift ରେ iOS app ତିଆରି କରିବ — ଏବଂ ଆପଣଙ୍କ ପାଖରେ Mac ନଥିଲେ run ବି ହେବ ନାହିଁ। <strong>ସବୁବେଳେ platform + framework + tools କୁହନ୍ତୁ।</strong></p>
+      </div>
+
+      <div class="warning">
+        <h4>2. ଏକାଥରେ ସବୁ ଗୋଟିଏ prompt ରେ ମାଗିବା</h4>
+        <p><strong>Core features ଆଗେ ତିଆରି କରନ୍ତୁ, ବାକି iterate କରି add କରନ୍ତୁ।</strong></p>
+      </div>
+
+      <div class="warning">
+        <h4>3. UI layout describe ନ କରିବା</h4>
+        <p><strong>Layout କୁହନ୍ତୁ — କେଉଁ screen ରେ କ'ଣ, କେଉଁଠି, କିପରି।</strong></p>
+      </div>
+
+      <div class="warning">
+        <h4>4. Data storage ବିଷୟରେ କିଛି ନ କହିବା</h4>
+        <p>Simple app ପାଇଁ <strong>AsyncStorage (local) ଯଥେଷ୍ଟ — explicitly କୁହନ୍ତୁ।</strong></p>
+      </div>
+
+      <div class="warning">
+        <h4>5. ପ୍ରତ୍ୟେକ step test ନ କରିବା</h4>
+        <p><strong>ପ୍ରତ୍ୟେକ step ପରେ run କରନ୍ତୁ, test କରନ୍ତୁ, ତା'ପରେ ପରବର୍ତ୍ତୀ step ମାଗନ୍ତୁ।</strong></p>
+      </div>
+    </section>
+
+    <div class="tip">
+      <p><strong>ମନେ ରଖନ୍ତୁ:</strong> AI ଲୁ app ତିଆରି କରିବାକୁ କହିବା ମାନେ ଜଣେ builder ଲୁ ଘର ତିଆରି କରିବାକୁ କହିବା। "ଘର ତିଆରି କର" କହିଲେ ଯାହା ବି ମିଳିବ। କିନ୍ତୁ "2BHK, east-facing, modular kitchen, vitrified tiles" କହିଲେ ଆପଣଙ୍କୁ ଯାହା ଦରକାର ତାହା ମିଳିବ। Prompt ରେ detail ଦିଅନ୍ତୁ — AI ଠିକ୍ ଭାବେ ତିଆରି କରିବ।</p>
+    </div>
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

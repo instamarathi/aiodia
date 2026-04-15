@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copywriting ପାଇଁ AI Prompts — AI Odia</title>
+  <meta name="description" content="AI ଲୁ ଭଲ copywriting prompts କିପରି ଲେଖିବେ? Instagram captions, ad copy, email marketing — step-by-step prompt engineering ଶିଖନ୍ତୁ ଓଡ଼ିଆରେ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSX7QN8HXY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DSX7QN8HXY');
+  </script>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/aiodia/" class="logo">
+        <img src="/aiodia/assets/logo.svg" alt="AI Odia logo">
+        <span>AI</span> Odia
+      </a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a class="dropdown-label" href="/aiodia/aarambha/" style="color: var(--color-accent);">&#127937; ଆରମ୍ଭ</a>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/lekha/">&#128218; ଶିଖନ୍ତୁ &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/lekha/">&#9997; ଲେଖା — Writing</a></li>
+            <li><a href="/aiodia/code/">&lt;/&gt; Code</a></li>
+            <li><a href="/aiodia/dekha/">&#127912; ଦେଖା — Visual</a></li>
+            <li><a href="/aiodia/suna/">&#127911; ଶୁଣା — Audio</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/tools/">&#128295; Tools &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/claude/">Claude</a></li>
+            <li><a href="/aiodia/chatgpt/">ChatGPT</a></li>
+            <li><a href="/aiodia/gemini/">Gemini</a></li>
+            <li><a href="/aiodia/perplexity/">Perplexity</a></li>
+            <li><a href="/aiodia/claude-code/">Claude Code</a></li>
+            <li class="dropdown-more"><a href="/aiodia/tools/">&#x2026;</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/chhatra/">&#127891; ଛାତ୍ର &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/chhatra/">Overview</a></li>
+            <li><a href="/aiodia/chhatra/prompting/">Prompting</a></li>
+            <li><a href="/aiodia/chhatra/bujhiba/">ବୁଝିବା</a></li>
+            <li><a href="/aiodia/chhatra/abhyasa/">ଅଭ୍ୟାସ</a></li>
+            <li><a href="/aiodia/chhatra/lekhiba/">ଲେଖିବା</a></li>
+            <li class="dropdown-more"><a href="/aiodia/chhatra/">&#x2026;</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/blog/">&#128221; Blog &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/blog/chatgpt-vs-claude-vs-gemini/">ChatGPT vs Claude vs Gemini</a></li>
+            <li><a href="/aiodia/blog/ai-youtube-video-workflow/">YouTube Video AI Workflow</a></li>
+            <li><a href="/aiodia/blog/aggregators/">AI Aggregators</a></li>
+            <li><a href="/aiodia/blog/prompt-engineering-copywriting/">Prompt Engineering: Copywriting</a></li>
+            <li><a href="/aiodia/blog/prompt-engineering-ad-images/">Prompt Engineering: Ad Images</a></li>
+            <li class="dropdown-more"><a href="/aiodia/blog/">&#x2026;</a></li>
+          </ul>
+        </li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">&#9790;</button>
+    </div>
+  </nav>
+
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/blog/">Blog</a> &rsaquo; Prompt Engineering: Copywriting
+      </div>
+      <h1>Copywriting ପାଇଁ AI Prompts — ଭଲ prompts କିପରି ଲେଖିବେ?</h1>
+    </div>
+
+    <section>
+      <p>AI ଲୁ "write me a caption" କହିଲେ generic, boring output ଆସେ। କିନ୍ତୁ ସମାନ AI ଲୁ proper prompt ଦେଲେ output ଏତେ ଭଲ ଆସେ ଯେ ଆପଣ directly post କରିପାରିବେ।</p>
+      <p>ଫରକ AI ରେ ନୁହେଁ — <strong>ଫରକ ଆପଣଙ୍କ prompt ରେ ଅଛି।</strong></p>
+      <p>ଏହି guide ରେ ଆମେ ଗୋଟିଏ real example ନେଇ step-by-step ଦେଖିବା — bad prompt ରୁ great prompt ପର୍ଯ୍ୟନ୍ତ କିପରି iterate କରିବେ। ଶେଷରେ ready-to-use prompts ମଧ୍ୟ ଅଛି — copy କରନ୍ତୁ ଏବଂ ବ୍ୟବହାର କରନ୍ତୁ।</p>
+    </section>
+
+    <!-- ===== PART 1: Deep-dive walkthrough ===== -->
+    <section>
+      <h2>Part 1: Prompt Iteration — Bad ରୁ Great</h2>
+      <p>Project: <strong>Misti Ghar Bhubaneswar</strong> — ଭୁବନେଶ୍ୱରରେ ଗୋଟିଏ bakery। ସେମାନଙ୍କୁ Rath Yatra special collection launch ପାଇଁ Instagram campaign ଦରକାର। ଆସନ୍ତୁ ଦେଖିବା prompt କିପରି improve ହୁଏ ପ୍ରତ୍ୟେକ iteration ରେ।</p>
+    </section>
+
+    <section>
+      <h3>Step 1: Bad Prompt</h3>
+      <div class="warning">
+        <h4>Prompt:</h4>
+        <p>"Write Instagram captions for a bakery"</p>
+      </div>
+
+      <p><strong>AI ର output କିଛି ଏପରି ଆସିବ:</strong></p>
+      <blockquote>
+        "Freshly baked with love! Come try our delicious cakes and pastries. #bakery #freshbaked #cakes #yummy"
+      </blockquote>
+
+      <p><strong>ଏହା କାହିଁକି ଖରାପ?</strong></p>
+      <ul>
+        <li><strong>Context ଶୂନ୍ୟ</strong> — କେଉଁ bakery? କେଉଁଠି? କ'ଣ special?</li>
+        <li><strong>Audience କୁହା ଯାଇ ନାହିଁ</strong> — କାହା ପାଇଁ ଲେଖିବେ? College students? Families? Foodies?</li>
+        <li><strong>Tone ନାହିଁ</strong> — formal ଦରକାର? fun? quirky? AI default boring tone ବ୍ୟବହାର କଲା</li>
+        <li><strong>Constraints ନାହିଁ</strong> — କେତେ captions? କେତେ ଲମ୍ବା? Hashtags ଦରକାର? CTA ଦରକାର?</li>
+      </ul>
+      <p>ଏହି prompt ଯେକୌଣସି bakery ପାଇଁ ଚାଲିବ — ମାନେ କୌଣସି bakery ପାଇଁ perfect ନୁହେଁ।</p>
+    </section>
+
+    <section>
+      <h3>Step 2: Better Prompt</h3>
+      <div class="tip">
+        <h4>Prompt:</h4>
+        <p>"Write 3 Instagram captions for a Bhubaneswar-based bakery. Target audience is young professionals (22-35 age). Use an Odia-English mix tone. It's festival season so include festive vibes. Keep each caption under 200 characters."</p>
+      </div>
+
+      <p><strong>AI ର output ଏବେ ବହୁତ ଭଲ ଆସିବ:</strong></p>
+      <blockquote>
+        "Rath Yatra ର ପ୍ରସ୍ତୁତି ଆରମ୍ଭ! Fresh cookies, cakes ଏବଂ ବହୁତ କିଛି — ଆପଣଙ୍କ celebrations sweet କରିବାକୁ। Order now! #BhubaneswarBakery #RathYatraSweets"
+      </blockquote>
+
+      <p><strong>କ'ଣ improve ହେଲା?</strong></p>
+      <ul>
+        <li><strong>Location ଦେଲେ (Bhubaneswar)</strong> — output ରେ local feel ଆସିଲା</li>
+        <li><strong>Audience specify କଲେ</strong> — tone younger, casual ହେଲା</li>
+        <li><strong>Language mix କୁହାଗଲା</strong> — Odia-English code-switching ଆସିଲା</li>
+        <li><strong>Context ଦେଲେ (festival season)</strong> — relevant content generate ହେଲା</li>
+        <li><strong>Constraints ଦେଲେ (3 captions, 200 chars)</strong> — output structured ଆସିଲା</li>
+      </ul>
+      <p>କିନ୍ତୁ ଏବେ ବି perfect ନୁହେଁ। Bakery ର name ନାହିଁ, specific product ନାହିଁ, brand voice ର example ନାହିଁ, hashtag strategy ନାହିଁ।</p>
+    </section>
+
+    <section>
+      <h3>Step 3: Great Prompt</h3>
+      <div class="exercise">
+        <h4>Prompt:</h4>
+        <p>"ତୁ ଜଣେ social media copywriter। Misti Ghar Bhubaneswar ଏହି bakery ପାଇଁ Instagram captions ଲେଖ।</p>
+        <p><strong>Brand info:</strong> Misti Ghar Bhubaneswar ଗୋଟିଏ artisan bakery Saheed Nagar ରେ। ସେମାନେ Rath Yatra special collection launch କରୁଛନ୍ତି — fusion mithai (chocolate rasagola, cookie chhena poda, cake khaja)।</p>
+        <p><strong>Target audience:</strong> 22-35 age group, Bhubaneswar ରେ ଥିବା young professionals ଏବଂ foodies। Instagram-active crowd।</p>
+        <p><strong>Tone:</strong> Fun, trendy, Odia-English mix। Zomato/Swiggy ର social media ଭଳି vibe। Witty କିନ୍ତୁ over-the-top ନୁହେଁ।</p>
+        <p><strong>Requirements:</strong></p>
+        <ul>
+          <li>5 captions ଲେଖ</li>
+          <li>ପ୍ରତ୍ୟେକ caption 150 characters ଭିତରେ</li>
+          <li>ପ୍ରତ୍ୟେକ caption ରେ 3-5 relevant hashtags</li>
+          <li>ପ୍ରତ୍ୟେକ caption ରେ CTA (order link, DM, etc.)</li>
+          <li>ପ୍ରଥମ caption launch announcement, ବାକି individual products ପାଇଁ</li>
+        </ul>
+        <p><strong>Example tone:</strong> 'Rasagola କିନ୍ତୁ chocolate ରେ? ହଁ, ଆମେ ସେଇଟା କରିଛୁ।'"</p>
+      </div>
+
+      <p><strong>ଏହି prompt କାହିଁକି work କରେ?</strong></p>
+      <ul>
+        <li><strong>Role ଦେଲେ</strong> — "ତୁ social media copywriter" ରେ AI ଲୁ context ମିଳିଲା</li>
+        <li><strong>Brand specifics</strong> — name, location, products ସବୁ clear</li>
+        <li><strong>Audience detail</strong> — age, city, behavior (Instagram-active)</li>
+        <li><strong>Tone example ଦେଲେ</strong> — reference (Zomato vibe) + actual example sentence। ଏହା ସବୁଠୁ important!</li>
+        <li><strong>Structured requirements</strong> — count, length, hashtags, CTA — AI ଲୁ exactly କ'ଣ ଦରକାର ତାହା ଜଣା ପଡ଼ିଲା</li>
+        <li><strong>Content structure</strong> — ପ୍ରଥମ caption launch, ବାକି products — output organized ଆସିଲା</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Key Takeaways — ଭଲ prompt କିପରି ହୁଏ?</h3>
+      <table>
+        <thead>
+          <tr><th>Element</th><th>Bad Prompt</th><th>Great Prompt</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Specificity</strong></td>
+            <td>"a bakery"</td>
+            <td>"Misti Ghar Bhubaneswar, Saheed Nagar, fusion mithai"</td>
+          </tr>
+          <tr>
+            <td><strong>Audience</strong></td>
+            <td>କୁହାଗଲା ନାହିଁ</td>
+            <td>"22-35, Bhubaneswar professionals, Instagram-active"</td>
+          </tr>
+          <tr>
+            <td><strong>Tone</strong></td>
+            <td>କୁହାଗଲା ନାହିଁ</td>
+            <td>"Zomato vibe, witty" + example sentence</td>
+          </tr>
+          <tr>
+            <td><strong>Constraints</strong></td>
+            <td>ନାହିଁ</td>
+            <td>"5 captions, 150 chars, hashtags, CTA"</td>
+          </tr>
+          <tr>
+            <td><strong>Format</strong></td>
+            <td>ନାହିଁ</td>
+            <td>"ପ୍ରଥମ launch, ବାକି products"</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Formula:</strong> Role + Brand Context + Audience + Tone (with example) + Specific Requirements = Great Output</p>
+    </section>
+
+    <!-- ===== PART 2: Ready-to-use prompts ===== -->
+    <section>
+      <h2>Part 2: Ready-to-Use Copywriting Prompts</h2>
+      <p>ତଳର prompts directly copy କରନ୍ତୁ, ଆପଣଙ୍କ brand details ଦିଅନ୍ତୁ, ଏବଂ AI ଲୁ ଦିଅନ୍ତୁ। [brackets] ରେ ଥିବା information ଆପଣଙ୍କ ନିଜର ଦିଅନ୍ତୁ।</p>
+    </section>
+
+    <section>
+      <div class="exercise">
+        <h4>1. Product Description — E-commerce Store ପାଇଁ</h4>
+        <p>"[product name] ଏହି product ର description ଲେଖ। ଏହା [e-commerce platform — Amazon/Flipkart/Meesho] ରେ list ହେବ।</p>
+        <p>Product details: [material, size, color, features କୁହ]</p>
+        <p>Target customer: [age, location, budget range]</p>
+        <p>Tone: Conversational Odia-English mix। Trust-building କିନ୍ତୁ pushy ନୁହେଁ।</p>
+        <p>Format: ଗୋଟିଏ catchy title (80 chars max), 5 bullet points (key features), ଗୋଟିଏ short description (100 words), ଏବଂ 10 search-friendly keywords।"</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="exercise">
+        <h4>2. Email Marketing — Sale Announcement</h4>
+        <p>"[brand name] ପାଇଁ Rath Yatra sale announcement email ଲେଖ।</p>
+        <p>Sale details: [discount %, dates, special offers, coupon code]</p>
+        <p>Audience: Existing customers, [age group], [location]</p>
+        <p>Tone: Exciting କିନ୍ତୁ spammy ନୁହେଁ। Odia-English mix।</p>
+        <p>Format:</p>
+        <ul>
+          <li>Subject line — 3 options (50 chars max, emoji allowed)</li>
+          <li>Preview text — 1 line</li>
+          <li>Email body — greeting, main offer, 2-3 highlight products, urgency element, CTA button text</li>
+          <li>P.S. line — ଗୋଟିଏ extra incentive</li>
+        </ul>
+        <p>Subject lines ରେ open rate ବଢ଼ାଉଥିବା words ବ୍ୟବହାର କର — curiosity, urgency, personalization।"</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="exercise">
+        <h4>3. WhatsApp Business Message — Order Confirmation</h4>
+        <p>"[business name] ପାଇଁ WhatsApp business message templates ଲେଖ। ଏସବୁ automated messages ହେବ।</p>
+        <p>Business type: [product/service type]</p>
+        <p>Tone: Friendly, professional। Short sentences। Odia-English mix।</p>
+        <p>Templates ଲେଖ:</p>
+        <ul>
+          <li>Order confirmation (order ID, items, total, delivery date)</li>
+          <li>Shipping update (tracking link)</li>
+          <li>Delivery completed (feedback request)</li>
+          <li>Abandoned cart reminder (gentle nudge, 10% discount offer)</li>
+        </ul>
+        <p>ପ୍ରତ୍ୟେକ message 300 characters ଭିତରେ ରଖ। WhatsApp formatting ବ୍ୟବହାର କର (bold, italic)। ପ୍ରତ୍ୟେକ message ରେ next step clear ଥାଉ।"</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="exercise">
+        <h4>4. Google/Facebook Ad Copy</h4>
+        <p>"[product/service] ପାଇଁ paid ad copy ଲେଖ।</p>
+        <p>Platform: [Google Search Ads / Facebook/Instagram Ads]</p>
+        <p>Product: [product details, USP, price point]</p>
+        <p>Target audience: [demographics, interests, pain points]</p>
+        <p>Campaign goal: [awareness / traffic / conversions]</p>
+        <p>Competitor advantage: [ଆପଣଙ୍କ product competitors ଠାରୁ କିପରି ଅଲଗା?]</p>
+        <p>Format (Google Ads ପାଇଁ):</p>
+        <ul>
+          <li>3 Headlines (30 chars each)</li>
+          <li>2 Descriptions (90 chars each)</li>
+          <li>Display URL path</li>
+        </ul>
+        <p>Format (Facebook/Instagram Ads ପାଇଁ):</p>
+        <ul>
+          <li>Primary text (125 chars — above the fold)</li>
+          <li>Headline (40 chars)</li>
+          <li>Description (30 chars)</li>
+          <li>CTA button suggestion</li>
+        </ul>
+        <p>3 variations ଦିଅ — emotional appeal, logical appeal, urgency-based।"</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="exercise">
+        <h4>5. Website Landing Page — Hero Section</h4>
+        <p>"[brand name] ର website landing page ପାଇଁ hero section copy ଲେଖ।</p>
+        <p>Brand: [କ'ଣ କରେ, USP, target market]</p>
+        <p>Page goal: [sign-up / purchase / enquiry / download]</p>
+        <p>Visitor type: [first-time visitor / returning / from ad campaign]</p>
+        <p>Tone: [professional / casual / bold / minimalist]</p>
+        <p>Format:</p>
+        <ul>
+          <li>Main headline (10 words max) — attention-grabbing, benefit-focused</li>
+          <li>Sub-headline (20 words max) — main headline elaborate କରୁଥିବା</li>
+          <li>3 bullet points — key benefits (features ନୁହେଁ, benefits!)</li>
+          <li>CTA button text (3-4 words)</li>
+          <li>Social proof line (numbers, testimonials, brands)</li>
+        </ul>
+        <p>3 versions ଦିଅ — different angles ରେ।"</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="exercise">
+        <h4>6. Social Media Bio</h4>
+        <p>"[brand/person name] ପାଇଁ [platform — Instagram/Twitter/LinkedIn] bio ଲେଖ।</p>
+        <p>About: [କ'ଣ କରେ, speciality, location]</p>
+        <p>Personality: [fun / professional / quirky / minimal]</p>
+        <p>Must include: [key service/product, location, CTA, contact info]</p>
+        <p>Format:</p>
+        <ul>
+          <li>5 bio options ଦିଅ</li>
+          <li>ପ୍ରତ୍ୟେକ 150 characters ଭିତରେ (Instagram limit)</li>
+          <li>Line breaks ବ୍ୟବହାର କର (Instagram style)</li>
+          <li>1-2 relevant emojis per line (overuse ନୁହେଁ)</li>
+          <li>ଗୋଟିଏ CTA last line ରେ (link/DM/contact)</li>
+        </ul>
+        <p>Odia-English mix ରଖ। Hashtags bio ରେ ଦିଅ ନାହିଁ — ଏହା outdated ଅଟେ।"</p>
+      </div>
+    </section>
+
+    <!-- ===== PART 3: Common mistakes ===== -->
+    <section>
+      <h2>Part 3: ସବୁଠୁ Common Prompt Mistakes</h2>
+      <p>ଭଲ prompts ଲେଖିବା ସମୟରେ ଲୋକେ ଏସବୁ mistakes ବାରମ୍ବାର କରନ୍ତି:</p>
+
+      <ol>
+        <li>
+          <strong>ବହୁତ vague prompt ଦେବା</strong>
+          <p>"Write good copy" ଏହି prompt କେବେ କାମ କରିବ ନାହିଁ। AI ଲୁ context ବିନା ଜଣା ପଡ଼େ ନାହିଁ ଯେ "good" ମାନେ କ'ଣ। Brand, audience, platform, goal — ସବୁ କୁହନ୍ତୁ। ଯେତେ specific, ସେତେ output ଭଲ।</p>
+        </li>
+        <li>
+          <strong>Audience specify ନ କରିବା</strong>
+          <p>College student ଲୁ appeal କରୁଥିବା copy ଏବଂ 45+ business owner ଲୁ appeal କରୁଥିବା copy completely ଅଲଗା। Audience କୁହିଲେ ନାହିଁ ତେବେ AI generic middle-ground copy ଦେଇଥାଏ — ଯାହା କାହାକୁ ବି appeal କରେ ନାହିଁ।</p>
+        </li>
+        <li>
+          <strong>Variations ନ ମାଗିବା</strong>
+          <p>ଗୋଟିଏ option ମାଗିଲେ AI ଗୋଟିଏ ଦେଇଥାଏ। "5 variations ଦିଅ" କହିଲେ ଆପଣଙ୍କୁ options ମିଳେ — mix-match କରି ହୁଏ, best parts pick କରି ହୁଏ। A/B testing ପାଇଁ ମଧ୍ୟ useful।</p>
+        </li>
+        <li>
+          <strong>Tone ର example ନ ଦେବା</strong>
+          <p>"Casual tone" କହିଲେ ମଧ୍ୟ AI ର casual ଏବଂ ଆପଣଙ୍କ casual ଅଲଗା ହୋଇପାରେ। ଗୋଟିଏ example sentence ଦିଅନ୍ତୁ — "ଏହି style ରେ ଲେଖ" — ଏହା AI ଲୁ exact tone ବୁଝିବାରେ ବହୁତ ସାହାଯ୍ୟ କରେ।</p>
+        </li>
+      </ol>
+
+      <div class="tip">
+        <p><strong>Pro tip:</strong> ପ୍ରଥମ output ରେ settle ହୁଅନ୍ତୁ ନାହିଁ। AI ଲୁ feedback ଦିଅନ୍ତୁ — "ଏହା ଟିକେ formal ହେଲା, more casual କର" କିମ୍ବା "hashtags କମ୍ କର" — iterate କଲେ output ବହୁତ improve ହୁଏ। Prompt engineering ଗୋଟିଏ conversation, one-shot ନୁହେଁ।</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong>AIOdia</strong> — AI ଶିଖନ୍ତୁ, ଓଡ଼ିଆରେ. Free and open.</p>
+    <p>A project by <a href="https://instamarathi.github.io">InstaMarathi</a></p>
+    <p><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener" style="color: inherit;">CC BY-NC-ND 4.0</a> — share freely, credit required, no commercial use, no derivatives.</p>
+  </footer>
+
+  <script>
+    (function() {
+      var toggle = document.getElementById('themeToggle');
+      var stored = localStorage.getItem('aiodia-theme');
+      if (stored) document.documentElement.setAttribute('data-theme', stored);
+      function updateIcon() {
+        toggle.textContent = document.documentElement.getAttribute('data-theme') === 'light' ? '\u2600' : '\u263E';
+      }
+      updateIcon();
+      toggle.addEventListener('click', function() {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('aiodia-theme', next);
+        updateIcon();
+      });
+      document.getElementById('navHamburger').addEventListener('click', function() {
+        document.getElementById('navLinks').classList.toggle('open');
+      });
+      document.querySelectorAll('.dropdown-label').forEach(function(label) {
+        label.addEventListener('click', function(e) {
+          if (window.innerWidth <= 767) {
+            e.preventDefault();
+            this.parentElement.classList.toggle('mobile-open');
+          }
+        });
+      });
+      // Copy buttons on prompt-block and exercise boxes
+      document.querySelectorAll('.prompt-block, .exercise').forEach(function(el) {
+        el.classList.add('copy-wrap');
+        var btn = document.createElement('button');
+        btn.className = 'copy-btn';
+        btn.textContent = 'Copy';
+        btn.addEventListener('click', function() {
+          var text = el.textContent.replace(/^Copy(ed!)?/, '').trim();
+          // Remove the label text (e.g. "Command Prompt", exercise h4)
+          var label = el.querySelector('.label, h4');
+          if (label) text = text.replace(label.textContent, '').trim();
+          navigator.clipboard.writeText(text).then(function() {
+            btn.textContent = 'Copied!';
+            btn.classList.add('copied');
+            setTimeout(function() {
+              btn.textContent = 'Copy';
+              btn.classList.remove('copied');
+            }, 1500);
+          });
+        });
+        el.appendChild(btn);
+      });
+    })();
+  </script>
+
+
+</body>
+</html>

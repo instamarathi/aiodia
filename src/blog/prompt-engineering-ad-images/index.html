@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ad Images ପାଇଁ AI Prompts — AI Odia</title>
+  <meta name="description" content="AI ରେ ad images generate କରିବାକୁ prompts କିପରି ଲେଖିବେ? Midjourney, Gemini ବ୍ୟବହାର କରି professional ad visuals ତିଆରି ଶିଖନ୍ତୁ ଓଡ଼ିଆରେ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/blog/">Blog</a> &rsaquo; Prompt Engineering: Ad Images
+      </div>
+      <h1>Ad Images ପାଇଁ AI Prompts — perfect visual କିପରି generate କରିବେ?</h1>
+    </div>
+
+    <section>
+      <p>AI image generation tools ଏବେ ବହୁତ powerful ହୋଇଗଲାଣି — କିନ୍ତୁ tool powerful ଥିଲେ ମଧ୍ୟ ଆପଣଙ୍କ <strong>prompt weak</strong> ଥିଲେ output useless ଆସେ। "ତିଆରି କର ଗୋଟିଏ poster" କହିଲେ AI କିଛି random ଦେଇଥାଏ। Professional-level ad image ଦରକାର ଥିଲେ prompt engineering ଶିଖିବାକୁ ପଡ଼ିବ।</p>
+
+      <p>ଏହି tutorial specifically <strong>advertising ଏବଂ marketing images</strong> ପାଇଁ। ଏଠାରେ ଆପଣ ଶିଖିବେ — prompt କିପରି structure କରିବେ, କ'ଣ include କରିବେ, କ'ଣ avoid କରିବେ, ଏବଂ professionals ର actual workflow କ'ଣ।</p>
+
+      <div class="tip">
+        <p><strong>Tools:</strong> Primary tool ଭାବେ <a href="https://midjourney.com" target="_blank">Midjourney</a> ବ୍ୟବହାର କରିବା (best image quality for ads)। କିନ୍ତୁ prompt ideas brainstorm କରିବାକୁ <a href="/aiodia/gemini/">Gemini</a> free — ଆଗେ Gemini ଲୁ ପଚାରନ୍ତୁ "suggest me 5 Midjourney prompts for X", ତା'ପରେ best prompt Midjourney ରେ ଦିଅନ୍ତୁ।</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Part 1: Prompt କିପରି evolve ହୁଏ — step by step</h2>
+      <p>ଗୋଟିଏ real project ନେବା। ଭାବନ୍ତୁ ଆପଣଙ୍କ client ଅଛି <strong>"ତାନ୍ତପଟ" (Tantapata)</strong> — ଗୋଟିଏ Odia clothing brand। ସେମାନଙ୍କୁ Rath Yatra sale ପାଇଁ Instagram post ଦରକାର। ଦେଖିବା ତିନି levels ର prompts — bad, better, ଏବଂ great।</p>
+    </section>
+
+    <section>
+      <h3>Step 1: Bad Prompt</h3>
+      <div class="warning">
+        <p><strong>Prompt:</strong> "Create a Rath Yatra sale poster for a clothing brand"</p>
+      </div>
+
+      <p><strong>ଏହା କାହିଁକି କାମ କରେ ନାହିଁ:</strong></p>
+      <ul>
+        <li><strong>Style ନାହିଁ</strong> — AI ଲୁ ଜଣା ନାହିଁ realistic ଦରକାର ନା illustration ନା minimalist</li>
+        <li><strong>Colors specify ନାହିଁ</strong> — AI random color palette ବାଛିବ ଯାହା ଆପଣଙ୍କ brand ସହ match ହେବ ନାହିଁ</li>
+        <li><strong>Composition କୁହାଗଲା ନାହିଁ</strong> — model କେଉଁଠି ରହିବ, text କେଉଁଠି ଆସିବ, layout କ'ଣ ହେବ</li>
+        <li><strong>Brand feel ନାହିଁ</strong> — premium brand ନା budget? traditional ନା modern?</li>
+        <li><strong>Text placement</strong> — AI text generate କରେ ତାହା almost always gibberish ଥାଏ। Text ପାଇଁ space ଛାଡ଼ିବାକୁ କୁହାଗଲା ନାହିଁ</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Step 2: Better Prompt</h3>
+      <div class="tip">
+        <p><strong>Prompt:</strong> "Modern minimalist Rath Yatra sale poster, deep saffron and gold color palette, Indian woman wearing festive saree in center, clean empty space on left side for text overlay, premium luxury brand feel, soft bokeh lights in background, studio lighting"</p>
+      </div>
+
+      <p><strong>କ'ଣ improve ହେଲା:</strong></p>
+      <ul>
+        <li><strong>Style defined</strong> — "modern minimalist" ରେ AI ଲୁ direction ମିଳିଲା</li>
+        <li><strong>Colors specific</strong> — deep saffron + gold = premium festive vibe</li>
+        <li><strong>Composition</strong> — model center ରେ, text space left side ରେ</li>
+        <li><strong>Brand mood</strong> — "premium luxury brand feel" ରେ tone set ହେଲା</li>
+        <li><strong>Lighting</strong> — "soft bokeh" + "studio lighting" ରେ professional look ଆସେ</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Step 3: Great Prompt (Production-ready)</h3>
+      <div class="exercise">
+<p><strong>Prompt:</strong></p>
+<pre><code>Modern minimalist festive sale campaign photo,
+Indian woman model in center wearing elegant
+Sambalpuri ikat saree with traditional bandha pattern,
+deep saffron and burnished gold color palette,
+warm glowing diya lamp light casting soft
+golden highlights on fabric,
+large clean negative space on left third of frame
+for text overlay,
+subtle bokeh of fairy lights in dark background,
+premium luxury fashion brand aesthetic,
+editorial magazine quality photography,
+shot on 85mm lens with shallow depth of field
+--ar 4:5 --v 6 --style raw --no text, words, letters,
+watermark, logo, deformed hands</code></pre>
+      </div>
+
+      <p><strong>ପ୍ରତ୍ୟେକ element କ'ଣ କରେ:</strong></p>
+      <ul>
+        <li><strong>"Sambalpuri ikat saree with traditional bandha pattern"</strong> — specific Odia textile detail। Generic "festive dress" ଠାରୁ ଏହା AI ଲୁ actual reference ଦେଇଥାଏ</li>
+        <li><strong>"warm glowing diya lamp light"</strong> — lighting direction ଏବଂ mood ଏକଦମ specific</li>
+        <li><strong>"large clean negative space on left third"</strong> — text overlay ପାଇଁ deliberately space ରଖେ</li>
+        <li><strong>"shot on 85mm lens with shallow depth of field"</strong> — camera lens specify କଲେ AI ଲୁ realistic photography style ଜଣା ପଡ଼େ</li>
+        <li><strong><code>--ar 4:5</code></strong> — Instagram post ର aspect ratio</li>
+        <li><strong><code>--no text, words, letters, watermark, logo, deformed hands</code></strong> — negative prompts</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Step 4: The Complete Workflow</h3>
+      <ol>
+        <li><strong>Gemini ରେ brainstorm (Free)</strong> — "I need to create a Rath Yatra sale poster for a premium Odia clothing brand called Tantapata. Suggest 5 detailed Midjourney prompts with different visual concepts."</li>
+        <li><strong>Midjourney ରେ generate</strong> — prompt ଦିଅନ୍ତୁ, 4 variations ଆସିବ। Best variation select କରନ୍ତୁ, upscale କରନ୍ତୁ। 2-3 iterations ଲାଗେ normally</li>
+        <li><strong>Canva ରେ text overlay</strong> — Midjourney ର image Canva ରେ import କରନ୍ତୁ। "ତାନ୍ତପଟ", "Rath Yatra Sale", "Up to 50% Off" — ସବୁ text Canva ରେ add କରନ୍ତୁ</li>
+      </ol>
+
+      <div class="tip">
+        <p><strong>କାହିଁକି ତିନୋଟି tools?</strong> Gemini = idea generation (free + fast)। Midjourney = best image quality। Canva = text + final design control। ପ୍ରତ୍ୟେକ tool ତା'ର strength ପାଇଁ ବ୍ୟବହାର କରନ୍ତୁ।</p>
+      </div>
+    </section>
+
+    <!-- ==================== PART 2: Ready-to-use prompts ==================== -->
+    <section>
+      <h2>Part 2: Ready-to-Use Prompts (copy କରନ୍ତୁ, directly ବ୍ୟବହାର କରନ୍ତୁ)</h2>
+      <p>ଏସବୁ prompts Midjourney ପାଇଁ optimized। ଆପଣଙ୍କ product/brand ଅନୁସାରେ details ବଦଳାନ୍ତୁ।</p>
+    </section>
+
+    <section>
+      <h3>1. E-commerce Product Photo (White Background)</h3>
+      <div class="exercise">
+<pre><code>Professional product photography of [ଆପଣଙ୍କ product],
+centered on pure white seamless background,
+soft diffused studio lighting from above and sides,
+sharp focus with high detail on product texture,
+clean commercial e-commerce style,
+no shadows, no props, product fills 70% of frame,
+8K resolution, photorealistic
+--ar 1:1 --v 6 --style raw
+--no text, watermark, background elements, people</code></pre>
+        <p><strong>Use case:</strong> Amazon, Flipkart, Shopify product listings।</p>
+      </div>
+    </section>
+
+    <section>
+      <h3>2. Social Media Story / Reel Thumbnail</h3>
+      <div class="exercise">
+<pre><code>Vibrant eye-catching vertical composition,
+[ଆପଣଙ୍କ subject/scene],
+bold saturated colors with high contrast,
+dynamic angle slightly from below,
+large empty space in top 30% for headline text,
+trendy Gen-Z aesthetic with gradient color wash,
+energetic and youthful mood,
+motion blur on edges for dynamic feel
+--ar 9:16 --v 6
+--no text, words, letters, watermark</code></pre>
+      </div>
+    </section>
+
+    <section>
+      <h3>3. Restaurant Menu Item / Food Photography</h3>
+      <div class="exercise">
+<pre><code>Overhead flat lay food photography of [dish name],
+beautifully plated on rustic dark ceramic plate,
+garnished with fresh herbs and microgreens,
+warm moody restaurant lighting from top left,
+dark wooden table surface with subtle texture,
+small props scattered naturally -- spice bowls,
+linen napkin, vintage fork,
+shallow depth of field, steam rising from dish,
+editorial food magazine quality
+--ar 4:5 --v 6 --style raw
+--no text, watermark, hands, people</code></pre>
+        <p><strong>Use case:</strong> Restaurant menus, Zomato/Swiggy listings, food blog posts।</p>
+      </div>
+    </section>
+
+    <section>
+      <h3>4. Event / Festival Poster Background</h3>
+      <div class="exercise">
+<pre><code>Abstract festive background for [festival name] event poster,
+rich [color 1] and [color 2] color palette,
+flowing silk fabric textures with soft folds,
+scattered golden bokeh particles and light rays,
+ornamental mandala patterns subtly blended in background,
+ethereal dreamy atmosphere with gentle gradient,
+large central empty space for event details overlay,
+luxurious and celebratory mood
+--ar 3:4 --v 6
+--no text, words, letters, people, faces, watermark</code></pre>
+        <p><strong>Use case:</strong> Rath Yatra, Durga Puja, Kumar Purnima, wedding invites।</p>
+      </div>
+    </section>
+
+    <!-- ==================== PART 3: Common mistakes ==================== -->
+    <section>
+      <h2>Part 3: Common Mistakes (କରନ୍ତୁ ନାହିଁ ଏସବୁ)</h2>
+    </section>
+
+    <section>
+      <h3>1. AI image ରେ text generate କରିବା</h3>
+      <div class="warning">
+        <p><strong>Mistake:</strong> Prompt ରେ "write SALE 50% OFF on the poster" ଦେବା।</p>
+      </div>
+      <p>AI-generated text almost always garbled, misspelled, କିମ୍ବା gibberish ଥାଏ। <strong>Solution:</strong> <code>--no text, words, letters</code> ବ୍ୟବହାର କରନ୍ତୁ ଏବଂ text ସବୁବେଳେ Canva/Photoshop ରେ add କରନ୍ତୁ।</p>
+    </section>
+
+    <section>
+      <h3>2. Platform ପାଇଁ aspect ratio set ନ କରିବା</h3>
+      <div class="warning">
+        <p><strong>Mistake:</strong> Default square image generate କରିବା ଏବଂ ତା'ପରେ crop କରିବା।</p>
+      </div>
+      <ul>
+        <li>Instagram Post: <code>--ar 4:5</code></li>
+        <li>Instagram Story/Reels: <code>--ar 9:16</code></li>
+        <li>Facebook Cover: <code>--ar 16:9</code></li>
+        <li>YouTube Thumbnail: <code>--ar 16:9</code></li>
+        <li>Print Poster (A4): <code>--ar 3:4</code></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>3. ଗୋଟିଏ prompt ରେ ବହୁତ elements ଦେବା</h3>
+      <div class="warning">
+        <p><strong>Mistake:</strong> "A woman holding a phone near a car with a dog and a sunset and mountains..."</p>
+      </div>
+      <p>AI confused ହୁଏ — elements overlap ହୁଏ, composition chaotic ହୁଏ। <strong>Rule of thumb:</strong> ଗୋଟିଏ image ରେ 1 main subject + 1 background + 1 mood/lighting। ବାକି ସବୁ separate images ରେ।</p>
+    </section>
+
+    <section>
+      <h2>ଆରମ୍ଭ କିପରି କରିବେ?</h2>
+      <ol>
+        <li><a href="/aiodia/gemini/">Gemini</a> ଖୋଲନ୍ତୁ (free) — "suggest 5 Midjourney prompts for [ଆପଣଙ୍କ use case]" ପଚାରନ୍ତୁ</li>
+        <li>Best prompt copy କରନ୍ତୁ, Midjourney ରେ ଦିଅନ୍ତୁ</li>
+        <li>Output ଦେଖନ୍ତୁ, prompt tweak କରନ୍ତୁ, 2-3 rounds iterate କରନ୍ତୁ</li>
+        <li>Final image Canva ରେ import କରନ୍ତୁ, text ଏବଂ branding add କରନ୍ତୁ</li>
+        <li>Done — professional quality ad image ପ୍ରସ୍ତୁତ</li>
+      </ol>
+
+      <div class="tip">
+        <p><strong>Midjourney subscription ନାହିଁ?</strong> Gemini (free) ଏବଂ Microsoft Copilot Image Creator (free) ରେ ମଧ୍ୟ decent images ହୁଏ। Prompting technique ସମାନ — ଶୁଦ୍ଧ <code>--ar</code>, <code>--v</code>, <code>--no</code> parameters Midjourney-specific, ବାକି tools ରେ ସେସବୁ କାଢ଼ି ଦିଅନ୍ତୁ।</p>
+      </div>
+    </section>
+
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

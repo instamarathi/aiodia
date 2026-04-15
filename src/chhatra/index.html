@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ AI Tutorial — AI Odia</title>
+  <meta name="description" content="Students ପାଇଁ AI tools ଶିଖିବାର structured tutorial। Prompting, studying, writing, projects — ସବୁ step by step।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; ଛାତ୍ର
+      </div>
+      <h1>ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ AI Tutorial</h1>
+      <p>AI tools ବ୍ୟବହାର କରି study, writing, ଏବଂ projects କିପରି improve କରିବେ — step by step ଶିଖନ୍ତୁ।</p>
+    </div>
+
+    <div class="tip">
+      <strong>କେଉଁଠୁ ଆରମ୍ଭ କରିବେ?</strong> ଏହି page ପୂର୍ଣ୍ଣ ପଢ଼ନ୍ତୁ — AI ବିଷୟରେ mindset set କରନ୍ତୁ, ତା'ପରେ ତଳର modules ଗୋଟିଏ ଗୋଟିଏ କରନ୍ତୁ। ପ୍ରତ୍ୟେକ module 10-15 minutes ର।
+    </div>
+
+    <!-- AI Mindset -->
+    <section>
+      <h2>AI ମାନେ କ'ଣ — ଏବଂ କ'ଣ ନୁହେଁ</h2>
+
+      <p>AI ଗୋଟିଏ tool ଅଟେ — calculator ଭଳି। Calculator ଆସିବା ପରେ math ଶିଖିବା ବନ୍ଦ ହେଲା ନାହିଁ, କିନ୍ତୁ boring calculations fast ହେଲା। ସେପରି AI ଆସିବା ପରେ thinking ବନ୍ଦ କରିବାର ନୁହେଁ — କିନ୍ତୁ repetitive work fast ହୁଏ।</p>
+
+      <p>AI ସବୁଠୁ ଭଲ କାମ କରେ ଯେବେ ଆପଣ ତା'ସହ <strong>interactively</strong> କଥା ହୁଅନ୍ତି। ଥରେ prompt ଦେଇ first output accept କରିବା — ଏହା ସବୁଠୁ common mistake। AI ଲୁ follow-up questions ପଚାରନ୍ତୁ, output edit କରିବାକୁ କୁହନ୍ତୁ, different angle try କରନ୍ତୁ। <strong>Better input = better output।</strong></p>
+
+      <p>କିନ୍ତୁ ମନେ ରଖନ୍ତୁ — AI confident ଲାଗେ, କିନ୍ତୁ ଭୁଲ କରେ। Dates ଭୁଲ ହୁଏ, facts mix ହୁଏ, references fake ହୋଇପାରେ। ଆପଣଙ୍କ କାମ ହେଲା verify କରିବା। AI ବ୍ୟବହାର କରନ୍ତୁ leverage ପାଇଁ, dependence ପାଇଁ ନୁହେଁ।</p>
+    </section>
+
+    <!-- Common Mistakes -->
+    <section>
+      <h2>Students ର Common Mistakes</h2>
+
+      <div class="warning">
+        <strong>ଏସବୁ ଭୁଲ avoid କରନ୍ତୁ:</strong>
+        <ul>
+          <li><strong>First output trust କରିବା</strong> — AI ର ପ୍ରଥମ answer ଗୋଟିଏ draft, final answer ନୁହେଁ। Always improve କରନ୍ତୁ।</li>
+          <li><strong>Verify ନ କରିବା</strong> — AI କହିଥିବା fact Google ରେ check କରନ୍ତୁ। Exam ରେ wrong answer ଲେଖିବା ଠାରୁ 2 minutes verify କରିବା better।</li>
+          <li><strong>Vague prompts ଲେଖିବା</strong> — "explain photosynthesis" ଠାରୁ "explain photosynthesis for 10th std student, with diagram description and 5 MCQs" 10x better prompt।</li>
+          <li><strong>Copy-paste କରିବା</strong> — AI ର output directly submit କରିବା ମାନେ ଶିଖିବା ନୁହେଁ। Output ପଢ଼ନ୍ତୁ, ବୁଝନ୍ତୁ, ତା'ପରେ ନିଜ ଶବ୍ଦରେ ଲେଖନ୍ତୁ।</li>
+          <li><strong>ଗୋଟିଏ tool ରେ ଲାଗି ରହିବା</strong> — Different tasks ପାଇଁ different tools ଭଲ କାମ କରନ୍ତି। Experiment କରନ୍ତୁ।</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Demo -->
+    <section>
+      <h2>Demo: Good vs Bad AI Usage</h2>
+
+      <div class="exercise">
+        <h4>&#10060; ଖରାପ prompt:</h4>
+        <pre>explain history</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>&#9989; ଭଲ prompt:</h4>
+        <pre>ମୁଁ +2 Arts ର student। ମୋତେ Mughal Empire ର decline explain କର — key reasons, timeline, ଏବଂ important events। Simple language ରେ କୁହ, ଏବଂ ଶେଷରେ 5 short answer questions ଦିଅ exam practice ପାଇଁ।</pre>
+      </div>
+
+      <p>ଫରକ ଦେଖନ୍ତୁ — specific topic, level, format, ଏବଂ purpose କୁହାଗଲା। AI ଲୁ exactly ଜଣା ଅଛି କ'ଣ ଦେବେ।</p>
+    </section>
+
+    <!-- Tool Recommendation -->
+    <section>
+      <h2>କେଉଁ AI Tool ବ୍ୟବହାର କରିବେ?</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tool</th>
+            <th>Free / Paid</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Gemini</strong></td>
+            <td>Free</td>
+            <td>ଓଡ଼ିଆରେ କାମ କରେ, Android ରେ free, students ପାଇଁ <strong>recommended</strong>।</td>
+          </tr>
+          <tr>
+            <td><strong>ChatGPT</strong></td>
+            <td>Free / Paid</td>
+            <td>Free version limit ଅଛି। Paid version ($20/month) advanced features ଦେଇଥାଏ।</td>
+          </tr>
+          <tr>
+            <td><strong>Claude</strong></td>
+            <td>Free / Paid</td>
+            <td>Long-form writing ଏବଂ reasoning ପାଇଁ excellent। Paid plan ସାଙ୍ଗମାନଙ୍କ ସହ share ହୁଏ।</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Module Cards -->
+    <section>
+      <h2>Tutorial Modules</h2>
+      <p>ପ୍ରତ୍ୟେକ module independent, କିନ୍ତୁ order ରେ କରିବା best।</p>
+
+      <div class="section-cards">
+        <a href="/aiodia/chhatra/prompting/" class="card">
+          <h3>1. Prompting</h3>
+          <p>AI ଲୁ ଭଲ prompts କିପରି ଲେଖିବେ — basic formula ଶିଖନ୍ତୁ</p>
+        </a>
+        <a href="/aiodia/chhatra/bujhiba/" class="card">
+          <h3>2. ବୁଝିବା</h3>
+          <p>କଠିନ topics AI ବ୍ୟବହାର କରି ବୁଝନ୍ତୁ — explanations, examples, analogies</p>
+        </a>
+        <a href="/aiodia/chhatra/abhyasa/" class="card">
+          <h3>3. ଅଭ୍ୟାସ</h3>
+          <p>AI ରେ study plan ତିଆରି କରନ୍ତୁ, notes summarize କରନ୍ତୁ, practice questions ତିଆରି କରନ୍ତୁ</p>
+        </a>
+        <a href="/aiodia/chhatra/lekhiba/" class="card">
+          <h3>4. ଲେଖିବା</h3>
+          <p>Essays, assignments, reports — AI ରେ writing improve କରନ୍ତୁ</p>
+        </a>
+        <a href="/aiodia/chhatra/projects/" class="card">
+          <h3>5. Projects</h3>
+          <p>School/college projects ପାଇଁ AI ବ୍ୟବହାର କରନ୍ତୁ — research, planning, presentation</p>
+        </a>
+        <a href="/aiodia/chhatra/verification/" class="card">
+          <h3>6. Verification</h3>
+          <p>AI ର output verify କିପରି କରିବେ — fact-checking, cross-referencing</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Exercises -->
+    <section>
+      <h2>Exercise: ଆପଣଙ୍କ AI Workflow ଲେଖନ୍ତୁ</h2>
+      <p>Tutorial ଆରମ୍ଭ କରିବା ଆଗେ — ଆପଣଙ୍କ daily study life ବିଷୟରେ ଭାବନ୍ତୁ। ତଳର prompt Gemini ରେ paste କରନ୍ତୁ:</p>
+
+      <div class="exercise">
+        <h4>Personal Workflow Exercise</h4>
+        <pre>ମୁଁ ଜଣେ [10th / +2 / college] student। ମୋର 3 common tasks ଅଛି:
+1. [e.g., notes summarize କରିବା]
+2. [e.g., math problems solve କରିବା]
+3. [e.g., essay writing]
+
+ପ୍ରତ୍ୟେକ task ପାଇଁ ମୋତେ କୁହ:
+- AI କିପରି help କରିପାରିବ
+- କେଉଁ prompt ବ୍ୟବହାର କରିବି
+- Output verify କିପରି କରିବି
+- କ'ଣ AI ଉପରେ rely କରିବି ନାହିଁ</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Self-Assessment Prompt</h4>
+        <pre>ମୁଁ student ଏବଂ AI tools ବ୍ୟବହାର କରିବା ଶିଖୁଛି। ମୋତେ 5 questions ପଚାର ଯାହା test କରିବ ମୁଁ AI responsibly ବ୍ୟବହାର କରୁଛି ନା ନାହିଁ। ପ୍ରତ୍ୟେକ question ପାଇଁ — good answer ଏବଂ red flag କୁହ।</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Weekly AI Plan</h4>
+        <pre>ମୋର [subject] exam 2 weeks ରେ ଅଛି। ମୋତେ ଗୋଟିଏ study plan ତିଆରି କରିଦିଅ ଯେଉଁଠି AI tools strategically ବ୍ୟବହାର ହୋଇଛି। Plan ରେ କୁହ — କେଉଁଠି AI ବ୍ୟବହାର କରିବି, କେଉଁଠି ନିଜେ କରିବି, ଏବଂ daily time allocation ଦିଅ।</pre>
+      </div>
+    </section>
+
+    <div class="tip">
+      <strong>Key Takeaway:</strong> AI ଆପଣଙ୍କ study partner, examiner ନୁହେଁ। AI ରେ ଶିଖନ୍ତୁ, AI ରେ practice କରନ୍ତୁ — କିନ୍ତୁ understand ଆପଣ ନିଜେ କରନ୍ତୁ। AI ର goal ଆପଣଙ୍କୁ faster ଏବଂ better କରିବା, ଆପଣଙ୍କୁ replace କରିବା ନୁହେଁ।
+    </div>
+
+    <p style="margin-top: 1rem;">
+      <a href="/aiodia/aarambha/">AI ବିଷୟରେ ଏକଦମ ନୂଆ? ଆରମ୍ଭ ରୁ ଶୁରୁ କରନ୍ତୁ &rarr;</a>
+    </p>
+
+    <!-- Page Navigation -->
+    <nav style="display: flex; justify-content: flex-end; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+      <a href="/aiodia/chhatra/prompting/">ପରବର୍ତ୍ତୀ: Prompting &rarr;</a>
+    </nav>
+
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

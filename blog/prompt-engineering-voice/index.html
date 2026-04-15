@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElevenLabs Prompt Engineering: Voice — AI Odia</title>
+  <meta name="description" content="ElevenLabs ରେ natural-sounding narration କିପରି ପାଇବେ? Voice selection, text formatting, settings — ସବୁ ଶିଖନ୍ତୁ ଓଡ଼ିଆରେ। Ready-to-use templates included।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSX7QN8HXY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DSX7QN8HXY');
+  </script>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/aiodia/" class="logo">
+        <img src="/aiodia/assets/logo.svg" alt="AI Odia logo">
+        <span>AI</span> Odia
+      </a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a class="dropdown-label" href="/aiodia/aarambha/" style="color: var(--color-accent);">&#127937; ଆରମ୍ଭ</a>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/lekha/">&#128218; ଶିଖନ୍ତୁ &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/lekha/">&#9997; ଲେଖା — Writing</a></li>
+            <li><a href="/aiodia/code/">&lt;/&gt; Code</a></li>
+            <li><a href="/aiodia/dekha/">&#127912; ଦେଖା — Visual</a></li>
+            <li><a href="/aiodia/suna/">&#127911; ଶୁଣା — Audio</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/tools/">&#128295; Tools &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/claude/">Claude</a></li>
+            <li><a href="/aiodia/chatgpt/">ChatGPT</a></li>
+            <li><a href="/aiodia/gemini/">Gemini</a></li>
+            <li><a href="/aiodia/perplexity/">Perplexity</a></li>
+            <li><a href="/aiodia/claude-code/">Claude Code</a></li>
+            <li class="dropdown-more"><a href="/aiodia/tools/">&#x2026;</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/chhatra/">&#127891; ଛାତ୍ର &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/chhatra/">Overview</a></li>
+            <li><a href="/aiodia/chhatra/prompting/">Prompting</a></li>
+            <li><a href="/aiodia/chhatra/bujhiba/">ବୁଝିବା</a></li>
+            <li><a href="/aiodia/chhatra/abhyasa/">ଅଭ୍ୟାସ</a></li>
+            <li><a href="/aiodia/chhatra/lekhiba/">ଲେଖିବା</a></li>
+            <li class="dropdown-more"><a href="/aiodia/chhatra/">&#x2026;</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/blog/">&#128221; Blog &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/blog/chatgpt-vs-claude-vs-gemini/">ChatGPT vs Claude vs Gemini</a></li>
+            <li><a href="/aiodia/blog/ai-youtube-video-workflow/">YouTube Video AI Workflow</a></li>
+            <li><a href="/aiodia/blog/aggregators/">AI Aggregators</a></li>
+            <li><a href="/aiodia/blog/prompt-engineering-copywriting/">Prompt Engineering: Copywriting</a></li>
+            <li><a href="/aiodia/blog/prompt-engineering-ad-images/">Prompt Engineering: Ad Images</a></li>
+            <li class="dropdown-more"><a href="/aiodia/blog/">&#x2026;</a></li>
+          </ul>
+        </li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">&#9790;</button>
+    </div>
+  </nav>
+
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/blog/">Blog</a> &rsaquo; Prompt Engineering: Voice
+      </div>
+      <h1>ElevenLabs ରେ narration — natural voice କିପରି ପାଇବେ?</h1>
+    </div>
+
+    <section>
+      <p>ElevenLabs ରେ account ତିଆରି କଲେ, text paste କଲେ, generate ଦାବିଲେ — ଏବଂ ଆବାଜ robotic ଆସିଲା? ଆପଣ ଏକୁଟିଆ ନୁହଁନ୍ତି। ଅଧିକାଂଶ ଲୋକଙ୍କ ପ୍ରଥମ experience ଏପରି ଥାଏ।</p>
+
+      <p>Problem ଏହା ଯେ ElevenLabs ରେ "prompt" ମାନେ ଶୁଦ୍ଧ text ନୁହେଁ। ଆପଣଙ୍କ real prompt ହେଲା <strong>ଚାରି ଗୋଟି ଜିନିଷ ଏକାଠି</strong>: voice selection, text formatting, SSML-like controls, ଏବଂ stability/clarity settings। ଏହି ଚାରୋଟି ଠିକ୍ align ହେଲେ ତେବେ natural-sounding output ମିଳିବ।</p>
+
+      <p>ଏହି tutorial ରେ ଆମେ ଗୋଟିଏ real project କରିବା — <strong>YouTube explainer video ପାଇଁ narration</strong>।</p>
+    </section>
+
+    <section>
+      <h2>Part 1: YouTube Narration — Bad ରୁ Great</h2>
+
+      <div class="warning">
+        <h3>Bad Approach: Raw text paste କରିବା</h3>
+        <p>ଅଧିକ ଲୋକ ଏପରି କରନ୍ତି: Google Docs ରୁ paragraph copy କରନ୍ତି, ElevenLabs ରେ paste କରନ୍ତି, random voice ବାଛନ୍ତି, default settings ରଖନ୍ତି, ଏବଂ Generate ଦାବନ୍ତି।</p>
+        <p><strong>Result:</strong> Robotic pacing, ଭୁଲ emphasis, awkward pauses, ଏବଂ monotone delivery।</p>
+      </div>
+
+      <div class="tip">
+        <h3>Better Approach: Basic formatting + ଠିକ୍ voice</h3>
+        <ul>
+          <li><strong>Hindi voice ବାଛନ୍ତୁ</strong> — ElevenLabs ରେ dedicated Odia voices ଏବେ ନାହିଁ, କିନ୍ତୁ Hindi voices accent-wise ସବୁଠୁ ନିକଟ</li>
+          <li><strong>Text ଛୋଟ paragraphs ରେ ଭାଙ୍ଗନ୍ତୁ</strong> — 2-3 sentences max per paragraph</li>
+          <li><strong>"..." ବ୍ୟବହାର କରନ୍ତୁ pauses ପାଇଁ</strong> — "Aau result kana aasila... completely unexpected."</li>
+          <li><strong>Commas ଅଧିକ ବ୍ୟବହାର କରନ୍ତୁ</strong> — Commas = breathing room</li>
+          <li><strong>Stability slider adjust କରନ୍ତୁ</strong> — Narration ପାଇଁ ~0.5 ଭଲ</li>
+        </ul>
+      </div>
+
+      <div class="exercise">
+        <h3>Great Approach: Full Professional Workflow</h3>
+
+        <h4>Step 1: Gemini ରେ script ଲେଖନ୍ତୁ (free!)</h4>
+        <p><a href="/aiodia/gemini/">Gemini</a> ଲୁ ଏହି prompt ଦିଅନ୍ତୁ:</p>
+        <blockquote>
+          "Write a YouTube narration script about [topic]. Use Romanized Hindustani (Hindi-Odia mix). Add '...' for dramatic pauses. Keep sentences short — 2-3 sentences per paragraph. Mark emphasis words in CAPS. Write numbers in words. Make it conversational, like talking to a friend."
+        </blockquote>
+
+        <h4>Step 2: Text formatting — ଏହା ଆପଣଙ୍କ real "prompt"</h4>
+        <ul>
+          <li><strong>Short paragraphs (2-3 sentences max)</strong> — ପ୍ରତ୍ୟେକ paragraph = ଗୋଟିଏ natural pause</li>
+          <li><strong>"..." dramatic pauses ପାଇଁ</strong> — "Aau result kana aasila... bilkul unexpected!"</li>
+          <li><strong>CAPS emphasis ପାଇଁ</strong> — "He REALLY important achi" ରେ "REALLY" ଉପରେ stress ପଡ଼େ</li>
+          <li><strong>Numbers ଶବ୍ଦରେ ଲେଖନ୍ତୁ</strong> — "ତିନିଶହ ଟଙ୍କା" ଲେଖନ୍ତୁ, "300 ଟଙ୍କା" ନୁହେଁ</li>
+        </ul>
+
+        <h4>Step 3: Voice selection — ସମୟ ନିଅନ୍ତୁ ଏଠାରେ</h4>
+        <ul>
+          <li><strong>Hindi voices ଖୋଜନ୍ତୁ</strong> — Voice Library ରେ language filter "Hindi" ଲଗାନ୍ତୁ</li>
+          <li><strong>Energy level match କରନ୍ତୁ</strong> — YouTube explainer ପାଇଁ medium-high energy voice</li>
+          <li><strong>Short test କରନ୍ତୁ</strong> — ଗୋଟିଏ-ଦୁଇଟିଏ sentences generate କରନ୍ତୁ ଆଗେ</li>
+        </ul>
+
+        <h4>Step 4: Settings tune କରନ୍ତୁ</h4>
+        <ul>
+          <li><strong>Stability: ~0.50</strong> — Narration ପାଇଁ balanced setting</li>
+          <li><strong>Clarity + Similarity Enhancement: ~0.75</strong></li>
+          <li><strong>Style exaggeration: low ରଖନ୍ତୁ</strong></li>
+        </ul>
+
+        <h4>Step 5: Chunks ରେ generate କରନ୍ତୁ</h4>
+        <p>Full 10-minute script ଏକାଥରେ generate କରନ୍ତୁ ନାହିଁ। Quality per chunk ବହୁତ ଭଲ ଆସେ।</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Part 2: Ready-to-Use Text Templates</h2>
+      <p>ତଳର templates directly ElevenLabs ରେ paste କରନ୍ତୁ। <code>[brackets]</code> ର content ଆପଣଙ୍କ topic ରେ replace କରନ୍ତୁ।</p>
+
+      <div class="exercise">
+        <h3>Template 1: YouTube Intro</h3>
+<pre>
+Namaskaar bandhu mane!
+
+Aaji aame sikhiba BHANNAT trick gotie...
+jaahaa re tumara [topic] completely badli jaiba.
+
+Mun tumaku step by step dekheiba...
+ekdam simple language re.
+
+Tar video LAST paryanta dekha...
+kaaran BEST part sesh re achhi!
+</pre>
+      </div>
+
+      <div class="exercise">
+        <h3>Template 2: Product Review Narration</h3>
+<pre>
+Aaji aame review kariba... [Product Name].
+
+Mun eha product [duration] byabahaar kali...
+aau honestly kahuchi, kichhi jinis BAHUT bhala achhi,
+tar kichhire improvement lagiba.
+
+Aage positives dekhiba.
+
+Pahila point, [feature gotie].
+Eha REALLY useful achhi kaaran [reason].
+Daily use re mote personally bahut bhalaa lagila.
+
+Kintu... gotie problem achhi.
+[Problem explain kara].
+Ehi price range re eha expected nuhen.
+
+Tar FINAL verdict?
+Jadi tumaku [use case] pain ghenibaaku achhi...
+tar definitely worth achhi.
+Kintu [alternative use case] pain... tike bhaaba.
+</pre>
+      </div>
+
+      <div class="exercise">
+        <h3>Template 3: Educational Explainer (Students)</h3>
+<pre>
+Chala, aaji aame bujhiba... [concept name].
+
+Bahut simple achhi, tension nia naahin.
+
+[Concept] maane kaana?
+Simple bhasa re kahile tar...
+[one line explanation].
+
+Gotie example dekhiba.
+
+Dhara tume [relatable everyday example].
+Tahi re [concept] kemiti laagu hue...
+[step by step explain kara].
+
+Dekha, kete SIMPLE achhi!
+
+Ebe gotie important point...
+[key point CAPS re highlight kara].
+Eha exam re PAKKA aase... mane rakhiba.
+</pre>
+      </div>
+
+      <div class="exercise">
+        <h3>Template 4: Podcast Intro and Outro</h3>
+<pre>
+INTRO:
+
+Namaskaar aau swagatam... [Podcast Name] re!
+
+Mun heuchi [tumara naama]...
+aau aaji aame kahiba [topic] bishaya re.
+
+Aajira episode SPECIAL achhi...
+kaaran [reason why special].
+
+Tar chala aarambha kariba!
+
+---
+
+OUTRO:
+
+Tar aaji aame sikhilu [one line summary].
+
+Tumaku ehi episode bhala lagithile tar...
+SUBSCRIBE pakka karanta.
+Aau comments re kahanta...
+tumaku kauna topic re episode darkar.
+
+Bhetiba aagami episode re...
+[Podcast Name] re!
+Se paryanta... keep learning, keep growing.
+</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>Part 3: Common Mistakes</h2>
+
+      <div class="warning">
+        <h3>Mistake 1: Raw text paste କରିବା</h3>
+        <p>Google Docs କିମ୍ବା ChatGPT ରୁ directly copy-paste କରନ୍ତୁ ନାହିଁ। ସେ text ରେ formatting ନଥାଏ — no pauses, no emphasis markers। <strong>Fix:</strong> Part 1 ର formatting rules follow କରନ୍ତୁ।</p>
+      </div>
+
+      <div class="warning">
+        <h3>Mistake 2: Odia script ବ୍ୟବହାର କରିବା</h3>
+        <p>Currently Romanized Odia (English letters ରେ) ଅଧିକାଂଶ ସମୟରେ BETTER sound କରେ Odia script ଠାରୁ। <strong>Fix:</strong> "Namaskaar bandhu mane" ଲେଖନ୍ତୁ, "ନମସ୍କାର ବନ୍ଧୁ ମାନେ" ନୁହେଁ।</p>
+      </div>
+
+      <div class="warning">
+        <h3>Mistake 3: ଗୋଟିଏ ଲମ୍ବା audio generate କରିବା</h3>
+        <p><strong>Fix:</strong> Script ଲୁ logical chunks ରେ divide କରନ୍ତୁ। ପ୍ରତ୍ୟେକ chunk independently generate କରନ୍ତୁ। ତା'ପରେ Audacity କିମ୍ବା CapCut ରେ join କରନ୍ତୁ।</p>
+      </div>
+
+      <div class="warning">
+        <h3>Mistake 4: Stability setting ଭୁଲ ରଖିବା</h3>
+        <p><strong>Fix:</strong> Narration ପାଇଁ ~0.50 ରେ ଆରମ୍ଭ କରନ୍ତୁ। Expressive content ପାଇଁ ଟିକେ lower (0.4)। Consistent content ପାଇଁ ଟିକେ higher (0.6)।</p>
+      </div>
+
+      <div class="warning">
+        <h3>Mistake 5: Short test ନ କରିବା</h3>
+        <p><strong>Fix:</strong> ALWAYS ପ୍ରଥମେ ଦୁଇ-ତିନୋଟି sentences generate କରନ୍ତୁ। Voice, settings, formatting — ସବୁ check କରନ୍ତୁ। Satisfied ହେଲେ ତେବେ full script generate କରନ୍ତୁ।</p>
+      </div>
+    </section>
+
+    <div class="tip">
+      <p><strong>Quick summary:</strong> ElevenLabs ରେ "prompt engineering" ମାନେ text formatting + voice selection + settings। ଏହି ତିନୋଟି ଜିନିଷ ଠିକ୍ କଲେ professional-quality narration ମିଳେ। Templates ବ୍ୟବହାର କରନ୍ତୁ, chunks ରେ generate କରନ୍ତୁ, ଏବଂ ALWAYS short test ଆଗେ କରନ୍ତୁ।</p>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>AIOdia</strong> — AI ଶିଖନ୍ତୁ, ଓଡ଼ିଆରେ. Free and open.</p>
+    <p>A project by <a href="https://instamarathi.github.io">InstaMarathi</a></p>
+    <p><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener" style="color: inherit;">CC BY-NC-ND 4.0</a> — share freely, credit required, no commercial use, no derivatives.</p>
+  </footer>
+
+  <script>
+    (function() {
+      var toggle = document.getElementById('themeToggle');
+      var stored = localStorage.getItem('aiodia-theme');
+      if (stored) document.documentElement.setAttribute('data-theme', stored);
+      function updateIcon() {
+        toggle.textContent = document.documentElement.getAttribute('data-theme') === 'light' ? '\u2600' : '\u263E';
+      }
+      updateIcon();
+      toggle.addEventListener('click', function() {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('aiodia-theme', next);
+        updateIcon();
+      });
+      document.getElementById('navHamburger').addEventListener('click', function() {
+        document.getElementById('navLinks').classList.toggle('open');
+      });
+      document.querySelectorAll('.dropdown-label').forEach(function(label) {
+        label.addEventListener('click', function(e) {
+          if (window.innerWidth <= 767) {
+            e.preventDefault();
+            this.parentElement.classList.toggle('mobile-open');
+          }
+        });
+      });
+      // Copy buttons on prompt-block and exercise boxes
+      document.querySelectorAll('.prompt-block, .exercise').forEach(function(el) {
+        el.classList.add('copy-wrap');
+        var btn = document.createElement('button');
+        btn.className = 'copy-btn';
+        btn.textContent = 'Copy';
+        btn.addEventListener('click', function() {
+          var text = el.textContent.replace(/^Copy(ed!)?/, '').trim();
+          // Remove the label text (e.g. "Command Prompt", exercise h4)
+          var label = el.querySelector('.label, h4');
+          if (label) text = text.replace(label.textContent, '').trim();
+          navigator.clipboard.writeText(text).then(function() {
+            btn.textContent = 'Copied!';
+            btn.classList.add('copied');
+            setTimeout(function() {
+              btn.textContent = 'Copy';
+              btn.classList.remove('copied');
+            }, 1500);
+          });
+        });
+        el.appendChild(btn);
+      });
+    })();
+  </script>
+
+
+</body>
+</html>

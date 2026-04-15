@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transcription — AI Odia</title>
+  <meta name="description" content="Audio ଆଉ video ର transcription କରନ୍ତୁ AI ରେ। Whisper ବ୍ୟବହାର କରି ଯେକୌଣସି language ରେ audio ରୁ text କରନ୍ତୁ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; ଶୁଣା &rsaquo; Transcription
+      </div>
+      <h1>Transcription</h1>
+    </div>
+
+    <p>Audio ଆଉ video ର text ରେ ରୂପାନ୍ତର କରନ୍ତୁ। Lectures, meetings, interviews, podcasts — ଯେକୌଣସି audio ର accurate transcription ମିନିଟରେ। ଓଡ଼ିଆ, Hindi, English — ସବୁ languages support ହୁଏ।</p>
+
+    <h2>Tool Comparison</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Tool</th>
+          <th>Free / Paid</th>
+          <th>Key Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Gemini</strong></td>
+          <td>Free</td>
+          <td>Google Gemini ରେ audio file upload କରନ୍ତୁ, transcription ମାଗନ୍ତୁ। ଓଡ଼ିଆ audio ଭଲ ଭାବେ ବୁଝେ। Free ଅଛି ଆଉ summary ମଧ୍ୟ ଏକଦମ କରେ। ସବୁଠୁ easy method।</td>
+        </tr>
+        <tr>
+          <td><strong>Whisper (OpenAI)</strong></td>
+          <td>Free, open source</td>
+          <td>ସବୁଠୁ accurate transcription engine। Local machine ରେ run ହୁଏ (privacy ପାଇଁ best)। ଓଡ଼ିଆ support ଅଛି। Technical setup ଲାଗେ — Python knowledge ଦରକାର।</td>
+        </tr>
+        <tr>
+          <td><strong>Otter.ai</strong></td>
+          <td>Free tier (300 min/month), Pro $17/month</td>
+          <td>English transcription ପାଇଁ best। Real-time transcription କରେ — meeting ରେ live captions। Speaker identification feature ଅଛି। ଓଡ଼ିଆ support limited।</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Copy-Paste Prompts</h2>
+
+    <div class="exercise">
+      <h4>Gemini ରେ Audio Transcribe କରନ୍ତୁ</h4>
+      <p>Gemini (gemini.google.com) ରେ ଯାଆନ୍ତୁ → audio file upload କରନ୍ତୁ → ଏହି prompt ଦିଅନ୍ତୁ:<br><br>
+      "Transcribe this audio file accurately. The audio is in Odia. Keep the original Odia text in Odia script. Add paragraph breaks where there are natural pauses. If there are multiple speakers, label them as Speaker 1, Speaker 2, etc."</p>
+    </div>
+
+    <div class="exercise">
+      <h4>Transcription Clean Up କରନ୍ତୁ</h4>
+      <p>Transcription ହେଲା ପରେ Gemini କୁ ଏହି prompt ଦିଅନ୍ତୁ:<br><br>
+      "Clean up this transcription: remove filler words (um, uh, ହଁ, ମାନେ repeated), fix obvious errors, add proper punctuation. Keep the meaning exactly the same — don't rephrase. Output in the same language as the original."</p>
+    </div>
+
+    <div class="exercise">
+      <h4>Meeting Notes ତିଆରି କରନ୍ତୁ Transcription ରୁ</h4>
+      <p>Meeting recording transcribe କଲା ପରେ ଏହି prompt ବ୍ୟବହାର କରନ୍ତୁ:<br><br>
+      "From this meeting transcription, create structured notes: 1) Key decisions made, 2) Action items with who is responsible, 3) Important points discussed, 4) Next steps. Keep it concise. Output in the same language as the meeting."</p>
+    </div>
+
+    <div class="exercise">
+      <h4>Lecture Notes — Transcript ରୁ Study Material</h4>
+      <p>"Convert this lecture transcription into well-organized study notes. Add headings for each topic discussed. Highlight key concepts and definitions. Create a brief summary at the end. Keep technical terms as-is but explain them in simple Odia where possible."</p>
+    </div>
+
+    <h2>Tips</h2>
+
+    <div class="tip">
+      <h4>Best Transcription Results କିପରି ପାଇବେ?</h4>
+      <ul>
+        <li><strong>Gemini ସବୁଠୁ easy:</strong> କେବଳ audio upload କରନ୍ତୁ ଆଉ "transcribe this" କୁହନ୍ତୁ। Free ଅଛି, setup ନାହିଁ, account ତିଆରି କଲେ ହେଲା।</li>
+        <li><strong>ଓଡ଼ିଆ audio ପାଇଁ:</strong> Gemini କିମ୍ବା Whisper best। Otter.ai English ପାଇଁ ଭଲ କିନ୍ତୁ ଓଡ଼ିଆ ପାଇଁ ଏବେ ସେତେ accurate ନୁହେଁ।</li>
+        <li><strong>Audio quality matters:</strong> Clear audio = accurate transcription। Background noise ଥିଲେ accuracy କମ୍ ହୁଏ।</li>
+        <li><strong>Long recordings split କରନ୍ତୁ:</strong> 2 ଘଣ୍ଟାରୁ ବଡ଼ recording ଥିଲେ smaller parts ରେ split କରନ୍ତୁ — accuracy ଭଲ ରହେ।</li>
+        <li><strong>Privacy sensitive content:</strong> Whisper locally run ହୁଏ — ଆପଣଙ୍କ data କୁଆଡ଼େ ବି upload ହୁଏ ନାହିଁ। Confidential meetings ପାଇଁ best option।</li>
+      </ul>
+    </div>
+    <div class="tip">
+      <h4>ପରବର୍ତ୍ତୀ step</h4>
+      <p>Transcription ହେଲା? ଏବେ content repurpose କରନ୍ତୁ — <a href="/aiodia/lekha/copywriting/">Copywriting →</a></p>
+    </div>
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

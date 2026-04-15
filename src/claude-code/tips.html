@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code Tips & Tricks — AI Odia</title>
+  <meta name="description" content="Claude Code ରୁ maximum output ପାଇବା ପାଇଁ ଏହି tips ଏବଂ tricks ବ୍ୟବହାର କରନ୍ତୁ। CLAUDE.md, specific prompts, /compact, git integration ଏବଂ ଆହୁରି ବହୁତ — ସହଜ ଓଡ଼ିଆରେ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Navigation -->
+{{NAV}}
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/claude-code/">Claude Code</a> &rsaquo; Tips &amp; Tricks
+      </div>
+      <h1>Tips &amp; Tricks</h1>
+      <p class="subtitle" style="color: var(--color-text-light); font-size: 1.05rem;">Claude Code ରୁ maximum ପାଇବା ପାଇଁ ଏହି tips ବ୍ୟବହାର କରନ୍ତୁ</p>
+    </div>
+
+    <!-- Tip 1: CLAUDE.md -->
+    <div class="tip">
+      <h4>Tip 1: CLAUDE.md file ବ୍ୟବହାର କରନ୍ତୁ</h4>
+      <p>Project root ରେ <code>CLAUDE.md</code> ନାମର file ବନାନ୍ତୁ। ତାରେ project ବିଷୟରେ instructions ଲେଖନ୍ତୁ — Claude <strong>ପ୍ରତିଥର</strong> ଏହି file ପଢ଼େ session ଆରମ୍ଭ କରିବା ସମୟରେ।</p>
+      <p>Example:</p>
+      <div class="prompt-block"><span class="label">CLAUDE.md</span>This is a React project. Use TypeScript. Follow existing code style.
+Always write tests for new features.</div>
+      <p>ଏହା ମାନେ Claude ଙ୍କୁ ଥରେ କୁହନ୍ତୁ, ସେ ମନେ ରଖେ। ବାରମ୍ବାର same instructions ଦେବା ଦରକାର ନାହିଁ!</p>
+    </div>
+
+    <!-- Tip 2: Specific prompts -->
+    <h2>Tip 2: Specific prompts ଲେଖନ୍ତୁ</h2>
+    <p>Claude ଙ୍କୁ ଯେତେ specific କହିବେ, ସେତେ ଭଲ output ମିଳିବ। Bad vs Good prompts ଦେଖନ୍ତୁ:</p>
+
+    <div class="prompt-block" style="border-left: 4px solid var(--color-warning-border);">
+      <span class="label">Bad prompt</span>Fix this</div>
+    <p style="font-size: 0.9rem; color: var(--color-text-light);">Claude ଙ୍କୁ କଣ fix କରିବ ତାହା ଜଣାଯାଏ ନାହିଁ — କେଉଁ error? କେଉଁ file?</p>
+
+    <div class="prompt-block" style="border-left: 4px solid var(--color-green);">
+      <span class="label">Good prompt</span>Fix the login error — when I click submit, it shows 'undefined is not a function' in console</div>
+
+    <div class="prompt-block" style="border-left: 4px solid var(--color-warning-border);">
+      <span class="label">Bad prompt</span>Make it better</div>
+    <p style="font-size: 0.9rem; color: var(--color-text-light);">କଣ better? Speed? Design? Readability? Claude ଙ୍କୁ guess କରିବାକୁ ହୁଏ।</p>
+
+    <div class="prompt-block" style="border-left: 4px solid var(--color-green);">
+      <span class="label">Good prompt</span>Make the homepage load faster by lazy-loading images</div>
+
+    <!-- Tip 3: /compact -->
+    <h2>Tip 3: /compact ବ୍ୟବହାର କରନ୍ତୁ</h2>
+    <p>ଲମ୍ବା conversation ରେ Claude ର context window ଭରିଯାଏ — response slow ହୁଏ ଏବଂ accuracy କମ୍ ହୁଏ।</p>
+    <div class="prompt-block"><span class="label">Claude Code prompt</span>/compact</div>
+    <p><code>/compact</code> ନେ conversation compress ହୁଏ — Claude faster ଏବଂ accurately respond କରେ। ପୁରୁଣା messages summarize ହୁଏ, କିନ୍ତୁ important context ଥାଏ।</p>
+    <div class="tip">
+      <h4>Rule of thumb</h4>
+      <p>20+ messages ହୋଇଗଲେ <code>/compact</code> କରନ୍ତୁ। Conversation ବହୁତ ଲମ୍ବା ହୋଇଗଲା ଏପରି ଲାଗିଲେ ସଙ୍ଗେ ସଙ୍ଗେ କରନ୍ତୁ।</p>
+    </div>
+
+    <!-- Tip 4: Git integration -->
+    <h2>Tip 4: Git integration</h2>
+    <p>Claude Code git ସହ deeply integrate ଅଛି। ଆପଣ git commands manually ଲେଖିବା ଦରକାର ନାହିଁ — natural language ରେ କୁହନ୍ତୁ:</p>
+
+    <div class="prompt-block"><span class="label">Claude Code prompt</span>Commit my changes with a good message</div>
+    <p>Claude descriptive commit message ଲେଖେ — changed files ଦେଖି automatic.</p>
+
+    <div class="prompt-block"><span class="label">Claude Code prompt</span>Create a new branch called feature-login and switch to it</div>
+
+    <div class="prompt-block"><span class="label">Claude Code prompt</span>Show me what changed since yesterday</div>
+
+    <div class="tip">
+      <h4>Git init ନ ଥିଲେ?</h4>
+      <p>Project ରେ git init ନ ଥିଲେ Claude ଙ୍କୁ କୁହନ୍ତୁ: <code>"Initialize git in this project"</code> — ସେ setup କରିବ।</p>
+    </div>
+
+    <!-- Tip 5: Multiple files -->
+    <h2>Tip 5: Multiple files ଏକାଥରେ handle କରନ୍ତୁ</h2>
+    <p>Claude ଙ୍କୁ whole project context ଥାଏ — ଗୋଟେ file ନୁହେଁ, <strong>ସବୁ files</strong>। ତେଣୁ batch operations ସହଜରେ ହୁଏ:</p>
+
+    <div class="prompt-block"><span class="label">Claude Code prompt</span>Rename all .js files to .ts and update imports</div>
+    <p>Claude ସବୁ files ବଦଳାଏ — imports, references ସବୁ update କରେ।</p>
+
+    <div class="prompt-block"><span class="label">Claude Code prompt</span>Add error handling to all API calls in the src folder</div>
+    <p>ଗୋଟେ ଗୋଟେ file ଖୋଲି ବଦଳାଇବା ଦରକାର ନାହିଁ — Claude ଏକାଥରେ ସବୁ କରେ।</p>
+
+    <!-- Tip 6: Learn from Claude -->
+    <h2>Tip 6: Claude ଙ୍କଠାରୁ ଶିଖନ୍ତୁ</h2>
+    <p>Claude Code ହେଉଛି ବସ୍ code ଲେଖିବା tool ନୁହେଁ — ଏହା coding ଶିଖିବାର <strong>fastest way</strong> ଅଟେ। Personalized tutor!</p>
+
+    <div class="prompt-block"><span class="label">Claude Code prompt</span>Explain what you just wrote, line by line</div>
+    <p>Code ଲେଖିଲା ପରେ ଏହା ପଚାରନ୍ତୁ — ପ୍ରତ୍ୟେକ line କଣ କରେ ତାହା ବୁଝିବେ।</p>
+
+    <div class="prompt-block"><span class="label">Claude Code prompt</span>Why did you choose this approach instead of using a for loop?</div>
+
+    <div class="prompt-block"><span class="label">Claude Code prompt</span>What are the potential bugs in this code?</div>
+    <p>Claude ଆପଣଙ୍କୁ code review ମଧ୍ୟ କରି ଦିଏ — bugs, edge cases, improvements ସବୁ କହେ।</p>
+
+    <!-- Tip 7: Cost-saving tips -->
+    <div class="warning">
+      <h4>Tip 7: Cost-saving tips</h4>
+      <ul>
+        <li><strong>Free tier limited ଅଛି</strong> — ବଡ଼ projects ପାଇଁ Pro plan ($20/month) କିମ୍ବା Max plan ($100/month) ଲାଗେ</li>
+        <li><strong>/compact ବ୍ୟବହାର କରନ୍ତୁ</strong> — କମ୍ tokens = କମ୍ cost</li>
+        <li><strong>Clear, specific prompts</strong> = କମ୍ back-and-forth = କମ୍ usage</li>
+        <li><strong>ଛୋଟ tasks</strong> free tier ରେ ସହଜରେ ହୁଏ — experiments କରନ୍ତୁ</li>
+      </ul>
+    </div>
+
+    <!-- Tip 8: Common mistakes -->
+    <div class="warning">
+      <h4>Tip 8: Common mistakes avoid କରନ୍ତୁ</h4>
+      <ul>
+        <li><strong>Sensitive information</strong> (passwords, API keys) Claude ଙ୍କୁ ଦିଅନ୍ତୁ ନାହିଁ — ସେଗୁଡ଼ିକ Anthropic ର servers ରେ ଯାଏ</li>
+        <li><strong>Production server</strong> ଉପରେ directly Claude Code run କରନ୍ତୁ ନାହିଁ — development environment ବ୍ୟବହାର କରନ୍ତୁ</li>
+        <li>Claude ର ସବୁ output <strong>blindly trust କରନ୍ତୁ ନାହିଁ</strong> — review କରନ୍ତୁ, test କରନ୍ତୁ</li>
+        <li>Important files ର <strong>backup ରଖନ୍ତୁ</strong> — changes କରିବା ଆଗରୁ git commit କରନ୍ତୁ</li>
+      </ul>
+    </div>
+
+    <!-- Summary -->
+    <div class="exercise">
+      <h4>Summary — Quick Checklist</h4>
+      <ul>
+        <li><code>CLAUDE.md</code> file ବନାନ୍ତୁ — project instructions ଥରେ ଲେଖନ୍ତୁ</li>
+        <li>Specific prompts ଲେଖନ୍ତୁ — "Fix this" ବଦଳରେ detail ଦିଅନ୍ତୁ</li>
+        <li><code>/compact</code> ବ୍ୟବହାର କରନ୍ତୁ — ଲମ୍ବା conversations compress କରନ୍ତୁ</li>
+        <li>Git ବ୍ୟବହାର କରନ୍ତୁ — Claude ଙ୍କୁ natural language ରେ git commands କୁହନ୍ତୁ</li>
+        <li>Claude ଙ୍କଠାରୁ ଶିଖନ୍ତୁ — "Explain this" ପଚାରନ୍ତୁ</li>
+        <li>Cost manage କରନ୍ତୁ — specific prompts + /compact = କମ୍ tokens</li>
+        <li>Safe ରୁହନ୍ତୁ — passwords ଦିଅନ୍ତୁ ନାହିଁ, output review କରନ୍ତୁ, backup ରଖନ୍ତୁ</li>
+      </ul>
+    </div>
+
+    <!-- Page Navigation -->
+    <div class="page-nav">
+      <a href="/aiodia/claude-code/demos.html" class="prev">
+        &larr; Previous<br>
+        <strong>Demos</strong>
+      </a>
+      <div class="card" style="flex: 1; text-align: center;">
+        <p style="margin-bottom: 0.5rem; font-size: 1rem;">ସବୁ ଶିଖିଗଲେ? ଏବେ try କରନ୍ତୁ!</p>
+        <p style="color: var(--color-text-light); font-size: 0.9rem; margin-bottom: 0;">ଯେକୌଣସି project ଆରମ୍ଭ କରନ୍ତୁ ଏବଂ Claude Code ଙ୍କୁ ସାଥୀ ନିଅନ୍ତୁ।</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+{{FOOTER}}
+
+</body>
+</html>

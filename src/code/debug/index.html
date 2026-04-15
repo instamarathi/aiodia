@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debug & Fix — AI Odia</title>
+  <meta name="description" content="Debug & Fix — AI ରେ Debug & Fix କିପରି କରିବେ ଶିଖନ୍ତୁ ଓଡ଼ିଆରେ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; Code &rsaquo; Debug & Fix
+      </div>
+      <h1>Debug & Fix</h1>
+    </div>
+
+    <p>Error ଆସୁଛି? Code କାମ କରୁ ନାହିଁ? AI କୁ error message ଦେଖାନ୍ତୁ — ସେ bug ଖୋଜେ, explain କରେ, ଆଉ fix ଦିଏ। Stack traces, runtime errors, logic bugs — ସବୁ handle କରେ।</p>
+
+    <h2>କେଉଁ Tools ବ୍ୟବହାର କରିବେ?</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Tool</th>
+          <th>Free / Paid</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Claude Code</strong></td>
+          <td>Paid ($20/mo)</td>
+          <td>Terminal-based — ଆପଣଙ୍କ full codebase ପଢ଼େ। Bug କେଉଁଠି ଅଛି ସେ context ସହ ଖୋଜେ। Debugging ପାଇଁ best।</td>
+        </tr>
+        <tr>
+          <td><strong>Cursor</strong></td>
+          <td>Free tier + Paid</td>
+          <td>VS Code ରେ error select କରନ୍ତୁ, AI fix suggest କରେ। Inline debugging — ବହୁତ convenient।</td>
+        </tr>
+        <tr>
+          <td><strong>ChatGPT</strong></td>
+          <td>Free tier + Paid</td>
+          <td>Error message paste କରନ୍ତୁ, explanation ଆଉ fix ମିଳେ। Free tier ରେ ମଧ୍ୟ ଭଲ କାମ କରେ।</td>
+        </tr>
+        <tr>
+          <td><strong>Gemini</strong></td>
+          <td>Free</td>
+          <td>Google ର AI — free ଅଛି। Error messages explain କରେ, fix suggest କରେ। ଆରମ୍ଭ ଏଠୁ କରନ୍ତୁ।</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="tip">
+      <h4>Recommend: Claude Code କିମ୍ବା Gemini</h4>
+      <p>Full project debug କରିବାକୁ ହେଲେ <strong>Claude Code</strong> ବ୍ୟବହାର କରନ୍ତୁ — ସେ ଆପଣଙ୍କ ସବୁ files ପଢ଼େ ଆଉ bug ଖୋଜେ। Quick fix ପାଇଁ <strong>Gemini</strong> (free) ବ୍ୟବହାର କରନ୍ତୁ — error paste କରନ୍ତୁ, answer ମିଳେ।</p>
+    </div>
+
+    <h2>Copy-Paste Prompts</h2>
+    <p>Error message କିମ୍ବା code copy କରନ୍ତୁ ଆଉ ଏହି prompts ବ୍ୟବହାର କରନ୍ତୁ।</p>
+
+    <div class="exercise">
+      <h4>Error Message Fix କରନ୍ତୁ</h4>
+      <p>I'm getting this error in my Python/JavaScript/Java code:
+
+[ଆପଣଙ୍କ error message ଏଠି paste କରନ୍ତୁ]
+
+Here's the relevant code:
+
+[ଆପଣଙ୍କ code ଏଠି paste କରନ୍ତୁ]
+
+Explain: 1) What is causing this error, 2) How to fix it step by step, 3) How to prevent this error in the future. Show the corrected code.</p>
+    </div>
+
+    <div class="exercise">
+      <h4>Code Explain କରନ୍ତୁ</h4>
+      <p>Explain this code line by line in simple terms. I'm a beginner.
+
+[ଆପଣଙ୍କ code ଏଠି paste କରନ୍ତୁ]
+
+For each section explain: 1) What it does, 2) Why it's written this way, 3) What would happen if we removed it. Use simple analogies where possible.</p>
+    </div>
+
+    <div class="exercise">
+      <h4>Bug ଖୋଜନ୍ତୁ — Code କାମ କରୁ ନାହିଁ</h4>
+      <p>This code is supposed to [ଆପଣଙ୍କ code ରେ କ'ଣ ହେବା ଉଚିତ ସେ ଲେଖନ୍ତୁ], but instead it [actually କ'ଣ ହେଉଛି ସେ ଲେଖନ୍ତୁ].
+
+Here's the code:
+
+[ଆପଣଙ୍କ code ଏଠି paste କରନ୍ତୁ]
+
+Find the bug. Explain: 1) Where exactly the bug is, 2) Why it's causing the wrong behavior, 3) The corrected code with comments marking what changed.</p>
+    </div>
+
+    <div class="exercise">
+      <h4>Performance Fix — Code Slow ଅଛି</h4>
+      <p>This code works correctly but it's very slow. It takes [time] to process [data size].
+
+[ଆପଣଙ୍କ code ଏଠି paste କରନ୍ତୁ]
+
+Analyze the performance issues: 1) Which parts are slow and why, 2) Suggest optimized version with better time complexity, 3) Show before/after comparison. Explain the optimization in simple terms.</p>
+    </div>
+
+    <div class="tip">
+      <h4>Pro Tips</h4>
+      <ul>
+        <li><strong>Full error message</strong> paste କରନ୍ତୁ — କେବଳ last line ନୁହେଁ, ସମ୍ପୂର୍ଣ୍ଣ stack trace। ଯେତେ ଅଧିକ info, ସେତେ ଭଲ fix।</li>
+        <li>Error ସହ <strong>ଆପଣଙ୍କ code</strong> ମଧ୍ୟ ଦିଅନ୍ତୁ — AI କୁ context ଲାଗେ।</li>
+        <li>"What does this error mean?" ପଚାରନ୍ତୁ — fix ସହ ଆପଣ ମଧ୍ୟ ବୁଝିବେ କାହିଁକି error ଆସିଲା।</li>
+        <li>Claude Code ବ୍ୟବହାର କରୁଥିଲେ directory ରେ ଯାଆନ୍ତୁ ଆଉ "find and fix the bug in this project" କୁହନ୍ତୁ — ସେ ସବୁ files scan କରେ।</li>
+      </ul>
+    </div>
+
+    <div class="warning">
+      <h4>ମନେ ରଖନ୍ତୁ</h4>
+      <p>AI ର fix ଅନ୍ଧ ଭାବେ apply କରନ୍ତୁ ନାହିଁ। ଆଗରୁ <strong>ବୁଝନ୍ତୁ</strong> କ'ଣ ବଦଳିଲା ଆଉ କାହିଁକି। ନଚେତ୍ same bug ପୁଣି ଆସିବ। AI କୁ "explain why this fixes the bug" ପଚାରନ୍ତୁ — ଆପଣଙ୍କ debugging skill ମଧ୍ୟ improve ହେବ।</p>
+    </div>
+    <div class="tip">
+      <h4>ପରବର୍ତ୍ତୀ step</h4>
+      <p>Bug fix ହେଲା? ଏବେ repetitive tasks automate କରନ୍ତୁ — <a href="/aiodia/code/automation/">Automation →</a></p>
+    </div>
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude — AI Odia</title>
+  <meta name="description" content="Claude tutorial ଓଡ଼ିଆରେ। Anthropic ର AI assistant — writing, analysis, research, coding ସବୁ ପାଇଁ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; LLM &rsaquo; Claude
+      </div>
+      <h1>Claude</h1>
+    </div>
+
+    <p>Anthropic ର AI assistant। Long documents ପଢ଼ିବା, careful analysis, nuanced writing — ଏହି ସବୁ କ୍ଷେତ୍ରରେ Claude ସବୁଠାରୁ ଆଗରେ ଅଛି। Browser ରେ <a href="https://claude.ai" target="_blank">claude.ai</a> ଉପରେ ଚାଲେ।</p>
+
+    <p>Claude ର ସବୁଠାରୁ ବଡ଼ strength ହେଲା 200K context window — ମାନେ ଏକା ସମୟରେ ଗୋଟେ ପୂରା book upload କରି ତା ଉପରେ ପ୍ରଶ୍ନ ପଚାରି ପାରିବେ। Writing quality ମଧ୍ୟ excellent ଅଛି — formal letters ଠାରୁ creative writing ପର୍ଯ୍ୟନ୍ତ।</p>
+
+    <div class="tip">
+      <strong>Document analysis ପାଇଁ best:</strong> ଆପଣଙ୍କୁ କୌଣସି ବଡ଼ PDF, legal document, କିମ୍ବା research paper analyze କରିବାକୁ ହେଲେ Claude ହେଉଛି ସବୁଠାରୁ ଭଲ option। 200K tokens ମାନେ ପ୍ରାୟ 500 pages ଏକା ସମୟରେ!
+    </div>
+
+    <!-- କଣ କରିହେବ -->
+    <section>
+      <h2>Claude ରେ କଣ କଣ କରିହେବ?</h2>
+      <ul>
+        <li><strong>Long Document Analysis:</strong> 500 pages ପର୍ଯ୍ୟନ୍ତ documents upload କରନ୍ତୁ — summarize, analyze, compare ସବୁ କରେ</li>
+        <li><strong>Nuanced Writing:</strong> Essays, articles, reports — tone ଏବଂ style exactly ଆପଣଙ୍କୁ ଯେପରି ଦରକାର ସେପରି adjust କରେ</li>
+        <li><strong>Careful Reasoning:</strong> Math problems, logic puzzles, complex analysis — step-by-step ଭାବେ, ଭୁଲ୍ କମ୍</li>
+        <li><strong>Code Writing:</strong> Python, JavaScript, HTML — code ଲେଖେ, debug କରେ, explain କରେ</li>
+        <li><strong>Research Help:</strong> Multiple sources compare କରନ୍ତୁ, pros-cons analyze କରନ୍ତୁ, balanced perspective ପାଆନ୍ତୁ</li>
+      </ul>
+    </section>
+
+    <!-- Pricing -->
+    <section>
+      <h2>କେତେ ଖର୍ଚ୍ଚ ହେବ?</h2>
+      <table>
+        <thead>
+          <tr><th>Plan</th><th>Price</th><th>କଣ ମିଳିବ</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Free</strong></td>
+            <td>₹0</td>
+            <td>Claude Sonnet model, limited daily messages (ପ୍ରାୟ 10-15)</td>
+          </tr>
+          <tr>
+            <td><strong>Claude Pro</strong></td>
+            <td>$20/month (~₹1,700)</td>
+            <td>5x more messages, Opus model access, priority access</td>
+          </tr>
+          <tr>
+            <td><strong>Team</strong></td>
+            <td>$25/person/month</td>
+            <td>Pro features + team sharing, admin dashboard</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Free tier ରେ messages କମ୍ ମିଳେ — କିନ୍ତୁ quality test କରିବା ପାଇଁ ଯଥେଷ୍ଟ ଅଛି। ଥରେ try କରନ୍ତୁ, ଭଲ ଲାଗିଲେ Pro ନିଅନ୍ତୁ।</p>
+      <div class="tip">
+        <strong>Paid plan ମହଙ୍ଗା ଲାଗୁଛି?</strong> ଗୋଟେ ମାସ try କରନ୍ତୁ — ଆପଣ Claude ରେ generate କରିବେ ସେହି value subscription ଠାରୁ ବହୁତ ଅଧିକ ହେବ। ଏବଂ ବନ୍ଧୁମାନଙ୍କ ସହ account share କଲେ cost ଆହୁରି କମ୍ ହୁଏ।
+      </div>
+    </section>
+
+    <!-- କେମିତି ଆରମ୍ଭ କରିବେ -->
+    <section>
+      <h2>କେମିତି ଆରମ୍ଭ କରିବେ?</h2>
+      <ol>
+        <li><a href="https://claude.ai" target="_blank">claude.ai</a> ଖୋଲନ୍ତୁ → "Sign up" ଉପରେ click କରନ୍ତୁ (Google account ରେ sign up କରିହେବ)</li>
+        <li>Email verify କରନ୍ତୁ ଏବଂ login କରନ୍ତୁ</li>
+        <li>Chat box ରେ type କରନ୍ତୁ କିମ୍ବା file upload କରନ୍ତୁ (📎 icon ବ୍ୟବହାର କରନ୍ତୁ)</li>
+        <li>Long document analyze କରିବାକୁ ହେଲେ PDF directly drag-and-drop କରନ୍ତୁ</li>
+      </ol>
+    </section>
+
+    <!-- Example Prompts -->
+    <section>
+      <h2>Try କରନ୍ତୁ — Copy-Paste Prompts</h2>
+
+      <div class="exercise">
+        <h4>Document Analysis: PDF summarize କରନ୍ତୁ</h4>
+        <pre>ଏହି PDF upload କରୁଛି — ଏହା ମୋ flat purchase ର agreement ଅଟେ।
+1. Important clauses ଓଡ଼ିଆରେ summarize କର
+2. କେଉଁଠି କିଛି risky clause ଅଛି ତାହା highlight କର
+3. Registration ଏବଂ stamp duty ବିଷୟରେ କଣ ଲେଖାଅଛି ତାହା କହ</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Writing: Professional content</h4>
+        <pre>ମୋ small bakery business ପାଇଁ Instagram bio ଏବଂ
+5 ଟା post captions ଲେଖିଦିଅ।
+Business name: "ମା'ର ହାତ ରୋଷେଇ"
+Location: କଟକ
+Specialty: traditional Odia sweets
+Tone: warm, homely, modern twist</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Research: Compare &amp; Analyze</h4>
+        <pre>ମୁଁ mutual funds ରେ invest କରିବାକୁ ଚାହୁଁଛି — beginner ଅଟେ।
+SIP vs lump sum — କଣ ଫରକ ଅଛି?
+₹5,000/month SIP ଆରମ୍ଭ କରିବାକୁ ହେଲେ
+କେଉଁ type ର funds ଦେଖିବି? Risk profile: moderate.
+ଓଡ଼ିଆରେ ବୁଝାଇ କହ।</pre>
+      </div>
+    </section>
+
+    <div class="tip">
+      <strong>Pro tip:</strong> Claude ର "Artifacts" feature ଅଛି — code, documents, diagrams ଏପରି visual content ଅଲଗା panel ରେ ଦେଖାଏ। "Create an artifact" କୁହନ୍ତୁ ଏବଂ ଦେଖନ୍ତୁ — presentations ଏବଂ reports ତିଆରି କରିବା ପାଇଁ perfect ଅଟେ।
+    </div>
+
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

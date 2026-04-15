@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompting ଶିଖନ୍ତୁ — AI Odia</title>
+  <meta name="description" content="AI ଲୁ ଭଲ prompts କିପରି ଲେଖିବେ? Task + Context + Constraints + Format — simple formula ଶିଖନ୍ତୁ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/chhatra/">ଛାତ୍ର</a> &rsaquo; Prompting
+      </div>
+      <h1>Prompting ଶିଖନ୍ତୁ</h1>
+      <p>AI ଲୁ ନିର୍ଦ୍ଦିଷ୍ଟ ଭାବେ କ'ଣ ଦରକାର ତାହା କହିବା ଶିଖନ୍ତୁ — ଗୋଟିଏ simple formula ବ୍ୟବହାର କରି।</p>
+    </div>
+
+    <section>
+      <h2>Objective</h2>
+      <p>ଏହି module ପରେ ଆପଣ clear, specific prompts ଲେଖି ପାରିବେ ଯାହା consistently ଭଲ results ଦେବ।</p>
+    </section>
+
+    <section>
+      <h2>Prompting Formula: TCCF</h2>
+      <p>ଭଲ prompt ଲେଖିବାକୁ 4 ଜିନିଷ ଲାଗେ:</p>
+
+      <div class="step">
+        <span class="step-number">T</span>
+        <h3>Task — କ'ଣ କରିବାକୁ ଅଛି?</h3>
+        <p>AI ଲୁ clearly କୁହନ୍ତୁ — explain କରିବାକୁ ଅଛି, summarize କରିବାକୁ ଅଛି, compare କରିବାକୁ ଅଛି, quiz ତିଆରି କରିବାକୁ ଅଛି? Specific verb ବ୍ୟବହାର କରନ୍ତୁ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">C</span>
+        <h3>Context — background କ'ଣ?</h3>
+        <p>ଆପଣ କିଏ, କେଉଁ level ରେ ଅଛନ୍ତି, କାହିଁ ପାଇଁ ଦରକାର। "ମୁଁ +2 Science student" ଏହା କହିଲେ AI output ପୂର୍ଣ୍ଣ ବଦଳି ଯାଏ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">C</span>
+        <h3>Constraints — କ'ଣ ନୁହେଁ, କେତେ ଦରକାର?</h3>
+        <p>Word limit, language, difficulty level, କ'ଣ include କରିବେ ନାହିଁ — ସବୁ constraints। "200 words ରେ", "technical terms avoid କର", "Hindi ବ୍ୟବହାର କର ନାହିଁ" — ଏପରି ଗୋଷ୍ଠୀ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">F</span>
+        <h3>Format — output କିପରି ଦିଶିବା ଦରକାର?</h3>
+        <p>Bullet points, paragraph, table, quiz, step-by-step — format କହିଲେ AI exactly ସେହି format ରେ ଦେଇଥାଏ।</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Demo: Biology Exam Question</h2>
+
+      <div class="exercise">
+        <h4>&#10060; ଖରାପ prompt:</h4>
+        <pre>cell division explain କର</pre>
+      </div>
+      <p>ଏହା ବହୁତ vague। AI ଲୁ ଜଣା ନାହିଁ — mitosis ନା meiosis? କେଉଁ level ପାଇଁ? କେତେ detail ଦରକାର?</p>
+
+      <div class="exercise">
+        <h4>&#9989; ଭଲ prompt:</h4>
+        <pre>ମୁଁ +2 Science (Biology) ର student। ମୋତେ mitosis ଏବଂ meiosis ମଧ୍ୟରେ difference explain କର।
+
+Format ଏପରି ଦରକାର:
+- ପ୍ରଥମେ ଦୁଇଟିକୁ separately 3-4 lines ରେ explain କର
+- ତା'ପରେ ଗୋଟିଏ comparison table ଦିଅ (stages, chromosome number, purpose)
+- ଶେଷରେ 5 MCQs ଦିଅ CHSE board exam pattern ରେ, answers ସହ
+
+Simple language ବ୍ୟବହାର କର, କିନ୍ତୁ scientific terms accurately ବ୍ୟବହାର କର।</pre>
+      </div>
+      <p>ଦେଖନ୍ତୁ — Task (explain + compare + quiz), Context (+2 Science), Constraints (simple language, accurate terms), Format (explanation + table + MCQs) — ସବୁ clear।</p>
+    </section>
+
+    <section>
+      <h2>Important: Iterate କରନ୍ତୁ</h2>
+      <p>First prompt ର output perfect ହୁଏ ନାହିଁ — ଏବଂ ତାହା perfect ହେବା ଦରକାର ନାହିଁ। AI ସହ conversation କରନ୍ତୁ:</p>
+      <ul>
+        <li>"ଏହା ବହୁତ complex, ଆହୁରି simple କର"</li>
+        <li>"table format ରେ ଦିଅ"</li>
+        <li>"ଏବେ ଏହି topic ରେ 5 short answer questions ଦିଅ"</li>
+        <li>"ଏହି answer ଭୁଲ ଲାଗୁଛି, verify କର"</li>
+      </ul>
+      <p>2-3 follow-ups ପରେ output significantly better ହୁଏ। ଏହି iterative approach ଶିଖିବା — ଏହା prompting ରେ ସବୁଠୁ important skill।</p>
+    </section>
+
+    <section>
+      <h2>Exercises</h2>
+
+      <h3>Exercise 1: Vague vs Better Prompt</h3>
+      <p>ତଳର ଦୁଇଟି prompts Gemini ରେ try କରନ୍ତୁ ଏବଂ outputs compare କରନ୍ତୁ:</p>
+
+      <div class="exercise">
+        <h4>Vague prompt:</h4>
+        <pre>Indian economy ବିଷୟରେ କୁହ</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Better prompt:</h4>
+        <pre>ମୁଁ +2 Commerce student। ମୋତେ Indian economy ର 5 major sectors କୁହ, ପ୍ରତ୍ୟେକ sector ର GDP ରେ approximate share କୁହ, ଏବଂ 2024 ରେ କେଉଁ sector ସବୁଠୁ fast grow ହେଉଛି ତାହା କୁହ। Bullet points ରେ ଦିଅ, 200 words ରେ।</pre>
+      </div>
+
+      <h3>Exercise 2: Bad Prompt Improve କରନ୍ତୁ</h3>
+      <div class="exercise">
+        <h4>Bad prompt:</h4>
+        <pre>Shakespeare ବିଷୟରେ essay ଲେଖ</pre>
+      </div>
+      <p><strong>Hint:</strong> କେଉଁ play/sonnet? କେତେ words? କେଉଁ aspect ବିଷୟରେ? କେଉଁ level ପାଇଁ?</p>
+
+      <h3>Exercise 3: Same Task, 3 Formats</h3>
+      <div class="exercise">
+        <pre>Water cycle explain କର — 10th std level, Odia-English mix ରେ।
+Format 1: ଗୋଟିଏ short summary (100 words)
+Format 2: step-by-step bullet points
+Format 3: 10 quiz questions with answers</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>Copy-Paste Prompts</h2>
+      <p>ଏସବୁ ready-to-use prompts। [ ] ରେ ଥିବା text ଆପଣଙ୍କ details ରେ replace କରନ୍ତୁ।</p>
+
+      <div class="exercise">
+        <h4>Topic Explanation</h4>
+        <pre>ମୋତେ [topic] ବୁଝାଇ କୁହ। ମୁଁ [10th / +2 / college] student। Simple language ରେ explain କର, examples ଦିଅ, ଏବଂ ଶେଷରେ 5 quiz questions ଦିଅ।</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Paragraph Rewrite</h4>
+        <pre>ଏହି paragraph rewrite କର — ସମାନ meaning, କିନ୍ତୁ clearer structure ଏବଂ simpler words। Paragraph: [paste your paragraph here]</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Exam Preparation</h4>
+        <pre>[Subject] ର [chapter name] ରୁ 10 most important questions କୁହ — [CHSE/BSE/university] exam pattern ରେ। Short answer ଏବଂ long answer ଦୁଇଟି include କର, model answers ସହ ଦିଅ।</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Concept Comparison</h4>
+        <pre>[Concept A] ଏବଂ [Concept B] ମଧ୍ୟରେ difference explain କର। Table format ରେ comparison ଦିଅ, ତା'ପରେ real-life example ଦିଅ, ଶେଷରେ 3 tricky MCQs ଦିଅ ଯାହା ଦୁଇଟି concepts test କରେ।</pre>
+      </div>
+    </section>
+
+    <div class="tip">
+      <strong>Key Takeaway:</strong> Prompting ଗୋଟିଏ skill — practice ରେ improve ହୁଏ। TCCF formula ମନେ ରଖନ୍ତୁ: Task + Context + Constraints + Format। ଏବଂ always iterate କରନ୍ତୁ — first output starting point, final answer ନୁହେଁ।
+    </div>
+
+    <p style="margin-top: 1rem;">
+      <a href="/aiodia/blog/prompt-engineering-copywriting/">Prompt Engineering ବିଷୟରେ ଆହୁରି ପଢ଼ନ୍ତୁ &rarr;</a>
+    </p>
+
+    <nav style="display: flex; justify-content: space-between; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+      <a href="/aiodia/chhatra/">&larr; ପଛକୁ: Overview</a>
+      <a href="/aiodia/chhatra/bujhiba/">ପରବର୍ତ୍ତୀ: ବୁଝିବା &rarr;</a>
+    </nav>
+
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

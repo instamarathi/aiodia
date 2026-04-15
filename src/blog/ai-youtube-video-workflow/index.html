@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Video ତିଆରି କରନ୍ତୁ Start to Finish — AI Workflow — AI Odia</title>
+  <meta name="description" content="AI tools ବ୍ୟବହାର କରି YouTube video କିପରି ତିଆରି କରିବେ? Topic research ରୁ final edit — complete workflow guide ଓଡ଼ିଆରେ। Copy-paste prompts included।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/blog/">Blog</a> &rsaquo; AI YouTube Video Workflow
+      </div>
+      <h1>YouTube Video ତିଆରି କରନ୍ତୁ Start to Finish — AI Workflow</h1>
+    </div>
+
+    <section>
+      <p>YouTube video ତିଆରି କରିବା ମାନେ ଗୋଟିଏ ବଡ଼ project — topic ଠିକ୍ କରିବା, script ଲେଖିବା, voice record କରିବା, visuals ତିଆରି କରିବା, edit କରିବା, thumbnail ତିଆରି କରିବା। ଆଗେ ଏସବୁ ଏକୁଟିଆ କରିବାକୁ ଦିନେ ଲାଗୁଥିଲା।</p>
+      <p>ଆଜି AI tools ରେ ଏସବୁ <strong>drastically faster</strong> ହୁଏ। ପ୍ରତ୍ୟେକ step ପାଇଁ ଗୋଟିଏ AI tool ଅଛି — ଏବଂ ଅଧିକାଂଶ free କିମ୍ବା cheap ଅଟେ।</p>
+      <p>ଏହି guide ଆପଣଙ୍କୁ step-by-step process ଦେଖାଇବ — idea ରୁ published video। ପ୍ରତ୍ୟେକ step ରେ copy-paste prompts ଅଛି — directly ବ୍ୟବହାର କରନ୍ତୁ।</p>
+    </section>
+
+    <!-- ===== Step 1 ===== -->
+    <section>
+      <h2>Step 1: Topic Research — କାହା ଉପରେ video ତିଆରି କରିବେ?</h2>
+      <p>ଭଲ video ଭଲ topic ରେ ଆରମ୍ଭ ହୁଏ। AI ଲୁ trending topics ଖୋଜିବାକୁ ଦିଅନ୍ତୁ — guess work ନୁହେଁ।</p>
+
+      <h3>Tools: Gemini (free) / Perplexity</h3>
+      <p><a href="/aiodia/tools/gemini/">Gemini</a> ର Google Search access ଅଛି — real-time trending data ମିଳେ। <a href="/aiodia/tools/perplexity/">Perplexity</a> research-focused tool ଅଟେ — deep topic analysis ଦେଇଥାଏ।</p>
+
+      <div class="exercise">
+        <h4>Copy-paste prompt — Topic Ideas:</h4>
+        <p>"ମୋତେ [ଆପଣଙ୍କ niche — tech/cooking/finance/education] ଏହି category ରେ YouTube video ideas ଦରକାର।</p>
+        <p>Target audience: [Odia-speaking, 20-35 age, India-based]</p>
+        <p>ମୋତେ 10 video ideas ସୁଝାଅ ଯାହା:</p>
+        <ul>
+          <li>ବର୍ତ୍ତମାନ trending ଅଛି କିମ୍ବା evergreen ଅଛି</li>
+          <li>Search volume ଭଲ ଅଛି</li>
+          <li>Competition moderate ଅଛି (ବଡ଼ channels cover କରିନାହାନ୍ତି)</li>
+        </ul>
+        <p>ପ୍ରତ୍ୟେକ idea ପାଇଁ: title suggestion, କାହାକୁ useful ଅଟେ, ଏବଂ video କେତେ ମିନିଟ୍ ର ହେବା ଉଚିତ୍ ତାହା କୁହ।"</p>
+      </div>
+
+      <div class="exercise">
+        <h4>Copy-paste prompt — Title Optimization:</h4>
+        <p>"ମୋତେ ଏହି video topic ପାଇଁ YouTube title options ଦିଅ: [ଆପଣଙ୍କ topic]</p>
+        <p>10 title variations ଦିଅ। Rules:</p>
+        <ul>
+          <li>60 characters ଭିତରେ (YouTube cutoff)</li>
+          <li>Odia-English mix (audience Odia speakers ଅଟନ୍ତି)</li>
+          <li>Curiosity gap create କରୁଥିବା (click-worthy କିନ୍ତୁ clickbait ନୁହେଁ)</li>
+          <li>Searchable keywords include କରୁଥିବା</li>
+        </ul>
+        <p>ପ୍ରତ୍ୟେକ title ର estimated CTR (click-through rate) potential କୁହ — high/medium/low।"</p>
+      </div>
+
+      <div class="tip">
+        <p><strong>Tip:</strong> Gemini ଲୁ "ଏହି topic ଉପରେ YouTube ରେ ବର୍ତ୍ତମାନ କେଉଁ videos popular ଅଛି?" ବୋଲି ପଚାରନ୍ତୁ — competitor analysis free ରେ ମିଳିବ।</p>
+      </div>
+    </section>
+
+    <!-- ===== Step 2 ===== -->
+    <section>
+      <h2>Step 2: Script Writing — Video ର backbone</h2>
+      <p>Script ହେଲା video ର foundation। Script ଭଲ ଥିଲେ ବାକି ସବୁ ସହଜ ହୁଏ। AI ରେ script writing 10x faster ହୁଏ।</p>
+
+      <h3>Tools: Claude (best) / ChatGPT</h3>
+      <p><a href="/aiodia/tools/claude/">Claude</a> long-form writing ରେ excellent ଅଟେ — 10-15 minute video scripts consistent tone ରେ ଲେଖେ। <a href="/aiodia/tools/chatgpt/">ChatGPT</a> ମଧ୍ୟ ଭଲ option, especially structured scripts ପାଇଁ।</p>
+
+      <div class="exercise">
+        <h4>Copy-paste prompt — Full Script:</h4>
+        <p>"ତୁ ଜଣେ experienced YouTube scriptwriter। ମୋତେ [topic] ଏହି topic ଉପରେ [X minutes] ର YouTube video script ଲେଖ।</p>
+        <p><strong>Channel info:</strong> [channel name], [niche], audience [demographics]</p>
+        <p><strong>Video style:</strong> [educational/entertaining/review/tutorial]</p>
+        <p><strong>Language:</strong> Odia-English mix — conversational tone, ଯେପରି ଜଣେ ବନ୍ଧୁ ବୁଝାଇ କହୁଛି</p>
+        <p><strong>Script structure:</strong></p>
+        <ul>
+          <li>Hook (ପ୍ରଥମ 15 seconds — viewer କୁ ଧରି ରଖୁଥିବା opening)</li>
+          <li>Intro (channel intro, topic introduce)</li>
+          <li>Main content (3-5 key points, examples ସହ)</li>
+          <li>CTA (subscribe, like, comment prompt)</li>
+          <li>Outro</li>
+        </ul>
+        <p><strong>Important:</strong></p>
+        <ul>
+          <li>Spoken language ରେ ଲେଖ — written ଓଡ଼ିଆ ନୁହେଁ, କହିଲା ଭଳି ହେବା ଦରକାର</li>
+          <li>ପ୍ରତ୍ୟେକ section ରେ [VISUAL CUE: ...] notes add କର — screen ରେ କ'ଣ ଦେଖାଇବେ ତାହା</li>
+          <li>Engagement points mark କର — ଯେଉଁଠି viewer ଲୁ question ପଚାରିବେ</li>
+          <li>Transitions smooth ରଖ — abrupt topic change ନୁହେଁ</li>
+        </ul>"
+      </div>
+
+      <div class="warning">
+        <p><strong>Important:</strong> AI ର script directly ବ୍ୟବହାର କରନ୍ତୁ ନାହିଁ — ଆପଣଙ୍କ style ରେ edit କରନ୍ତୁ। AI ରୁ structure ଏବଂ draft ମିଳେ, କିନ୍ତୁ ଆପଣଙ୍କ personal touch ଦରକାର। Audience ଆପଣଙ୍କୁ subscribe କରେ, AI ଲୁ ନୁହେଁ।</p>
+      </div>
+    </section>
+
+    <!-- ===== Step 3 ===== -->
+    <section>
+      <h2>Step 3: Voiceover — AI ରେ narration generate କରନ୍ତୁ</h2>
+      <p>Camera-shy ଥିଲେ କିମ୍ବା professional voiceover ଦରକାର ଥିଲେ AI voice tools game-changer ଅଟନ୍ତି।</p>
+
+      <h3>Tools: ElevenLabs (best quality) / Google TTS</h3>
+      <p><a href="/aiodia/suna/elevenlabs/">ElevenLabs</a> ବର୍ତ୍ତମାନ ସବୁଠୁ realistic AI voices ଦେଇଥାଏ। Voice cloning feature ଅଛି — ଆପଣଙ୍କ ନିଜ voice clone କରନ୍ତୁ, ତା'ପରେ type କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ voice ରେ narration generate ହୁଏ।</p>
+
+      <div class="exercise">
+        <h4>ElevenLabs Workflow:</h4>
+        <p>1. ElevenLabs.io ରେ free account ତିଆରି କରନ୍ତୁ</p>
+        <p>2. Voice cloning କରିବାକୁ ଚାହୁଁଥିଲେ — 1-2 minutes ର clear voice recording upload କରନ୍ତୁ</p>
+        <p>3. Script paste କରନ୍ତୁ (Step 2 ରୁ)</p>
+        <p>4. Voice select କରନ୍ତୁ, speed adjust କରନ୍ତୁ</p>
+        <p>5. Generate କରନ୍ତୁ, MP3 download କରନ୍ତୁ</p>
+      </div>
+
+      <div class="tip">
+        <p><strong>Tip:</strong> ନିଜେ record କରିବା always better — AI voice professional ଲାଗେ କିନ୍ତୁ personal connection କମ୍ ଥାଏ। Hybrid approach ବ୍ୟବହାର କରନ୍ତୁ: main narration ନିଜେ କରନ୍ତୁ, additional explanations AI voice ରେ।</p>
+      </div>
+
+      <div class="tip">
+        <p><strong>Free alternative:</strong> Google Cloud Text-to-Speech ଏବଂ ଆପଣଙ୍କ phone ର built-in voice recorder। Polished ହେବ ନାହିଁ, କିନ୍ତୁ ଆରମ୍ଭ ପାଇଁ ଯଥେଷ୍ଟ ଅଟେ। Perfect ର ଅପେକ୍ଷା ରେ ବସିବା ଠାରୁ publish କରନ୍ତୁ।</p>
+      </div>
+    </section>
+
+    <!-- ===== Step 4 ===== -->
+    <section>
+      <h2>Step 4: Visuals — AI ରେ images ଏବଂ video clips ତିଆରି କରନ୍ତୁ</h2>
+      <p>YouTube video ରେ visuals ଲାଗେ — thumbnail, B-roll clips, illustrations, text overlays।</p>
+
+      <h3>Thumbnails: Gemini / Midjourney + Canva</h3>
+      <p><a href="/aiodia/dekha/midjourney/">Midjourney</a> ରେ stunning thumbnail images ତିଆରି ହୁଏ। Gemini free ରେ ମଧ୍ୟ images generate କରେ। Final thumbnail Canva ରେ assemble କରନ୍ତୁ — text overlays, branding add କରନ୍ତୁ।</p>
+
+      <div class="exercise">
+        <h4>Copy-paste prompt — Thumbnail Image:</h4>
+        <p>"YouTube thumbnail image ତିଆରି କର ଏହି topic ପାଇଁ: [topic]</p>
+        <p>Style: Bold, colorful, attention-grabbing</p>
+        <p>Elements: [person ର surprised expression / product image / before-after comparison]</p>
+        <p>Color scheme: [bright yellow background with dark text]</p>
+        <p>Mood: [exciting / shocking / educational]</p>
+        <p>Aspect ratio: 16:9</p>
+        <p>Text area: ଡାହାଣ ପଟେ text ପାଇଁ clean space ରଖ"</p>
+      </div>
+
+      <h3>Video Clips: Kling / Veo / Pika</h3>
+      <p>AI video generation tools ରେ short B-roll clips ତିଆରି ହୁଏ। 5-10 second clips generate କରନ୍ତୁ — transitions, illustrations, concept visualizations ପାଇଁ।</p>
+
+      <div class="exercise">
+        <h4>Copy-paste prompt — B-roll clips:</h4>
+        <p>"[scene describe କର — e.g., 'a person typing on a laptop in a modern office, warm lighting, cinematic look'] ଏହି 5-second video clip generate କର। Smooth camera movement, 24fps cinematic feel।"</p>
+      </div>
+
+      <div class="tip">
+        <p><strong>Free alternative:</strong> Pexels.com ଏବଂ Pixabay.com ରେ free stock footage ଅଛି। AI-generated clips + free stock footage mix କରନ୍ତୁ — professional ଦିଶିବ।</p>
+      </div>
+    </section>
+
+    <!-- ===== Step 5 ===== -->
+    <section>
+      <h2>Step 5: Background Music — AI ରେ royalty-free music</h2>
+      <p>YouTube video ରେ background music ଲାଗେ — copyright strike ନୁହେଁ, ତେଣୁ AI-generated କିମ୍ବା royalty-free music ବ୍ୟବହାର କରନ୍ତୁ।</p>
+
+      <h3>Tools: Suno / Udio</h3>
+      <p><a href="/aiodia/suna/suno/">Suno</a> ଏବଂ Udio AI music generation tools — describe କରନ୍ତୁ କେମିତି music ଦରକାର, AI generate କରିବ।</p>
+
+      <div class="exercise">
+        <h4>Copy-paste prompt — Background Music:</h4>
+        <p>"ଗୋଟିଏ [upbeat/calm/motivational/cinematic] background music track ତିଆରି କର।</p>
+        <p>Duration: [3-4 minutes]</p>
+        <p>Style: [lo-fi hip hop / acoustic guitar / ambient electronic]</p>
+        <p>Mood: [positive, energetic, suitable for a tech tutorial video]</p>
+        <p>Important: No vocals, only instrumental। Subtle enough for background — narration ଉପରେ dominate କରିବ ନାହିଁ।"</p>
+      </div>
+
+      <div class="tip">
+        <p><strong>Free alternative:</strong> YouTube Audio Library — YouTube Studio ରେ free royalty-free music tracks ଅଛି। Categories ରେ browse କରନ୍ତୁ, download କରନ୍ତୁ, directly use କରନ୍ତୁ। Copyright-safe guaranteed।</p>
+      </div>
+    </section>
+
+    <!-- ===== Step 6 ===== -->
+    <section>
+      <h2>Step 6: Editing ଏବଂ Final Assembly</h2>
+      <p>ସବୁ material ready ଅଛି — ଏବେ assemble କରନ୍ତୁ।</p>
+
+      <h3>Video Editing: CapCut (free) / DaVinci Resolve</h3>
+      <p>CapCut free ଅଛି ଏବଂ AI features built-in ଅଛି — auto-captions, background removal, effects। Beginners ପାଇଁ perfect। DaVinci Resolve professional-grade free editor — learning curve ଅଧିକ, କିନ୍ତୁ power ମଧ୍ୟ ଅଧିକ।</p>
+
+      <h3>Thumbnails: Canva</h3>
+      <p>Canva ରେ YouTube thumbnail templates ଅଛି। AI-generated image import କରନ୍ତୁ, text add କରନ୍ତୁ, branding consistent ରଖନ୍ତୁ। Free plan ରେ ବହୁତ କିଛି ହୁଏ।</p>
+
+      <h3>Captions/Subtitles</h3>
+      <p>CapCut auto-captions generate କରେ — ଓଡ଼ିଆ support ଅଛି। Subtitles add କଲେ watch time ବଢ଼େ (data proves this)। Auto-generated captions edit କରନ୍ତୁ (100% accurate ହୁଏ ନାହିଁ), ଏବଂ publish କରନ୍ତୁ।</p>
+
+      <div class="exercise">
+        <h4>Copy-paste prompt — Video Description:</h4>
+        <p>"ଏହି YouTube video ପାଇଁ description ଲେଖ:</p>
+        <p>Video title: [title]</p>
+        <p>Video topic: [1-2 line summary]</p>
+        <p>Format:</p>
+        <ul>
+          <li>ପ୍ରଥମ 2 lines: Hook — search ରେ ଦିଶେ, keyword-rich ଏବଂ compelling</li>
+          <li>Timestamps: [list of sections with times]</li>
+          <li>Key takeaways: 3-5 bullet points</li>
+          <li>Links mentioned in video: [placeholder]</li>
+          <li>Social media links: [placeholder]</li>
+          <li>10-15 relevant tags suggest କର</li>
+        </ul>
+        <p>Language: Odia-English mix। SEO-optimized — relevant keywords naturally include କର।"</p>
+      </div>
+    </section>
+
+    <!-- ===== Complete Workflow Summary ===== -->
+    <section>
+      <h2>Complete Workflow — ଏକ ନଜରରେ</h2>
+      <table>
+        <thead>
+          <tr><th>Step</th><th>କ'ଣ?</th><th>Tool</th><th>Cost</th><th>Time</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Topic Research</td><td>Gemini / Perplexity</td><td>Free</td><td>15 min</td></tr>
+          <tr><td>2</td><td>Script Writing</td><td>Claude / ChatGPT</td><td>Free-$20/mo</td><td>30 min</td></tr>
+          <tr><td>3</td><td>Voiceover</td><td>ElevenLabs / Self-record</td><td>Free-$5/mo</td><td>20 min</td></tr>
+          <tr><td>4</td><td>Visuals</td><td>Gemini + Canva + Kling</td><td>Free-$10/mo</td><td>30 min</td></tr>
+          <tr><td>5</td><td>Music</td><td>Suno / YouTube Audio Library</td><td>Free</td><td>10 min</td></tr>
+          <tr><td>6</td><td>Edit + Publish</td><td>CapCut / DaVinci Resolve</td><td>Free</td><td>45 min</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Total: ~2.5 hours</strong> — AI ବିନା ଏହି କାମ 8-10 hours ଲାଗୁଥିଲା।</p>
+    </section>
+
+    <section>
+      <h2>Final Thought</h2>
+      <p>ପ୍ରଥମ video perfect ହେବ ନାହିଁ — ଏବଂ ଏହା ଠିକ୍ ଅଛି। <strong>କିନ୍ତୁ AI ରେ ଆପଣ 10x faster ହୁଅନ୍ତି।</strong> ଯେଉଁଠି ଆଗେ ଗୋଟିଏ video ରେ 2 ଦିନ ଲାଗୁଥିଲା, ସେଠି ଏବେ 2-3 ଘଣ୍ଟା ରେ ହୁଏ।</p>
+      <p>Important ଏହା ଯେ ଆରମ୍ଭ କରନ୍ତୁ। ପ୍ରଥମ video publish କରନ୍ତୁ, feedback ଦେଖନ୍ତୁ, ଦ୍ୱିତୀୟ video better ତିଆରି କରନ୍ତୁ। AI tools ରେ learning curve ବହୁତ କମ୍ ହୋଇଗଲାଣି — equipment, skills, experience ନଥିଲେ ମଧ୍ୟ ଆପଣ decent video ତିଆରି କରିପାରିବେ।</p>
+      <p>ପ୍ରଥମ 10 videos ପରେ ଆପଣ process master କରିବେ। AI shortcut ନୁହେଁ — ଏହା accelerator ଅଟେ।</p>
+
+      <div class="tip">
+        <p><strong>Pro tip:</strong> Claude/ChatGPT ର paid plan ଗୋଟିଏ ମାସ try କରନ୍ତୁ script writing ପାଇଁ — ଫରକ ବୁଝିବେ। ସାଙ୍ଗମାନଙ୍କ ସହ share କରନ୍ତୁ, cost split କରନ୍ତୁ। ଗୋଟିଏ ଭଲ script = ଅଧିକ views = subscription recover।</p>
+      </div>
+    </section>
+
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Output Verify କରନ୍ତୁ — AI Odia</title>
+  <meta name="description" content="AI ଭୁଲ କରିପାରେ — facts check କରନ୍ତୁ, citations verify କରନ୍ତୁ, code test କରନ୍ତୁ। Responsible AI use ଶିଖନ୍ତୁ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSX7QN8HXY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DSX7QN8HXY');
+  </script>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/aiodia/" class="logo">
+        <img src="/aiodia/assets/logo.svg" alt="AI Odia logo">
+        <span>AI</span> Odia
+      </a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a class="dropdown-label" href="/aiodia/aarambha/" style="color: var(--color-accent);">&#127937; ଆରମ୍ଭ</a>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/lekha/">&#128218; ଶିଖନ୍ତୁ &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/lekha/">&#9997; ଲେଖା — Writing</a></li>
+            <li><a href="/aiodia/code/">&lt;/&gt; Code</a></li>
+            <li><a href="/aiodia/dekha/">&#127912; ଦେଖା — Visual</a></li>
+            <li><a href="/aiodia/suna/">&#127911; ଶୁଣା — Audio</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/tools/">&#128295; Tools &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/claude/">Claude</a></li>
+            <li><a href="/aiodia/chatgpt/">ChatGPT</a></li>
+            <li><a href="/aiodia/gemini/">Gemini</a></li>
+            <li><a href="/aiodia/perplexity/">Perplexity</a></li>
+            <li><a href="/aiodia/claude-code/">Claude Code</a></li>
+            <li class="dropdown-more"><a href="/aiodia/tools/">&#x2026;</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/chhatra/">&#127891; ଛାତ୍ର &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/chhatra/">Overview</a></li>
+            <li><a href="/aiodia/chhatra/prompting/">Prompting</a></li>
+            <li><a href="/aiodia/chhatra/bujhiba/">ବୁଝିବା</a></li>
+            <li><a href="/aiodia/chhatra/abhyasa/">ଅଭ୍ୟାସ</a></li>
+            <li><a href="/aiodia/chhatra/lekhiba/">ଲେଖିବା</a></li>
+            <li class="dropdown-more"><a href="/aiodia/chhatra/">&#x2026;</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/blog/">&#128221; Blog &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/blog/chatgpt-vs-claude-vs-gemini/">ChatGPT vs Claude vs Gemini</a></li>
+            <li><a href="/aiodia/blog/ai-youtube-video-workflow/">YouTube Video AI Workflow</a></li>
+            <li><a href="/aiodia/blog/aggregators/">AI Aggregators</a></li>
+            <li><a href="/aiodia/blog/prompt-engineering-copywriting/">Prompt Engineering: Copywriting</a></li>
+            <li><a href="/aiodia/blog/prompt-engineering-ad-images/">Prompt Engineering: Ad Images</a></li>
+            <li class="dropdown-more"><a href="/aiodia/blog/">&#x2026;</a></li>
+          </ul>
+        </li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">&#9790;</button>
+    </div>
+  </nav>
+
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/chhatra/">ଛାତ୍ର</a> &rsaquo; Verification
+      </div>
+      <h1>AI Output Verify କରନ୍ତୁ</h1>
+      <p>AI confident ଲାଗେ — କିନ୍ତୁ ଭୁଲ କରେ। Facts check କରନ୍ତୁ, verify କରନ୍ତୁ, ତା'ପରେ ବ୍ୟବହାର କରନ୍ତୁ।</p>
+    </div>
+
+    <section>
+      <h2>ଏହି module ରେ କ'ଣ ଶିଖିବେ</h2>
+      <p>AI ର output verify କରିବା ଶିଖିବା — ଏହା ବୋଧହୁଏ ଏହି ପୂର୍ଣ୍ଣ tutorial ର ସବୁଠୁ important module। AI powerful, କିନ୍ତୁ blindly trust କଲେ marks ଯାଏ, credibility ଯାଏ।</p>
+    </section>
+
+    <section>
+      <h2>AI କେଉଁଠି ଭୁଲ କରେ?</h2>
+
+      <p>AI language models probability ଉପରେ କାମ କରନ୍ତି — ସେମାନେ "ସବୁଠୁ likely" ପରବର୍ତ୍ତୀ ଶବ୍ଦ predict କରନ୍ତି। ଏହାର ଅର୍ଥ — AI ର output convincing ଲାଗେ, କିନ୍ତୁ accurate ହେବ ନା ନାହିଁ ଏହା ନିଶ୍ଚିତ ନୁହେଁ। ଏହାକୁ "hallucination" କୁହନ୍ତି।</p>
+
+      <p>AI commonly ଏସବୁ ଭୁଲ କରେ:</p>
+      <ul>
+        <li><strong>Hallucinated facts</strong> — dates, statistics, historical events ରେ subtle errors</li>
+        <li><strong>Fabricated citations</strong> — AI book names, paper titles, authors ତିଆରି କରେ ଯାହା exist ବି କରେ ନାହିଁ</li>
+        <li><strong>Nuance missing</strong> — complex topics ର summary oversimplified ହୁଏ</li>
+        <li><strong>Broken code</strong> — code syntactically ଠିକ୍ ଦିଶେ କିନ୍ତୁ logically ଭୁଲ</li>
+        <li><strong>Confident language &#8800; accuracy</strong> — "definitely", "certainly" କହେ କିନ୍ତୁ wrong ଥାଏ</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Demo: AI ର Subtle Error ଚିହ୍ନନ୍ତୁ</h2>
+
+      <div class="exercise">
+        <h4>&#10060; AI ର Response (error ଅଛି):</h4>
+        <pre>ଓଡ଼ିଶାର ପ୍ରଥମ railway line 1896 ରେ Cuttack ରୁ Puri ମଧ୍ୟରେ ଚାଲିଥିଲା।
+ଏହି line 100 km ଲମ୍ବା ଥିଲା ଏବଂ Bengal Nagpur Railway ଦ୍ୱାରା ଚଳାଯାଇଥିଲା।
+ଏହି project ର chief engineer Sir Arthur Cotton ଥିଲେ।</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>&#9989; Verification:</h4>
+        <pre>- Cuttack ରୁ Puri, 1896 — approximate ଠିକ୍ (actual route ଅଲଗା ହୋଇପାରେ) &#10004;
+- 100 km ଲମ୍ବା — verify ଦରକାର &#9888;
+- Bengal Nagpur Railway — verify ଦରକାର &#9888;
+- Chief engineer Sir Arthur Cotton — ସମ୍ଭବତଃ ଭୁଲ &#10008;
+  (Sir Arthur Cotton irrigation engineer ଥିଲେ, railway ନୁହେଁ)</pre>
+      </div>
+
+      <p><strong>ସମସ୍ତ facts independently verify କରିବା ଦରକାର</strong> — AI confident ଭାବେ ଭୁଲ ମଧ୍ୟ କହିଥାଏ।</p>
+    </section>
+
+    <section>
+      <h2>Verification Checklist</h2>
+
+      <div class="step">
+        <span class="step-number">1</span>
+        <h3>Important facts check କଲେ?</h3>
+        <p>Dates, names, places — Google କରନ୍ତୁ। Wikipedia, textbook, କିମ୍ବା official source ସହ match କରନ୍ତୁ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">2</span>
+        <h3>Numbers, claims, quotes verify କଲେ?</h3>
+        <p>AI statistics ତିଆରି କରେ। "73% students..." ଏପରି କିଛି କହିଲେ source ମାଗନ୍ତୁ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">3</span>
+        <h3>Original notes/source text ସହ compare କଲେ?</h3>
+        <p>Summary ତିଆରି ହୋଇଥିଲେ original text ସହ compare କରନ୍ତୁ। Important points miss ହେଲା କି?</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">4</span>
+        <h3>Code test କଲେ?</h3>
+        <p>AI ଦେଇଥିବା code run କରନ୍ତୁ। Edge cases test କରନ୍ତୁ। "Looks correct" ଯଥେଷ୍ଟ ନୁହେଁ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">5</span>
+        <h3>Answer actually ବୁଝିଲେ?</h3>
+        <p>ସବୁଠୁ important check — ଆପଣଙ୍କୁ answer ବୁଝିଲା କି? ଯଦି ଆପଣ explain କରିପାରୁ ନାହାନ୍ତି, ତେବେ ଶିଖିଲେ ନାହିଁ।</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Academic Integrity ଏବଂ AI</h2>
+
+      <h3>AI କେବେ ବ୍ୟବହାର କରିବେ ଚାଲିବ?</h3>
+      <ul>
+        <li><strong>Brainstorming</strong> — ideas generate କରିବା, different angles explore କରିବା</li>
+        <li><strong>Understanding</strong> — concept ବୁଝିବା, examples ମାଗିବା</li>
+        <li><strong>Practice</strong> — questions ତିଆରି, answers check କରିବା</li>
+        <li><strong>Editing</strong> — grammar fix, clarity improve (ଆପଣ ଲେଖିଥିବା content ର)</li>
+        <li><strong>Planning</strong> — project structure, timelines ତିଆରି</li>
+      </ul>
+
+      <h3>AI କେବେ ବ୍ୟବହାର କରିବେ ନାହିଁ?</h3>
+      <ul>
+        <li><strong>Direct submission</strong> — AI ର output directly copy-paste କରି submit କରିବା</li>
+        <li><strong>Exams</strong> — ଯେଉଁଠି explicitly allowed ନୁହେଁ ସେଠି AI ବ୍ୟବହାର</li>
+        <li><strong>Plagiarism</strong> — AI generated content ନିଜର ବୋଲି claim କରିବା</li>
+      </ul>
+
+      <div class="warning">
+        <strong>ମନେ ରଖନ୍ତୁ:</strong> ଅଧିକ colleges ଏବେ AI detection tools ବ୍ୟବହାର କରନ୍ତି। କିନ୍ତୁ detection ଠାରୁ important ଗୋଷ୍ଠୀ ଏହା — ଆପଣ actually କିଛି ଶିଖିଲେ କି? AI ରେ assignment ପୂର୍ଣ୍ଣ ହେଲା କିନ୍ତୁ ଆପଣଙ୍କୁ subject ଜଣା ନାହିଁ — ତେବେ exam ରେ କ'ଣ କରିବେ?
+      </div>
+    </section>
+
+    <section>
+      <h2>Exercises</h2>
+
+      <h3>Exercise 1: AI ର Errors ଖୋଜନ୍ତୁ</h3>
+      <div class="exercise">
+        <pre>ମୋତେ Odisha ର ଇତିହାସ ବିଷୟରେ 5 important facts କୁହ — dates ଏବଂ names ସହ।
+
+(AI ର response ଆସିଲେ — ପ୍ରତ୍ୟେକ fact Google ରେ verify କରନ୍ତୁ।
+ISRO website, Wikipedia, କିମ୍ବା textbook ସହ compare କରନ୍ତୁ।
+କେତେ facts ଠିକ୍? କେତେ ଭୁଲ? Notes ରଖନ୍ତୁ।)</pre>
+      </div>
+
+      <h3>Exercise 2: AI Output vs Original Source</h3>
+      <div class="exercise">
+        <pre>ଏହି paragraph summarize କର: [ଆପଣଙ୍କ textbook ରୁ paragraph paste କରନ୍ତୁ]
+
+(Summary ଆସିଲେ check କରନ୍ତୁ:
+- ସମସ୍ତ important points cover ହେଲା?
+- କିଛି meaning ବଦଳିଲା କି?
+- Oversimplification ହେଲା କି?)</pre>
+      </div>
+
+      <h3>Exercise 3: ଦୁଇ AI Responses Compare କରନ୍ତୁ</h3>
+      <div class="exercise">
+        <pre>ଭାରତର Green Revolution ର main effects କ'ଣ ଥିଲା — positive ଏବଂ negative ଦୁଇଟି କୁହ।
+
+(ଦୁଇଟି responses side by side ରଖନ୍ତୁ:
+- କେଉଁ response more balanced?
+- କିଏ important points miss କଲା?
+- କାହାକୁ ଅଧିକ trust କରିବେ — ଏବଂ କାହିଁକି?)</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>Verification ପାଇଁ Ready-to-Use Prompts</h2>
+
+      <div class="exercise">
+        <h4>Fact Check Helper</h4>
+        <pre>ତୁ ଏବେ ଯାହା କହିଲୁ ତାର facts verify କରିବାରେ ମୋତେ help କର। କେଉଁ claims ମୁଁ independently check କରିବା ଉଚିତ୍?</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Critical Review Prompt</h4>
+        <pre>ଏହି answer ରେ କିଛି potential errors କିମ୍ବା oversimplifications ଅଛି କି? Critical review କର।</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Pre-Submission Checklist</h4>
+        <pre>ମୁଁ ଏହି AI-generated content submit କରିବା ଆଗେ କ'ଣ check କରିବା ଉଚିତ୍? Checklist ଦିଅ।</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>Verification ପାଇଁ Tools</h2>
+      <p><strong>Gemini</strong> (free) verification ପାଇଁ ଭଲ କାରଣ ସେ Google Search ସହ connected — କେତେ responses ରେ directly sources link କରେ। କିନ୍ତୁ Gemini ର output ମଧ୍ୟ verify କରନ୍ତୁ — କୌଣସି AI tool 100% reliable ନୁହେଁ।</p>
+      <p>Cross-verification ପାଇଁ ଦୁଇ tools ବ୍ୟବହାର କରନ୍ତୁ — <strong>Gemini</strong> ଏବଂ <strong>ChatGPT</strong> (free tier) ଦୁଇଟିରେ ସମାନ question ପଚାରନ୍ତୁ। Answers match ହେଉ ନଥିଲେ ତୃତୀୟ source (Google, textbook) check କରନ୍ତୁ।</p>
+    </section>
+
+    <div class="tip">
+      <strong>AI ଗୋଟିଏ powerful tool — କିନ୍ତୁ ଶେଷରେ responsibility ଆପଣଙ୍କ।</strong> AI ଦେଇଥିବା answer "ଠିକ୍ ଲାଗୁଛି" ମାନେ ଠିକ୍ ନୁହେଁ। Verify କରନ୍ତୁ, ବୁଝନ୍ତୁ, ତା'ପରେ ବ୍ୟବହାର କରନ୍ତୁ। ଆପଣଙ୍କ ନାମ assignment ଉପରେ ଯାଏ — AI ର ନୁହେଁ।
+    </div>
+
+    <section>
+      <p><a href="/aiodia/aarambha/">AI ବିଷୟରେ basics ଶିଖିବାକୁ ଅଛି? ଆରମ୍ଭ କରନ୍ତୁ &rarr;</a></p>
+    </section>
+
+    <nav style="display: flex; justify-content: space-between; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+      <a href="/aiodia/chhatra/projects/">&larr; ପଛକୁ: Projects</a>
+      <a href="/aiodia/chhatra/">Overview ଲୁ ଫେରି ଯାଆନ୍ତୁ &rarr;</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <p><strong>AIOdia</strong> — AI ଶିଖନ୍ତୁ, ଓଡ଼ିଆରେ. Free and open.</p>
+    <p>A project by <a href="https://instamarathi.github.io">InstaMarathi</a></p>
+    <p><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener" style="color: inherit;">CC BY-NC-ND 4.0</a> — share freely, credit required, no commercial use, no derivatives.</p>
+  </footer>
+
+  <script>
+    (function() {
+      var toggle = document.getElementById('themeToggle');
+      var stored = localStorage.getItem('aiodia-theme');
+      if (stored) document.documentElement.setAttribute('data-theme', stored);
+      function updateIcon() {
+        toggle.textContent = document.documentElement.getAttribute('data-theme') === 'light' ? '\u2600' : '\u263E';
+      }
+      updateIcon();
+      toggle.addEventListener('click', function() {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('aiodia-theme', next);
+        updateIcon();
+      });
+      document.getElementById('navHamburger').addEventListener('click', function() {
+        document.getElementById('navLinks').classList.toggle('open');
+      });
+      document.querySelectorAll('.dropdown-label').forEach(function(label) {
+        label.addEventListener('click', function(e) {
+          if (window.innerWidth <= 767) {
+            e.preventDefault();
+            this.parentElement.classList.toggle('mobile-open');
+          }
+        });
+      });
+      // Copy buttons on prompt-block and exercise boxes
+      document.querySelectorAll('.prompt-block, .exercise').forEach(function(el) {
+        el.classList.add('copy-wrap');
+        var btn = document.createElement('button');
+        btn.className = 'copy-btn';
+        btn.textContent = 'Copy';
+        btn.addEventListener('click', function() {
+          var text = el.textContent.replace(/^Copy(ed!)?/, '').trim();
+          // Remove the label text (e.g. "Command Prompt", exercise h4)
+          var label = el.querySelector('.label, h4');
+          if (label) text = text.replace(label.textContent, '').trim();
+          navigator.clipboard.writeText(text).then(function() {
+            btn.textContent = 'Copied!';
+            btn.classList.add('copied');
+            setTimeout(function() {
+              btn.textContent = 'Copy';
+              btn.classList.remove('copied');
+            }, 1500);
+          });
+        });
+        el.appendChild(btn);
+      });
+    })();
+  </script>
+
+
+</body>
+</html>

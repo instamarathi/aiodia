@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code Install କରନ୍ତୁ (Windows) — AI Odia</title>
+  <meta name="description" content="Windows ରେ Claude Code install କରିବାର step-by-step guide। Node.js, Anthropic account, ଏବଂ Claude Code setup — ସହଜ ଓଡ଼ିଆରେ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Navigation -->
+{{NAV}}
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/claude-code/">Claude Code</a> &rsaquo; Installation
+      </div>
+      <h1>Claude Code Windows ରେ Install କରନ୍ତୁ</h1>
+      <p class="subtitle" style="color: var(--color-text-light); font-size: 1.05rem;">Step-by-step guide — ପ୍ରତ୍ୟେକ step ସହଜ ଅଟେ, follow କରନ୍ତୁ</p>
+    </div>
+
+    <!-- Prerequisites -->
+    <div class="tip">
+      <h4>Prerequisites — ଆଗରୁ ଏହା check କରନ୍ତୁ</h4>
+      <ul>
+        <li><strong>Windows 10</strong> version 1903+ କିମ୍ବା <strong>Windows 11</strong> ଲାଗିବ</li>
+        <li><strong>Internet connection</strong> ଲାଗିବ</li>
+        <li><strong>Admin access</strong> ଲାଗିବ (install କରିବା ପାଇଁ)</li>
+      </ul>
+    </div>
+
+    <!-- Step 1 -->
+    <div class="step">
+      <span class="step-number">1</span>
+      <h3>Node.js Install କରନ୍ତୁ</h3>
+      <p>Claude Code ଙ୍କୁ <strong>Node.js</strong> ଲାଗେ — ଏହା ଏକ runtime ଅଟେ ଯାହା JavaScript ଚଳାଏ। Claude Code ହେଉଛି Node.js ଉପରେ ବନିଥିବା, ତେଣୁ ଆଗରୁ ଏହା install କରିବାକୁ ହେବ।</p>
+      <ul>
+        <li><a href="https://nodejs.org" target="_blank" rel="noopener">nodejs.org</a> ରେ ଯାଆନ୍ତୁ → <strong>"LTS"</strong> version download କରନ୍ତୁ</li>
+        <li>Downloaded file ଉପରେ double-click କରନ୍ତୁ → Next → Next → Next → Install</li>
+        <li>Installation ରେ <strong>"Add to PATH"</strong> checkbox tick ଅଛି ନା ଦେଖନ୍ତୁ</li>
+      </ul>
+      <div class="tip">
+        <p>Node.js ର download page କେମିତି ଦେଖାଯାଏ ଦେଖନ୍ତୁ: <a href="https://nodejs.org" target="_blank" rel="noopener">nodejs.org</a> — ବଡ଼ ସବୁଜ button ଉପରେ "LTS" ଲେଖା ଥାଏ, ସେଟା click କରନ୍ତୁ।</p>
+      </div>
+      <p><strong>Check କରନ୍ତୁ:</strong> Command Prompt ଖୋଲନ୍ତୁ, type କରନ୍ତୁ:</p>
+      <div class="prompt-block"><span class="label">Command Prompt</span>node --version</div>
+      <p>Version number ଦେଖାଗଲା (ଯେପରି <code>v20.x.x</code>) ମାନେ Node.js ଠିକ୍ ଭାବରେ install ହୋଇଛି!</p>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="step">
+      <span class="step-number">2</span>
+      <h3>Anthropic Account ବନାନ୍ତୁ</h3>
+      <p>Claude Code ହେଉଛି Anthropic ନେ ବନାଇଥିବା। ବ୍ୟବହାର କରିବାକୁ ସେମାନଙ୍କ account ଲାଗେ।</p>
+      <ul>
+        <li><a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a> ରେ ଯାଆନ୍ତୁ</li>
+        <li>Sign up କରନ୍ତୁ — Google account ରେ ମଧ୍ୟ ହୁଏ</li>
+        <li>Free tier ରେ ମଧ୍ୟ Claude Code ବ୍ୟବହାର କରିହୁଏ</li>
+        <li>Pro plan ($20/month) ରେ ଅଧିକ usage ମିଳେ — କିନ୍ତୁ ଆରମ୍ଭରେ free ଯଥେଷ୍ଟ ଅଟେ</li>
+      </ul>
+      <div class="tip">
+        <h4>Plan ବିଷୟରେ Note</h4>
+        <p>Claude Code ଙ୍କୁ <strong>Max plan ($100/month)</strong> କିମ୍ବା <strong>API key</strong> ଲାଗେ unlimited use ପାଇଁ। ଆରମ୍ଭରେ free tier ନେ experiment କରନ୍ତୁ, ଭଲ ଲାଗିଲେ upgrade କରନ୍ତୁ।</p>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="step">
+      <span class="step-number">3</span>
+      <h3>Claude Code Install କରନ୍ତୁ</h3>
+      <p>ଏବେ actual Claude Code install କରିବା — ଗୋଟେ command ଅଛି, ବସ୍!</p>
+      <ul>
+        <li><strong>Command Prompt (cmd)</strong> ଖୋଲନ୍ତୁ — Start menu ରେ <code>cmd</code> search କରନ୍ତୁ</li>
+        <li>ତଳର command type କରନ୍ତୁ ଏବଂ Enter ଦବାନ୍ତୁ:</li>
+      </ul>
+      <div class="prompt-block"><span class="label">Command Prompt</span>npm install -g @anthropic-ai/claude-code</div>
+      <ul>
+        <li>Wait କରନ୍ତୁ — download ହେବ (1-2 minutes ଲାଗିବ)</li>
+        <li>ବହୁତ lines ଆସିବ screen ଉପରେ — ଡରନ୍ତୁ ନାହିଁ, ଏହା normal ଅଟେ</li>
+      </ul>
+      <div class="tip">
+        <p>Terminal ରେ ବହୁତ lines scroll ହେବ — progress bars, package names, warnings। ଏହା ସବୁ normal ଅଟେ। ଶେଷରେ <code>added X packages</code> ଦେଖାଯିବ ମାନେ done.</p>
+      </div>
+      <p>Done message ଆସିଲେ installation complete!</p>
+    </div>
+
+    <!-- Step 4 -->
+    <div class="step">
+      <span class="step-number">4</span>
+      <h3>ପ୍ରଥମ ଥର Run କରନ୍ତୁ</h3>
+      <p>Install ହୋଇଗଲା — ଏବେ Claude Code ଚଳାଇବା!</p>
+      <ul>
+        <li>Command Prompt ରେ type କରନ୍ତୁ:</li>
+      </ul>
+      <div class="prompt-block"><span class="label">Command Prompt</span>claude</div>
+      <ul>
+        <li>ପ୍ରଥମ ଥର Anthropic login ମାଗିବ — browser automatically ଖୋଲିବ</li>
+        <li>Browser ରେ login କରନ୍ତୁ (Step 2 ରେ ବନାଇଥିବା account ବ୍ୟବହାର କରନ୍ତୁ)</li>
+        <li>Login ହୋଇଗଲେ terminal ରେ Claude ready ଦେଖାଯିବ</li>
+      </ul>
+      <div class="tip">
+        <p>ପୁରା installation process ଦେଖିବାକୁ ଚାହିଲେ Anthropic ର official guide ଦେଖନ୍ତୁ: <a href="https://docs.anthropic.com/en/docs/claude-code/setup" target="_blank" rel="noopener">Claude Code Setup Guide</a></p>
+      </div>
+    </div>
+
+    <!-- Step 5 -->
+    <div class="step">
+      <span class="step-number">5</span>
+      <h3>Test କରନ୍ତୁ</h3>
+      <p>ସବୁ ଠିକ୍ ଭାବରେ କାମ କରୁଛି ନା ଦେଖିବା:</p>
+      <div class="prompt-block"><span class="label">Claude Code prompt</span>Hello! Tell me about yourself in Odia</div>
+      <p>Claude ଓଡ଼ିଆରେ reply ଦେଲା? <strong>Congratulations — ସବୁ କାମ କରୁଛି!</strong> ଆପଣ successfully Claude Code install କରିଲେ।</p>
+    </div>
+
+    <!-- Troubleshooting -->
+    <h2>Troubleshooting — କିଛି problem ଆସିଲା?</h2>
+
+    <div class="warning">
+      <h4>"node is not recognized" error ଆସିଲା?</h4>
+      <p>Node.js install ଠିକ୍ ହୋଇନାହିଁ। Reinstall କରନ୍ତୁ ଏବଂ installation ରେ <strong>"Add to PATH"</strong> checkbox tick କରନ୍ତୁ। Reinstall କଲା ପରେ Command Prompt ବନ୍ଦ କରି ନୂଆ ଖୋଲନ୍ତୁ।</p>
+    </div>
+
+    <div class="warning">
+      <h4>"npm ERR!" error ଆସିଲା?</h4>
+      <p>Internet connection check କରନ୍ତୁ। ଯଦି college/office ରେ proxy ପଛରେ ଅଛନ୍ତି ତେବେ IT admin ଙ୍କୁ ପଚାରନ୍ତୁ — proxy settings set କରିବାକୁ ହେବ।</p>
+    </div>
+
+    <div class="warning">
+      <h4>Login page ଖୋଲୁନାହିଁ?</h4>
+      <p>Browser default check କରନ୍ତୁ। କାମ ନ ହେଲେ terminal ରେ ଦେଖାଯାଉଥିବା URL manually copy କରନ୍ତୁ ଏବଂ browser ରେ paste କରନ୍ତୁ।</p>
+    </div>
+
+    <!-- Page Navigation -->
+    <div class="page-nav">
+      <a href="/aiodia/claude-code/" class="prev">
+        ← Previous<br>
+        <strong>Overview</strong>
+      </a>
+      <a href="/aiodia/claude-code/basic-usage.html" class="next">
+        Next →<br>
+        <strong>Basic Usage</strong>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+{{FOOTER}}
+
+</body>
+</html>

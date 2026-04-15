@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElevenLabs Prompt Engineering: Voice — AI Odia</title>
+  <meta name="description" content="ElevenLabs ରେ natural-sounding narration କିପରି ପାଇବେ? Voice selection, text formatting, settings — ସବୁ ଶିଖନ୍ତୁ ଓଡ଼ିଆରେ। Ready-to-use templates included।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/blog/">Blog</a> &rsaquo; Prompt Engineering: Voice
+      </div>
+      <h1>ElevenLabs ରେ narration — natural voice କିପରି ପାଇବେ?</h1>
+    </div>
+
+    <section>
+      <p>ElevenLabs ରେ account ତିଆରି କଲେ, text paste କଲେ, generate ଦାବିଲେ — ଏବଂ ଆବାଜ robotic ଆସିଲା? ଆପଣ ଏକୁଟିଆ ନୁହଁନ୍ତି। ଅଧିକାଂଶ ଲୋକଙ୍କ ପ୍ରଥମ experience ଏପରି ଥାଏ।</p>
+
+      <p>Problem ଏହା ଯେ ElevenLabs ରେ "prompt" ମାନେ ଶୁଦ୍ଧ text ନୁହେଁ। ଆପଣଙ୍କ real prompt ହେଲା <strong>ଚାରି ଗୋଟି ଜିନିଷ ଏକାଠି</strong>: voice selection, text formatting, SSML-like controls, ଏବଂ stability/clarity settings। ଏହି ଚାରୋଟି ଠିକ୍ align ହେଲେ ତେବେ natural-sounding output ମିଳିବ।</p>
+
+      <p>ଏହି tutorial ରେ ଆମେ ଗୋଟିଏ real project କରିବା — <strong>YouTube explainer video ପାଇଁ narration</strong>।</p>
+    </section>
+
+    <section>
+      <h2>Part 1: YouTube Narration — Bad ରୁ Great</h2>
+
+      <div class="warning">
+        <h3>Bad Approach: Raw text paste କରିବା</h3>
+        <p>ଅଧିକ ଲୋକ ଏପରି କରନ୍ତି: Google Docs ରୁ paragraph copy କରନ୍ତି, ElevenLabs ରେ paste କରନ୍ତି, random voice ବାଛନ୍ତି, default settings ରଖନ୍ତି, ଏବଂ Generate ଦାବନ୍ତି।</p>
+        <p><strong>Result:</strong> Robotic pacing, ଭୁଲ emphasis, awkward pauses, ଏବଂ monotone delivery।</p>
+      </div>
+
+      <div class="tip">
+        <h3>Better Approach: Basic formatting + ଠିକ୍ voice</h3>
+        <ul>
+          <li><strong>Hindi voice ବାଛନ୍ତୁ</strong> — ElevenLabs ରେ dedicated Odia voices ଏବେ ନାହିଁ, କିନ୍ତୁ Hindi voices accent-wise ସବୁଠୁ ନିକଟ</li>
+          <li><strong>Text ଛୋଟ paragraphs ରେ ଭାଙ୍ଗନ୍ତୁ</strong> — 2-3 sentences max per paragraph</li>
+          <li><strong>"..." ବ୍ୟବହାର କରନ୍ତୁ pauses ପାଇଁ</strong> — "Aau result kana aasila... completely unexpected."</li>
+          <li><strong>Commas ଅଧିକ ବ୍ୟବହାର କରନ୍ତୁ</strong> — Commas = breathing room</li>
+          <li><strong>Stability slider adjust କରନ୍ତୁ</strong> — Narration ପାଇଁ ~0.5 ଭଲ</li>
+        </ul>
+      </div>
+
+      <div class="exercise">
+        <h3>Great Approach: Full Professional Workflow</h3>
+
+        <h4>Step 1: Gemini ରେ script ଲେଖନ୍ତୁ (free!)</h4>
+        <p><a href="/aiodia/gemini/">Gemini</a> ଲୁ ଏହି prompt ଦିଅନ୍ତୁ:</p>
+        <blockquote>
+          "Write a YouTube narration script about [topic]. Use Romanized Hindustani (Hindi-Odia mix). Add '...' for dramatic pauses. Keep sentences short — 2-3 sentences per paragraph. Mark emphasis words in CAPS. Write numbers in words. Make it conversational, like talking to a friend."
+        </blockquote>
+
+        <h4>Step 2: Text formatting — ଏହା ଆପଣଙ୍କ real "prompt"</h4>
+        <ul>
+          <li><strong>Short paragraphs (2-3 sentences max)</strong> — ପ୍ରତ୍ୟେକ paragraph = ଗୋଟିଏ natural pause</li>
+          <li><strong>"..." dramatic pauses ପାଇଁ</strong> — "Aau result kana aasila... bilkul unexpected!"</li>
+          <li><strong>CAPS emphasis ପାଇଁ</strong> — "He REALLY important achi" ରେ "REALLY" ଉପରେ stress ପଡ଼େ</li>
+          <li><strong>Numbers ଶବ୍ଦରେ ଲେଖନ୍ତୁ</strong> — "ତିନିଶହ ଟଙ୍କା" ଲେଖନ୍ତୁ, "300 ଟଙ୍କା" ନୁହେଁ</li>
+        </ul>
+
+        <h4>Step 3: Voice selection — ସମୟ ନିଅନ୍ତୁ ଏଠାରେ</h4>
+        <ul>
+          <li><strong>Hindi voices ଖୋଜନ୍ତୁ</strong> — Voice Library ରେ language filter "Hindi" ଲଗାନ୍ତୁ</li>
+          <li><strong>Energy level match କରନ୍ତୁ</strong> — YouTube explainer ପାଇଁ medium-high energy voice</li>
+          <li><strong>Short test କରନ୍ତୁ</strong> — ଗୋଟିଏ-ଦୁଇଟିଏ sentences generate କରନ୍ତୁ ଆଗେ</li>
+        </ul>
+
+        <h4>Step 4: Settings tune କରନ୍ତୁ</h4>
+        <ul>
+          <li><strong>Stability: ~0.50</strong> — Narration ପାଇଁ balanced setting</li>
+          <li><strong>Clarity + Similarity Enhancement: ~0.75</strong></li>
+          <li><strong>Style exaggeration: low ରଖନ୍ତୁ</strong></li>
+        </ul>
+
+        <h4>Step 5: Chunks ରେ generate କରନ୍ତୁ</h4>
+        <p>Full 10-minute script ଏକାଥରେ generate କରନ୍ତୁ ନାହିଁ। Quality per chunk ବହୁତ ଭଲ ଆସେ।</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Part 2: Ready-to-Use Text Templates</h2>
+      <p>ତଳର templates directly ElevenLabs ରେ paste କରନ୍ତୁ। <code>[brackets]</code> ର content ଆପଣଙ୍କ topic ରେ replace କରନ୍ତୁ।</p>
+
+      <div class="exercise">
+        <h3>Template 1: YouTube Intro</h3>
+<pre>
+Namaskaar bandhu mane!
+
+Aaji aame sikhiba BHANNAT trick gotie...
+jaahaa re tumara [topic] completely badli jaiba.
+
+Mun tumaku step by step dekheiba...
+ekdam simple language re.
+
+Tar video LAST paryanta dekha...
+kaaran BEST part sesh re achhi!
+</pre>
+      </div>
+
+      <div class="exercise">
+        <h3>Template 2: Product Review Narration</h3>
+<pre>
+Aaji aame review kariba... [Product Name].
+
+Mun eha product [duration] byabahaar kali...
+aau honestly kahuchi, kichhi jinis BAHUT bhala achhi,
+tar kichhire improvement lagiba.
+
+Aage positives dekhiba.
+
+Pahila point, [feature gotie].
+Eha REALLY useful achhi kaaran [reason].
+Daily use re mote personally bahut bhalaa lagila.
+
+Kintu... gotie problem achhi.
+[Problem explain kara].
+Ehi price range re eha expected nuhen.
+
+Tar FINAL verdict?
+Jadi tumaku [use case] pain ghenibaaku achhi...
+tar definitely worth achhi.
+Kintu [alternative use case] pain... tike bhaaba.
+</pre>
+      </div>
+
+      <div class="exercise">
+        <h3>Template 3: Educational Explainer (Students)</h3>
+<pre>
+Chala, aaji aame bujhiba... [concept name].
+
+Bahut simple achhi, tension nia naahin.
+
+[Concept] maane kaana?
+Simple bhasa re kahile tar...
+[one line explanation].
+
+Gotie example dekhiba.
+
+Dhara tume [relatable everyday example].
+Tahi re [concept] kemiti laagu hue...
+[step by step explain kara].
+
+Dekha, kete SIMPLE achhi!
+
+Ebe gotie important point...
+[key point CAPS re highlight kara].
+Eha exam re PAKKA aase... mane rakhiba.
+</pre>
+      </div>
+
+      <div class="exercise">
+        <h3>Template 4: Podcast Intro and Outro</h3>
+<pre>
+INTRO:
+
+Namaskaar aau swagatam... [Podcast Name] re!
+
+Mun heuchi [tumara naama]...
+aau aaji aame kahiba [topic] bishaya re.
+
+Aajira episode SPECIAL achhi...
+kaaran [reason why special].
+
+Tar chala aarambha kariba!
+
+---
+
+OUTRO:
+
+Tar aaji aame sikhilu [one line summary].
+
+Tumaku ehi episode bhala lagithile tar...
+SUBSCRIBE pakka karanta.
+Aau comments re kahanta...
+tumaku kauna topic re episode darkar.
+
+Bhetiba aagami episode re...
+[Podcast Name] re!
+Se paryanta... keep learning, keep growing.
+</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>Part 3: Common Mistakes</h2>
+
+      <div class="warning">
+        <h3>Mistake 1: Raw text paste କରିବା</h3>
+        <p>Google Docs କିମ୍ବା ChatGPT ରୁ directly copy-paste କରନ୍ତୁ ନାହିଁ। ସେ text ରେ formatting ନଥାଏ — no pauses, no emphasis markers। <strong>Fix:</strong> Part 1 ର formatting rules follow କରନ୍ତୁ।</p>
+      </div>
+
+      <div class="warning">
+        <h3>Mistake 2: Odia script ବ୍ୟବହାର କରିବା</h3>
+        <p>Currently Romanized Odia (English letters ରେ) ଅଧିକାଂଶ ସମୟରେ BETTER sound କରେ Odia script ଠାରୁ। <strong>Fix:</strong> "Namaskaar bandhu mane" ଲେଖନ୍ତୁ, "ନମସ୍କାର ବନ୍ଧୁ ମାନେ" ନୁହେଁ।</p>
+      </div>
+
+      <div class="warning">
+        <h3>Mistake 3: ଗୋଟିଏ ଲମ୍ବା audio generate କରିବା</h3>
+        <p><strong>Fix:</strong> Script ଲୁ logical chunks ରେ divide କରନ୍ତୁ। ପ୍ରତ୍ୟେକ chunk independently generate କରନ୍ତୁ। ତା'ପରେ Audacity କିମ୍ବା CapCut ରେ join କରନ୍ତୁ।</p>
+      </div>
+
+      <div class="warning">
+        <h3>Mistake 4: Stability setting ଭୁଲ ରଖିବା</h3>
+        <p><strong>Fix:</strong> Narration ପାଇଁ ~0.50 ରେ ଆରମ୍ଭ କରନ୍ତୁ। Expressive content ପାଇଁ ଟିକେ lower (0.4)। Consistent content ପାଇଁ ଟିକେ higher (0.6)।</p>
+      </div>
+
+      <div class="warning">
+        <h3>Mistake 5: Short test ନ କରିବା</h3>
+        <p><strong>Fix:</strong> ALWAYS ପ୍ରଥମେ ଦୁଇ-ତିନୋଟି sentences generate କରନ୍ତୁ। Voice, settings, formatting — ସବୁ check କରନ୍ତୁ। Satisfied ହେଲେ ତେବେ full script generate କରନ୍ତୁ।</p>
+      </div>
+    </section>
+
+    <div class="tip">
+      <p><strong>Quick summary:</strong> ElevenLabs ରେ "prompt engineering" ମାନେ text formatting + voice selection + settings। ଏହି ତିନୋଟି ଜିନିଷ ଠିକ୍ କଲେ professional-quality narration ମିଳେ। Templates ବ୍ୟବହାର କରନ୍ତୁ, chunks ରେ generate କରନ୍ତୁ, ଏବଂ ALWAYS short test ଆଗେ କରନ୍ତୁ।</p>
+    </div>
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

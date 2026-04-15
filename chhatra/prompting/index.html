@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompting ଶିଖନ୍ତୁ — AI Odia</title>
+  <meta name="description" content="AI ଲୁ ଭଲ prompts କିପରି ଲେଖିବେ? Task + Context + Constraints + Format — simple formula ଶିଖନ୍ତୁ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSX7QN8HXY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DSX7QN8HXY');
+  </script>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/aiodia/" class="logo">
+        <img src="/aiodia/assets/logo.svg" alt="AI Odia logo">
+        <span>AI</span> Odia
+      </a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a class="dropdown-label" href="/aiodia/aarambha/" style="color: var(--color-accent);">&#127937; ଆରମ୍ଭ</a>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/lekha/">&#128218; ଶିଖନ୍ତୁ &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/lekha/">&#9997; ଲେଖା — Writing</a></li>
+            <li><a href="/aiodia/code/">&lt;/&gt; Code</a></li>
+            <li><a href="/aiodia/dekha/">&#127912; ଦେଖା — Visual</a></li>
+            <li><a href="/aiodia/suna/">&#127911; ଶୁଣା — Audio</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/tools/">&#128295; Tools &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/claude/">Claude</a></li>
+            <li><a href="/aiodia/chatgpt/">ChatGPT</a></li>
+            <li><a href="/aiodia/gemini/">Gemini</a></li>
+            <li><a href="/aiodia/perplexity/">Perplexity</a></li>
+            <li><a href="/aiodia/claude-code/">Claude Code</a></li>
+            <li class="dropdown-more"><a href="/aiodia/tools/">&#x2026;</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/chhatra/">&#127891; ଛାତ୍ର &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/chhatra/">Overview</a></li>
+            <li><a href="/aiodia/chhatra/prompting/">Prompting</a></li>
+            <li><a href="/aiodia/chhatra/bujhiba/">ବୁଝିବା</a></li>
+            <li><a href="/aiodia/chhatra/abhyasa/">ଅଭ୍ୟାସ</a></li>
+            <li><a href="/aiodia/chhatra/lekhiba/">ଲେଖିବା</a></li>
+            <li class="dropdown-more"><a href="/aiodia/chhatra/">&#x2026;</a></li>
+          </ul>
+        </li>
+        <li>
+          <a class="dropdown-label" href="/aiodia/blog/">&#128221; Blog &#9662;</a>
+          <ul class="dropdown">
+            <li><a href="/aiodia/blog/chatgpt-vs-claude-vs-gemini/">ChatGPT vs Claude vs Gemini</a></li>
+            <li><a href="/aiodia/blog/ai-youtube-video-workflow/">YouTube Video AI Workflow</a></li>
+            <li><a href="/aiodia/blog/aggregators/">AI Aggregators</a></li>
+            <li><a href="/aiodia/blog/prompt-engineering-copywriting/">Prompt Engineering: Copywriting</a></li>
+            <li><a href="/aiodia/blog/prompt-engineering-ad-images/">Prompt Engineering: Ad Images</a></li>
+            <li class="dropdown-more"><a href="/aiodia/blog/">&#x2026;</a></li>
+          </ul>
+        </li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">&#9790;</button>
+    </div>
+  </nav>
+
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; <a href="/aiodia/chhatra/">ଛାତ୍ର</a> &rsaquo; Prompting
+      </div>
+      <h1>Prompting ଶିଖନ୍ତୁ</h1>
+      <p>AI ଲୁ ନିର୍ଦ୍ଦିଷ୍ଟ ଭାବେ କ'ଣ ଦରକାର ତାହା କହିବା ଶିଖନ୍ତୁ — ଗୋଟିଏ simple formula ବ୍ୟବହାର କରି।</p>
+    </div>
+
+    <section>
+      <h2>Objective</h2>
+      <p>ଏହି module ପରେ ଆପଣ clear, specific prompts ଲେଖି ପାରିବେ ଯାହା consistently ଭଲ results ଦେବ।</p>
+    </section>
+
+    <section>
+      <h2>Prompting Formula: TCCF</h2>
+      <p>ଭଲ prompt ଲେଖିବାକୁ 4 ଜିନିଷ ଲାଗେ:</p>
+
+      <div class="step">
+        <span class="step-number">T</span>
+        <h3>Task — କ'ଣ କରିବାକୁ ଅଛି?</h3>
+        <p>AI ଲୁ clearly କୁହନ୍ତୁ — explain କରିବାକୁ ଅଛି, summarize କରିବାକୁ ଅଛି, compare କରିବାକୁ ଅଛି, quiz ତିଆରି କରିବାକୁ ଅଛି? Specific verb ବ୍ୟବହାର କରନ୍ତୁ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">C</span>
+        <h3>Context — background କ'ଣ?</h3>
+        <p>ଆପଣ କିଏ, କେଉଁ level ରେ ଅଛନ୍ତି, କାହିଁ ପାଇଁ ଦରକାର। "ମୁଁ +2 Science student" ଏହା କହିଲେ AI output ପୂର୍ଣ୍ଣ ବଦଳି ଯାଏ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">C</span>
+        <h3>Constraints — କ'ଣ ନୁହେଁ, କେତେ ଦରକାର?</h3>
+        <p>Word limit, language, difficulty level, କ'ଣ include କରିବେ ନାହିଁ — ସବୁ constraints। "200 words ରେ", "technical terms avoid କର", "Hindi ବ୍ୟବହାର କର ନାହିଁ" — ଏପରି ଗୋଷ୍ଠୀ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">F</span>
+        <h3>Format — output କିପରି ଦିଶିବା ଦରକାର?</h3>
+        <p>Bullet points, paragraph, table, quiz, step-by-step — format କହିଲେ AI exactly ସେହି format ରେ ଦେଇଥାଏ।</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Demo: Biology Exam Question</h2>
+
+      <div class="exercise">
+        <h4>&#10060; ଖରାପ prompt:</h4>
+        <pre>cell division explain କର</pre>
+      </div>
+      <p>ଏହା ବହୁତ vague। AI ଲୁ ଜଣା ନାହିଁ — mitosis ନା meiosis? କେଉଁ level ପାଇଁ? କେତେ detail ଦରକାର?</p>
+
+      <div class="exercise">
+        <h4>&#9989; ଭଲ prompt:</h4>
+        <pre>ମୁଁ +2 Science (Biology) ର student। ମୋତେ mitosis ଏବଂ meiosis ମଧ୍ୟରେ difference explain କର।
+
+Format ଏପରି ଦରକାର:
+- ପ୍ରଥମେ ଦୁଇଟିକୁ separately 3-4 lines ରେ explain କର
+- ତା'ପରେ ଗୋଟିଏ comparison table ଦିଅ (stages, chromosome number, purpose)
+- ଶେଷରେ 5 MCQs ଦିଅ CHSE board exam pattern ରେ, answers ସହ
+
+Simple language ବ୍ୟବହାର କର, କିନ୍ତୁ scientific terms accurately ବ୍ୟବହାର କର।</pre>
+      </div>
+      <p>ଦେଖନ୍ତୁ — Task (explain + compare + quiz), Context (+2 Science), Constraints (simple language, accurate terms), Format (explanation + table + MCQs) — ସବୁ clear।</p>
+    </section>
+
+    <section>
+      <h2>Important: Iterate କରନ୍ତୁ</h2>
+      <p>First prompt ର output perfect ହୁଏ ନାହିଁ — ଏବଂ ତାହା perfect ହେବା ଦରକାର ନାହିଁ। AI ସହ conversation କରନ୍ତୁ:</p>
+      <ul>
+        <li>"ଏହା ବହୁତ complex, ଆହୁରି simple କର"</li>
+        <li>"table format ରେ ଦିଅ"</li>
+        <li>"ଏବେ ଏହି topic ରେ 5 short answer questions ଦିଅ"</li>
+        <li>"ଏହି answer ଭୁଲ ଲାଗୁଛି, verify କର"</li>
+      </ul>
+      <p>2-3 follow-ups ପରେ output significantly better ହୁଏ। ଏହି iterative approach ଶିଖିବା — ଏହା prompting ରେ ସବୁଠୁ important skill।</p>
+    </section>
+
+    <section>
+      <h2>Exercises</h2>
+
+      <h3>Exercise 1: Vague vs Better Prompt</h3>
+      <p>ତଳର ଦୁଇଟି prompts Gemini ରେ try କରନ୍ତୁ ଏବଂ outputs compare କରନ୍ତୁ:</p>
+
+      <div class="exercise">
+        <h4>Vague prompt:</h4>
+        <pre>Indian economy ବିଷୟରେ କୁହ</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Better prompt:</h4>
+        <pre>ମୁଁ +2 Commerce student। ମୋତେ Indian economy ର 5 major sectors କୁହ, ପ୍ରତ୍ୟେକ sector ର GDP ରେ approximate share କୁହ, ଏବଂ 2024 ରେ କେଉଁ sector ସବୁଠୁ fast grow ହେଉଛି ତାହା କୁହ। Bullet points ରେ ଦିଅ, 200 words ରେ।</pre>
+      </div>
+
+      <h3>Exercise 2: Bad Prompt Improve କରନ୍ତୁ</h3>
+      <div class="exercise">
+        <h4>Bad prompt:</h4>
+        <pre>Shakespeare ବିଷୟରେ essay ଲେଖ</pre>
+      </div>
+      <p><strong>Hint:</strong> କେଉଁ play/sonnet? କେତେ words? କେଉଁ aspect ବିଷୟରେ? କେଉଁ level ପାଇଁ?</p>
+
+      <h3>Exercise 3: Same Task, 3 Formats</h3>
+      <div class="exercise">
+        <pre>Water cycle explain କର — 10th std level, Odia-English mix ରେ।
+Format 1: ଗୋଟିଏ short summary (100 words)
+Format 2: step-by-step bullet points
+Format 3: 10 quiz questions with answers</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>Copy-Paste Prompts</h2>
+      <p>ଏସବୁ ready-to-use prompts। [ ] ରେ ଥିବା text ଆପଣଙ୍କ details ରେ replace କରନ୍ତୁ।</p>
+
+      <div class="exercise">
+        <h4>Topic Explanation</h4>
+        <pre>ମୋତେ [topic] ବୁଝାଇ କୁହ। ମୁଁ [10th / +2 / college] student। Simple language ରେ explain କର, examples ଦିଅ, ଏବଂ ଶେଷରେ 5 quiz questions ଦିଅ।</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Paragraph Rewrite</h4>
+        <pre>ଏହି paragraph rewrite କର — ସମାନ meaning, କିନ୍ତୁ clearer structure ଏବଂ simpler words। Paragraph: [paste your paragraph here]</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Exam Preparation</h4>
+        <pre>[Subject] ର [chapter name] ରୁ 10 most important questions କୁହ — [CHSE/BSE/university] exam pattern ରେ। Short answer ଏବଂ long answer ଦୁଇଟି include କର, model answers ସହ ଦିଅ।</pre>
+      </div>
+
+      <div class="exercise">
+        <h4>Concept Comparison</h4>
+        <pre>[Concept A] ଏବଂ [Concept B] ମଧ୍ୟରେ difference explain କର। Table format ରେ comparison ଦିଅ, ତା'ପରେ real-life example ଦିଅ, ଶେଷରେ 3 tricky MCQs ଦିଅ ଯାହା ଦୁଇଟି concepts test କରେ।</pre>
+      </div>
+    </section>
+
+    <div class="tip">
+      <strong>Key Takeaway:</strong> Prompting ଗୋଟିଏ skill — practice ରେ improve ହୁଏ। TCCF formula ମନେ ରଖନ୍ତୁ: Task + Context + Constraints + Format। ଏବଂ always iterate କରନ୍ତୁ — first output starting point, final answer ନୁହେଁ।
+    </div>
+
+    <p style="margin-top: 1rem;">
+      <a href="/aiodia/blog/prompt-engineering-copywriting/">Prompt Engineering ବିଷୟରେ ଆହୁରି ପଢ଼ନ୍ତୁ &rarr;</a>
+    </p>
+
+    <nav style="display: flex; justify-content: space-between; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+      <a href="/aiodia/chhatra/">&larr; ପଛକୁ: Overview</a>
+      <a href="/aiodia/chhatra/bujhiba/">ପରବର୍ତ୍ତୀ: ବୁଝିବା &rarr;</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <p><strong>AIOdia</strong> — AI ଶିଖନ୍ତୁ, ଓଡ଼ିଆରେ. Free and open.</p>
+    <p>A project by <a href="https://instamarathi.github.io">InstaMarathi</a></p>
+    <p><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener" style="color: inherit;">CC BY-NC-ND 4.0</a> — share freely, credit required, no commercial use, no derivatives.</p>
+  </footer>
+
+  <script>
+    (function() {
+      var toggle = document.getElementById('themeToggle');
+      var stored = localStorage.getItem('aiodia-theme');
+      if (stored) document.documentElement.setAttribute('data-theme', stored);
+      function updateIcon() {
+        toggle.textContent = document.documentElement.getAttribute('data-theme') === 'light' ? '\u2600' : '\u263E';
+      }
+      updateIcon();
+      toggle.addEventListener('click', function() {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('aiodia-theme', next);
+        updateIcon();
+      });
+      document.getElementById('navHamburger').addEventListener('click', function() {
+        document.getElementById('navLinks').classList.toggle('open');
+      });
+      document.querySelectorAll('.dropdown-label').forEach(function(label) {
+        label.addEventListener('click', function(e) {
+          if (window.innerWidth <= 767) {
+            e.preventDefault();
+            this.parentElement.classList.toggle('mobile-open');
+          }
+        });
+      });
+      // Copy buttons on prompt-block and exercise boxes
+      document.querySelectorAll('.prompt-block, .exercise').forEach(function(el) {
+        el.classList.add('copy-wrap');
+        var btn = document.createElement('button');
+        btn.className = 'copy-btn';
+        btn.textContent = 'Copy';
+        btn.addEventListener('click', function() {
+          var text = el.textContent.replace(/^Copy(ed!)?/, '').trim();
+          // Remove the label text (e.g. "Command Prompt", exercise h4)
+          var label = el.querySelector('.label, h4');
+          if (label) text = text.replace(label.textContent, '').trim();
+          navigator.clipboard.writeText(text).then(function() {
+            btn.textContent = 'Copied!';
+            btn.classList.add('copied');
+            setTimeout(function() {
+              btn.textContent = 'Copy';
+              btn.classList.remove('copied');
+            }, 1500);
+          });
+        });
+        el.appendChild(btn);
+      });
+    })();
+  </script>
+
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Copilot — AI Odia</title>
+  <meta name="description" content="GitHub Copilot tutorial ଓଡ଼ିଆରେ। GitHub ର AI coding assistant। VS Code ରେ directly integrate ହୁଏ — code suggestions real-time ମିଳେ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; Code &rsaquo; GitHub Copilot
+      </div>
+      <h1>GitHub Copilot</h1>
+    </div>
+
+    <p>GitHub Copilot ହେଉଛି GitHub ର official AI coding assistant। ଆପଣଙ୍କ editor ରେ directly ବସେ — VS Code, JetBrains, Neovim — ଏବଂ real-time code suggestions ଦିଏ। GitHub ecosystem ସହ tight integration ଥିବାରୁ, repo context ଭଲ ଭାବରେ ବୁଝେ।</p>
+
+    <!-- କଣ କରିହେବ -->
+    <section>
+      <h2>କଣ କରିହେବ?</h2>
+      <ul>
+        <li><strong>Autocomplete (Ghost Text)</strong> — ଆପଣ type କରୁଥିବା ସମୟରେ ପରବର୍ତ୍ତୀ lines gray text ରେ ଦେଖାଯାଏ। Tab press କରନ୍ତୁ — done। Industry ର best autocomplete experience ଅଟେ।</li>
+        <li><strong>Copilot Chat</strong> — VS Code sidebar ରେ AI chat। Code explain କରନ୍ତୁ, bugs ଖୋଜନ୍ତୁ, tests generate କରନ୍ତୁ — ସବୁ chat ରୁ।</li>
+        <li><strong>Inline Chat</strong> — Ctrl+I press କରନ୍ତୁ, directly code ରେ AI ଙ୍କୁ instruction ଦିଅନ୍ତୁ। Select କରିଥିବା code edit କରେ।</li>
+        <li><strong>GitHub Integration</strong> — Pull request summaries, code review suggestions, commit message generation। GitHub ରେ କାମ କରୁଥିଲେ ଏହା seamless ଅଟେ।</li>
+        <li><strong>Multi-language Support</strong> — Python, JavaScript, TypeScript, Go, Java, C#, Ruby — practically ସବୁ languages support କରେ।</li>
+      </ul>
+    </section>
+
+    <!-- Pricing -->
+    <section>
+      <h2>କେତେ ଖର୍ଚ୍ଚ ହେବ?</h2>
+      <table>
+        <thead>
+          <tr><th>Plan</th><th>Price</th><th>କଣ ମିଳିବ</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Free</td><td>$0</td><td>Limited completions ଏବଂ chat messages per month। Open source contributors ଏବଂ students ଙ୍କୁ free ମିଳେ।</td></tr>
+          <tr><td>Individual</td><td>$10/month</td><td>Unlimited completions, unlimited chat, ସବୁ editors support</td></tr>
+          <tr><td>Business</td><td>$19/user/month</td><td>Organization-wide policies, IP indemnity, admin controls</td></tr>
+        </tbody>
+      </table>
+      <div class="tip">
+        <strong>Tip:</strong> Student ଥିଲେ <a href="https://github.com/education" target="_blank">GitHub Student Developer Pack</a> apply କରନ୍ତୁ — Copilot Individual free ମିଳେ। .edu email ଲାଗେ। Student ନ ଥିଲେ ଗୋଟେ ମାସ $10 ର Individual plan try କରନ୍ତୁ — Copilot ନେ save ହେଉଥିବା coding time ଦେଖିଲେ subscription ସଙ୍ଗେ ସଙ୍ଗେ ଉସୁଲ ହୋଇଯାଏ।
+      </div>
+    </section>
+
+    <!-- କେମିତି ଆରମ୍ଭ କରିବେ -->
+    <section>
+      <h2>କେମିତି ଆରମ୍ଭ କରିବେ?</h2>
+
+      <div class="step">
+        <span class="step-number">1</span>
+        <h3>GitHub account ବନାନ୍ତୁ</h3>
+        <p><a href="https://github.com" target="_blank">github.com</a> ରେ account ନ ଥିଲେ ବନାନ୍ତୁ। Copilot ହେଉଛି GitHub ର product, ତେଣୁ GitHub account ଦରକାର।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">2</span>
+        <h3>Copilot activate କରନ୍ତୁ</h3>
+        <p>GitHub Settings &gt; Copilot ରେ ଯାଆନ୍ତୁ। Free plan select କରନ୍ତୁ କିମ୍ବା Individual plan subscribe କରନ୍ତୁ। Student pack ଥିଲେ automatically available ହୁଏ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">3</span>
+        <h3>VS Code extension install କରନ୍ତୁ</h3>
+        <p>VS Code ରେ Extensions tab ଖୋଲନ୍ତୁ, "GitHub Copilot" search କରନ୍ତୁ, Install କରନ୍ତୁ। GitHub login କରନ୍ତୁ — extension automatically activate ହେବ।</p>
+      </div>
+
+      <div class="step">
+        <span class="step-number">4</span>
+        <h3>Code ଲେଖିବା ଆରମ୍ଭ କରନ୍ତୁ</h3>
+        <p>ଯେକୌଣସି file ଖୋଲନ୍ତୁ, type କରିବା ଆରମ୍ଭ କରନ୍ତୁ — gray text ରେ suggestions ଦେଖାଯିବ। <strong>Tab</strong> — accept. <strong>Esc</strong> — dismiss. <strong>Ctrl+I</strong> — inline chat.</p>
+      </div>
+    </section>
+
+    <!-- Example Prompts -->
+    <section>
+      <h2>Try କରନ୍ତୁ — Example Prompts</h2>
+
+      <div class="exercise">
+        <h3>Comment ଲେଖନ୍ତୁ, code ପାଆନ୍ତୁ:</h3>
+        <p><code>// function to validate email address and return true/false</code></p>
+        <p>ଏହି comment ଲେଖନ୍ତୁ ଏବଂ Enter press କରନ୍ତୁ। Copilot ପୁରା function suggest କରିବ — Tab press କରନ୍ତୁ।</p>
+      </div>
+
+      <div class="exercise">
+        <h3>Copilot Chat ରେ ପଚାରନ୍ତୁ:</h3>
+        <p><code>/explain what does this code do and are there any potential bugs?</code></p>
+        <p>Code select କରନ୍ତୁ, Ctrl+I press କରନ୍ତୁ, ଏହା type କରନ୍ତୁ। Copilot code explain କରିବ ଏବଂ bugs point out କରିବ।</p>
+      </div>
+
+      <div class="exercise">
+        <h3>Tests generate କରନ୍ତୁ:</h3>
+        <p><code>/tests generate unit tests for this function with edge cases</code></p>
+        <p>Function select କରନ୍ତୁ, Copilot Chat ରେ ଏହା type କରନ୍ତୁ। Tests automatically generate ହେବ — file ରେ paste କରନ୍ତୁ।</p>
+      </div>
+    </section>
+
+    <div class="tip">
+      <strong>Cursor vs Copilot?</strong> Copilot ର autocomplete experience ସବୁଠାରୁ smooth ଅଛି — tab-tab-tab କରି code ଲେଖିହୁଏ। କିନ୍ତୁ Cursor ର chat ଏବଂ multi-file editing powerful ଅଛି। ଦୁଇଟା try କରନ୍ତୁ, ଆପଣଙ୍କୁ ଯେଉଁଟା ଅଧିକ suit ହୁଏ ସେଟା ବ୍ୟବହାର କରନ୍ତୁ।
+    </div>
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>

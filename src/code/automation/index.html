@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="or" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automation & Scripts — AI Odia</title>
+  <meta name="description" content="Automation & Scripts — AI ରେ Automation & Scripts କିପରି କରିବେ ଶିଖନ୍ତୁ ଓଡ଼ିଆରେ।">
+  <link rel="stylesheet" href="/aiodia/assets/css/style.css">
+  <link rel="icon" href="/aiodia/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+{{NAV}}
+
+  <main class="container">
+    <div class="page-header">
+      <div class="breadcrumb">
+        <a href="/aiodia/">AIOdia</a> &rsaquo; Code &rsaquo; Automation & Scripts
+      </div>
+      <h1>Automation & Scripts</h1>
+    </div>
+
+    <p>Repetitive କାମ automate କରନ୍ତୁ — file renaming, data cleanup, email automation, cron jobs। AI କୁ କୁହନ୍ତୁ କ'ଣ କରିବ, ସେ Python/Bash script ଲେଖିଦିଏ। ପ୍ରତିଦିନ 2 ଘଣ୍ଟା ବଞ୍ଚାନ୍ତୁ।</p>
+
+    <h2>କେଉଁ Tools ବ୍ୟବହାର କରିବେ?</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Tool</th>
+          <th>Free / Paid</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Claude Code</strong></td>
+          <td>Paid ($20/mo)</td>
+          <td>Terminal-based — script ଲେଖେ, test କରେ, fix କରେ। File system access ଥିବାରୁ automation ପାଇଁ best।</td>
+        </tr>
+        <tr>
+          <td><strong>ChatGPT</strong></td>
+          <td>Free tier + Paid</td>
+          <td>Script ଲେଖିଦିଏ, explain କରେ। Free tier ରେ ମଧ୍ୟ ଭଲ କାମ କରେ।</td>
+        </tr>
+        <tr>
+          <td><strong>Gemini</strong></td>
+          <td>Free</td>
+          <td>Google ର AI — free ଅଛି। Script ଲେଖିଦିଏ, Google Workspace integration ପାଇଁ especially useful।</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="tip">
+      <h4>Recommend: Gemini ରେ ଆରମ୍ଭ କରନ୍ତୁ</h4>
+      <p><strong>Gemini free ଅଛି</strong> — simple scripts ପାଇଁ ଭଲ କାମ କରେ। Complex automation ଲାଗିଲେ (multiple files, error handling) ତେବେ <strong>Claude Code</strong> ବ୍ୟବହାର କରନ୍ତୁ — ସେ directly ଆପଣଙ୍କ system ରେ script run କରେ।</p>
+    </div>
+
+    <h2>Copy-Paste Prompts</h2>
+    <p>ଏହି prompts direct tool ରେ paste କରନ୍ତୁ। File paths ଆଉ details ଆପଣଙ୍କ ଦରକାର ଅନୁସାରେ ବଦଳାନ୍ତୁ।</p>
+
+    <div class="exercise">
+      <h4>File Renaming Script</h4>
+      <p>Write a Python script that renames all files in a folder. Rules: 1) Convert filenames to lowercase, 2) Replace spaces with hyphens, 3) Add today's date as prefix (YYYY-MM-DD), 4) Handle duplicate names by adding -1, -2 suffix. Example: "My Report.pdf" becomes "2024-01-15-my-report.pdf". Add a dry-run mode that shows what will change without actually renaming. Print a summary of changes.</p>
+    </div>
+
+    <div class="exercise">
+      <h4>Email Automation Script</h4>
+      <p>Write a Python script that reads a CSV file with columns (Name, Email, Amount) and sends personalized payment reminder emails. Use SMTP. Email template: "Hi {Name}, this is a friendly reminder that ₹{Amount} is pending. Please pay by end of this week." Add: 1) Log which emails were sent, 2) Delay between emails to avoid spam filters, 3) Error handling for invalid emails. Include setup instructions for Gmail SMTP.</p>
+    </div>
+
+    <div class="exercise">
+      <h4>Data Cleanup Script</h4>
+      <p>Write a Python script to clean messy CSV data. Tasks: 1) Remove duplicate rows, 2) Fix phone numbers — ensure all are 10-digit format (remove +91, spaces, dashes), 3) Standardize date formats to YYYY-MM-DD, 4) Fill empty cells in "City" column with "Unknown", 5) Remove rows where email column is empty, 6) Save cleaned data as new CSV. Show before/after row count and summary of changes.</p>
+    </div>
+
+    <div class="exercise">
+      <h4>Folder Organizer Script</h4>
+      <p>Write a Python script that organizes files in my Downloads folder into subfolders by type. Rules: Images (.jpg, .png, .gif, .svg) go to "Images/", Documents (.pdf, .doc, .docx, .xlsx) to "Documents/", Videos (.mp4, .mkv, .avi) to "Videos/", Code (.py, .js, .html, .css) to "Code/", everything else to "Others/". Create folders if they don't exist. Show summary: how many files moved to each folder.</p>
+    </div>
+
+    <div class="tip">
+      <h4>Pro Tips</h4>
+      <ul>
+        <li>Script run କରିବା ଆଗରୁ <strong>dry-run mode</strong> ମାଗନ୍ତୁ — ଆଗରୁ କ'ଣ ହେବ ଦେଖନ୍ତୁ, ତା'ପରେ actually run କରନ୍ତୁ।</li>
+        <li>"Add error handling" କହିବାକୁ ଭୁಲନ୍ତୁ ନାହିଁ — real data messy ଥାଏ, script crash ହେବା ଉଚିତ ନୁହେଁ।</li>
+        <li>AI ଦେଇଥିବା script ଆଗରୁ <strong>test data</strong> ରେ run କରନ୍ତୁ, production data ରେ ନୁହେଁ।</li>
+        <li>Recurring task ଥିଲେ "make it a cron job" କିମ୍ବା "add scheduling" କୁହନ୍ତୁ — script automatically run ହେବ।</li>
+      </ul>
+    </div>
+
+    <div class="warning">
+      <h4>ମନେ ରଖନ୍ତୁ</h4>
+      <p>Automation scripts ଆପଣଙ୍କ files, emails, data କୁ touch କରେ। କୌଣସି script run କରିବା ଆଗରୁ <strong>backup ନିଅନ୍ତୁ</strong>। Dry-run ଆଗରୁ କରନ୍ତୁ। Password କିମ୍ବା API keys script ରେ hardcode କରନ୍ତୁ ନାହିଁ — environment variables ବ୍ୟବହାର କରନ୍ତୁ।</p>
+    </div>
+    <div class="tip">
+      <h4>ପରବର୍ତ୍ତୀ step</h4>
+      <p>Automation setup ହେଲା? ଏବେ data analysis ଶିଖନ୍ତୁ — <a href="/aiodia/code/data-analysis/">Data Analysis →</a></p>
+    </div>
+  </main>
+
+{{FOOTER}}
+
+</body>
+</html>
